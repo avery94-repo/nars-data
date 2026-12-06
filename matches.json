@@ -1,5 +1,27 @@
 [
  {
+  "match_id": "hltv:2401080",
+  "date": "2026-12-06",
+  "competition": "CROSSFIRE Season 7",
+  "team_a": "Swole Patrol",
+  "team_b": "Elusive",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401002",
+  "date": "2026-12-06",
+  "competition": "ESL Challenger League Season 52 North America Cup 4",
+  "team_a": "KODEX",
+  "team_b": "Marsborne",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2400997",
   "date": "2026-12-05",
   "competition": "ESL Challenger League Season 52 North America Cup 4",
@@ -31,6 +53,50 @@
   "score": "0-2",
   "tier": "B",
   "source": "hltv"
+ },
+ {
+  "match_id": "1-3b290f83-4f30-478e-a7de-1bf23dc011ad",
+  "date": "2026-12-04",
+  "competition": "S59 NA Open9-10 East A - Playoffs",
+  "team_a": "90ne",
+  "team_b": "The Goopinators",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-42ebcaa0-3275-4b47-be1e-65258696e155",
+  "date": "2026-12-04",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "Firstwave",
+  "team_b": "Lynnsanity",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-946aff59-34fe-4fd0-8de3-ed8aad5b1351",
+  "date": "2026-12-04",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "Not My IGL2",
+  "team_b": "Symbiose",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-e3f3c55f-d8af-470f-bb65-b9893e577333",
+  "date": "2026-12-04",
+  "competition": "S59 NA Open9-10 East B - Playoffs",
+  "team_a": "Insiders",
+  "team_b": "Obsidian",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
  },
  {
   "match_id": "hltv:2400991",
@@ -61776,17 +61842,6 @@
   "source": "faceit-league"
  },
  {
-  "match_id": "1-d7f19a74-8b1f-4c4e-94b8-7e7e94e437f0",
-  "date": "2026-06-13",
-  "competition": "S57 NA Main Central - Playoffs",
-  "team_a": "Elation",
-  "team_b": "027fam",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
   "match_id": "vrs-2026-10-05-detonate-2026-06-13-wanted goons-W",
   "date": "2026-06-13",
   "competition": "VRS-tracked 2026-06",
@@ -62301,193 +62356,6 @@
   "winner": "b",
   "score": "0-2",
   "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-09c4ddf3-fb6c-4dd0-8523-259bf93d9dd3",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Club 333",
-  "team_b": "Chicken Coop",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-1a8d655a-2ec6-4e4a-a8f8-079591570fda",
-  "date": "2026-06-09",
-  "competition": "S57 NA Intermediate Central - Playoffs A",
-  "team_a": "STFDYSAB",
-  "team_b": "YHTR",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-1cb428c5-1676-4346-a63b-b63e97e7617f",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "EMPIRE",
-  "team_b": "Elisir Esports",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-2a3d9846-0ad2-4afe-9560-859d324dd56c",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Villainous",
-  "team_b": "Brahmas",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-3cb9b850-4ddb-41b1-b674-52d01f3543c8",
-  "date": "2026-06-09",
-  "competition": "S57 NA Open9-10 Central - Playoffs A",
-  "team_a": "100 BMI MENACES",
-  "team_b": "Thinkers",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "C",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-505e94b5-ca2e-4abd-8762-b72ee7bbfa34",
-  "date": "2026-06-09",
-  "competition": "S57 NA Open9-10 Central - Playoffs A",
-  "team_a": "bubibabu",
-  "team_b": "BONK",
-  "winner": "b",
-  "score": "0-1",
-  "tier": "C",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-598481d5-b74a-41fb-9d1d-d5a2984302d6",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "New Legends",
-  "team_b": "unreal nightmare",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-5dfa533c-6fd2-4199-898e-c4e5921cb4d9",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Xiaoma Gaming",
-  "team_b": "Baatarz",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-838fb5e5-d937-48a9-9aa2-d0b86938ad94",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Olympus",
-  "team_b": "NineFly Esports",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-8cd5f766-649b-4965-9b93-8e4757079855",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "NuTorious",
-  "team_b": "Desi Boyz",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-984e5f0b-5ad3-4340-9a2b-d31f0b8333e4",
-  "date": "2026-06-09",
-  "competition": "S57 NA Intermediate Central - Playoffs A",
-  "team_a": "TenToesDown",
-  "team_b": "US Navy Esports",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-aaca24ce-113a-4b37-80ac-4bc0556e125a",
-  "date": "2026-06-09",
-  "competition": "S57 NA Main Central - Playoffs",
-  "team_a": "Priority",
-  "team_b": "NXG Esports",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-bcf5a840-8816-4c42-9430-e0544b68f5b1",
-  "date": "2026-06-09",
-  "competition": "S57 NA Main Central - Playoffs",
-  "team_a": "Zealous",
-  "team_b": "Elation",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-c1f9cf0d-be15-4474-aed0-6173f0e71ecf",
-  "date": "2026-06-09",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Iowa Stormboar",
-  "team_b": "Beyond Limits",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-d0132d40-94af-45cf-9b37-c3ee5e3a0871",
-  "date": "2026-06-09",
-  "competition": "S57 NA Main Central - Playoffs",
-  "team_a": "Fathom Gaming",
-  "team_b": "Skyline",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-d15cf8a3-7f29-492f-8c4b-1068aa2645fa",
-  "date": "2026-06-09",
-  "competition": "S57 NA Open9-10 Central - Playoffs A",
-  "team_a": "Festina Lente",
-  "team_b": "FoxtrotAlpha",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "C",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-fd5de492-0e2e-4261-8a23-ff2328dc28aa",
-  "date": "2026-06-09",
-  "competition": "S57 NA Open9-10 Central - Playoffs A",
-  "team_a": "Zetta",
-  "team_b": "GG",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "C",
   "source": "faceit-league"
  }
 ]
