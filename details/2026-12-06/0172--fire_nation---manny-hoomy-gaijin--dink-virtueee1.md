@@ -27,11 +27,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-03 | ODIN | L | 1-2 | S59 NA Intermediate Central - Playoffs | B | faceit-league | 1.00 | 1.11 | 1.00 | 1.11 | 0.00 | 0.00 | -47.3 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-12-01 | Adria eSports | W | 2-1 | S59 NA Intermediate Central - Playoffs | B | faceit-league | 1.00 | 1.11 | 1.00 | 1.11 | 0.13 | 1.11 | +64.5 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-11-20 | Casual Mature Gamers | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -59.3 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, hoomy |
-| 2026-11-13 | NetanYAHOO | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +59.0 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, hoomy |
+| 2026-11-13 | NetanYAHOO | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +59.1 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, hoomy |
 | 2026-11-11 | Solbound | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.07 | 1.05 | +81.5 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, hoomy |
 | 2026-11-06 | FlockMunchers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.11 | 1.05 | +61.2 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, gaijin |
-| 2026-11-04 | Cream Team | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +100.0 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, gaijin |
-| 2026-10-30 | RH Help Desk | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.00 | 0.00 | -158.8 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, gaijin |
+| 2026-11-04 | Cream Team | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +100.1 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, gaijin |
+| 2026-10-30 | RH Help Desk | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.00 | 0.00 | -158.9 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, gaijin |
 | 2026-10-28 | pasta fazool | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.09 | 0.99 | +92.2 | -manny, SUSUUUUUUUUU, Virtueee1, dav1daN, hoomy |
 | 2026-10-27 | Grandpa Berets | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.05 | 1.00 | 0.98 | 0.12 | 0.98 | +2.4 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-10-21 | Climbers | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.00 | 0.00 | -275.4 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | fiveB | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +7.6 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-10-07 | Boop Boop Gang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.10 | 0.84 | +4.8 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-09-19 | makeSHIFT | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.68 | 1.04 | 1.00 | 0.70 | 0.00 | 0.00 | -155.1 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
-| 2026-09-18 | The Kerbins | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.67 | 1.04 | 1.00 | 0.70 | 0.09 | 0.70 | +62.1 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
+| 2026-09-18 | The Kerbins | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.67 | 1.04 | 1.00 | 0.70 | 0.09 | 0.70 | +62.2 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-09-17 | Black Dragon Society | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.66 | 1.04 | 1.00 | 0.69 | 0.05 | 0.69 | +86.0 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-09-15 | MEET THE WALL - DEAD | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.65 | 1.04 | 1.00 | 0.68 | 0.02 | 0.68 | +147.4 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |
 | 2026-09-04 | Koi Pond | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.60 | 0.05 | 0.60 | +162.3 | -manny, SUSUUUUUUUUU, Virtueee1, gaijin, hoomy |

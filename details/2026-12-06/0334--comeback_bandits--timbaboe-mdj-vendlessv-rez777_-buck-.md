@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | monitor off | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +115.8 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |
 | 2026-10-27 | house | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.05 | 1.00 | 0.98 | 0.12 | 0.98 | +64.1 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |
 | 2026-10-21 | de_throne | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.06 | 0.94 | +113.4 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |
-| 2026-10-16 | Solbound | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -206.8 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |
+| 2026-10-16 | Solbound | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -206.9 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |
 | 2026-10-14 | Sodium | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -89.2 | BucK-, Rybreadd, Timbaboe, VEndlessV, Zumo |
 | 2026-10-09 | APEX | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -70.0 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |
 | 2026-10-07 | Arnes Wit Attitudes | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -9.5 | BucK-, Rybreadd, Timbaboe, VEndlessV, misinformed |

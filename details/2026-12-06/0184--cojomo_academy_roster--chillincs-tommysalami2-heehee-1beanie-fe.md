@@ -25,8 +25,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-28 | Climbers | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.04 | 0.53 | +15.8 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
-| 2026-08-26 | Lan Bears | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.03 | 0.52 | +141.8 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
-| 2026-08-21 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -153.7 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
+| 2026-08-26 | Lan Bears | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.03 | 0.52 | +141.9 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
+| 2026-08-21 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -153.8 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
 | 2026-08-19 | ItAintOverYet | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.06 | 0.47 | +128.8 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
 | 2026-08-14 | Team Deathgrip | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.03 | 0.44 | +5.9 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |
 | 2026-08-12 | NATIONAL CS UNI | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.05 | 0.43 | +138.7 | 1Beanie, Females, KINGOFCACHE, b00mslang, chillincs |

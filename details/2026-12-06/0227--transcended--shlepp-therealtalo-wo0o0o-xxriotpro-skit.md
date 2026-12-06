@@ -38,7 +38,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | Grandpa Berets | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.00 | 0.00 | -199.8 | Gloomy17, LazerRadical, Shlepp, TheRealTalo, xxriotpro |
 | 2026-10-15 | Sodium | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.85 | 1.05 | 1.00 | 0.90 | 0.11 | 0.90 | +215.8 | LazerRadical, Shlepp, TheRealTalo, skittle-, xxriotpro |
 | 2026-10-14 | deez | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -113.7 | Gloomy17, LazerRadical, Shlepp, TheRealTalo, xxriotpro |
-| 2026-10-09 | ItAintOverYet | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -364.9 | Gloomy17, LazerRadical, Shlepp, TheRealTalo, xxriotpro |
+| 2026-10-09 | ItAintOverYet | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -365.0 | Gloomy17, LazerRadical, Shlepp, TheRealTalo, xxriotpro |
 | 2026-10-08 | FourStrokeGang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +2.1 | Gloomy17, LazerRadical, Shlepp, TheRealTalo, xxriotpro |
 | 2026-09-10 | Comeback Bandits | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.62 | 1.04 | 1.00 | 0.64 | 0.05 | 0.64 | +98.9 | Shlepp, TheRealTalo, ZePh, skittle-, xxriotpro |
 | 2026-09-03 | Coop De Grace | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.57 | 1.04 | 1.00 | 0.59 | 0.02 | 0.59 | +125.1 | Shlepp, TheRealTalo, Wo0o0o, skittle-, xxriotpro |

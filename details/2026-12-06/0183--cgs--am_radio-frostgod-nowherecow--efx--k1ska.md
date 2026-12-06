@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-03 | Mystic Monkeys | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.04 | 1.00 | +157.1 | -EFX-, Frostgod, The_Skum, alxndr, k1skanation |
 | 2026-12-01 | LetsWinGaming | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +61.1 | -EFX-, Frostgod, The_Skum, alxndr, k1skanation |
 | 2026-11-29 | Frailpeeks Clan | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.04 | 1.00 | +173.0 | -EFX-, AM_RADIO, Frostgod, alxndr, k1skanation |
-| 2026-09-07 | Hog Crankers | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.60 | 1.00 | 1.00 | 0.60 | 0.00 | 0.00 | -127.7 | -EFX-, AM_RADIO, Frostgod, The_Skum, k1skanation |
+| 2026-09-07 | Hog Crankers | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.60 | 1.00 | 1.00 | 0.60 | 0.00 | 0.00 | -127.8 | -EFX-, AM_RADIO, Frostgod, The_Skum, k1skanation |
 | 2026-09-02 | Slorp Corp Ltd | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.01 | 0.56 | +240.8 | AM_RADIO, Frostgod, NowhereCow, The_Skum, k1skanation |
 | 2026-07-14 | Ram Ranch | L | 0-2 | Counter Strike 2 at 2026 Esports Nations Cup: United States of America | C | faceit-tournament | 0.24 | 1.37 | 1.00 | 0.32 | 0.00 | 0.00 | -254.8 | -EFX-, AM_RADIO, Frostgod, NowhereCow, k1skanation |
 

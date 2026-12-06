@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-28 | Schadenfreude | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.01 | 0.58 | +123.2 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
+| 2026-08-28 | Schadenfreude | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.01 | 0.58 | +123.3 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-08-26 | The Homies | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -167.7 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-08-21 | Pro Lapse | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.01 | 0.53 | +145.3 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-08-19 | puggin4seb | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -244.1 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
@@ -32,7 +32,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | Solace | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -92.0 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-08-07 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -32.6 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-08-05 | NYX | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -120.5 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
-| 2026-07-30 | The Burger People | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.00 | 0.00 | -125.7 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
+| 2026-07-30 | The Burger People | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.00 | 0.00 | -125.8 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-07-29 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.07 | 0.36 | +113.0 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-07-28 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.32 | 1.10 | 1.00 | 0.36 | 0.04 | 0.36 | +184.5 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |
 | 2026-07-23 | Courage | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.29 | 1.10 | 1.00 | 0.32 | 0.02 | 0.32 | +255.0 | 7obyhh, Glen, Hoellywood, L9_Sleuth, M0B |

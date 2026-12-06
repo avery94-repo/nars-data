@@ -4,14 +4,14 @@ Roster: JaCKxDDD1, B1gDaddyA, Gumboot, MrMutton, hostage1337
 NARS Rank: 112 of 444
 
 Final Rating: 1653.4
-Seeded Start: 1451.8
-H2H Adjustment: +201.6
+Seeded Start: 1451.9
+H2H Adjustment: +201.5
 
-Final Rating (1653.4) = Seeded Start (1451.8) + H2H Adjustment (+201.6)
+Final Rating (1653.4) = Seeded Start (1451.9) + H2H Adjustment (+201.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.251 x 1400 = 1451.8
+                = 1100 + 0.251 x 1400 = 1451.9
 
 seed_factor 0.251 = 0.25 x Tier Exposure (0.117) + 0.50 x Quality Wins (0.098) + 0.25 x Opponent Network (0.693)
 
@@ -42,9 +42,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | YHTR | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -6.8 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
 | 2026-08-26 | Yogaball Frags | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.00 | 0.00 | -85.1 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
 | 2026-08-21 | gooshedd | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.01 | 0.52 | +92.1 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
-| 2026-08-15 | Kaos | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.48 | 0.06 | 0.48 | +191.7 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
+| 2026-08-15 | Kaos | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.48 | 0.06 | 0.48 | +191.8 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
 | 2026-08-12 | Florida Man | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.00 | 0.00 | -122.3 | Gumboot, JaCKxDDD1, MrMutton, SnowConeYeti, hostage1337 |
-| 2026-08-07 | Friendly Fire | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.00 | 0.00 | -127.3 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
+| 2026-08-07 | Friendly Fire | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.00 | 0.00 | -127.4 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
 | 2026-08-05 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.01 | 0.41 | +55.4 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, hostage1337 |
 | 2026-07-31 | strawberry poptarts | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.00 | 0.00 | -93.2 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, MrMutton |
 | 2026-07-29 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.00 | 0.00 | -51.4 | B1gDaddyA, CMX-, Gumboot, JaCKxDDD1, MrMutton |

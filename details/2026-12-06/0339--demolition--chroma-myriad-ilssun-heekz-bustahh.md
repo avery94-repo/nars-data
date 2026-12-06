@@ -3,11 +3,11 @@ Team Name: Demolition
 Roster: chroma, myriad, ilssuN, heekz, bustahh
 NARS Rank: 339 of 444
 
-Final Rating: 1105.1
+Final Rating: 1105.0
 Seeded Start: 1186.2
-H2H Adjustment: -81.1
+H2H Adjustment: -81.2
 
-Final Rating (1105.1) = Seeded Start (1186.2) + H2H Adjustment (-81.1)
+Final Rating (1105.0) = Seeded Start (1186.2) + H2H Adjustment (-81.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-02 | FlyQuest RED | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.77 | 0.00 | 0.00 | -0.7 | bustahh, chroma, flowerboy, heekz, ilssuN |
 | 2026-08-28 | North Forge | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.00 | 0.00 | -0.6 | bustahh, chroma, flowerboy, heekz, ilssuN |
 | 2026-08-27 | Diggers | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.77 | 0.00 | 0.00 | -7.3 | bustahh, chroma, flowerboy, heekz, ilssuN |
-| 2026-08-26 | NineFlyeSports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -15.5 | bustahh, chroma, flowerboy, heekz, ilssuN |
+| 2026-08-26 | NineFlyeSports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -15.6 | bustahh, chroma, flowerboy, heekz, ilssuN |
 | 2026-08-21 | academy 4 gifted children | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -9.2 | bustahh, chroma, flowerboy, heekz, ilssuN |
 | 2026-08-14 | Shadow Wizard Money Gang | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -125.6 | bustahh, chroma, flowerboy, heekz, ilssuN |
 | 2026-08-13 | Holy Squid Empire | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.47 | 1.00 | 0.63 | 0.00 | 0.00 | -54.8 | bustahh, chroma, flowerboy, heekz, ilssuN |

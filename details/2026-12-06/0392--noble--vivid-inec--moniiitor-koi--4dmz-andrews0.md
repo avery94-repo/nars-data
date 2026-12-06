@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Shortbus Bosses | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -29.1 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
 | 2026-11-29 | Friendship Force | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +174.0 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
-| 2026-11-25 | FeFe Fan Club | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -76.2 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
+| 2026-11-25 | FeFe Fan Club | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -76.1 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
 | 2026-09-04 | APEX | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.58 | 1.06 | 1.00 | 0.62 | 0.00 | 0.00 | -67.2 | -Pokas, AndrewS05, JayHP, koi-, vivid-inec- |
 | 2026-09-02 | fast8 | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.06 | 1.00 | 0.60 | 0.00 | 0.00 | -184.4 | -Pokas, AndrewS05, koi-, moniiitor, vivid-inec- |
 

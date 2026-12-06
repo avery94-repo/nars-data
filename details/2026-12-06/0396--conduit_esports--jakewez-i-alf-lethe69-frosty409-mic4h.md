@@ -28,9 +28,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | GoopT | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.03 | 0.47 | +159.1 | Frosty409, JakeWez, Lethe69, i-alf, mic4h |
 | 2026-08-14 | redtyfguhoj | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -107.7 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-08-12 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -84.7 | Frosty409, ImminentG, JakeWez, i-alf, marpee- |
-| 2026-08-07 | on disability | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +273.8 | Frosty409, ImminentG, JakeWez, Lethe69, mic4h |
+| 2026-08-07 | on disability | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +273.9 | Frosty409, ImminentG, JakeWez, Lethe69, mic4h |
 | 2026-08-05 | Climbers | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -161.1 | Frosty409, ImminentG, JakeWez, Lethe69, mic4h |
-| 2026-07-31 | GOMI dot CLUB | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.00 | 0.00 | -280.9 | Frosty409, ImminentG, JakeWez, i-alf, mic4h |
+| 2026-07-31 | GOMI dot CLUB | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.00 | 0.00 | -281.0 | Frosty409, ImminentG, JakeWez, i-alf, mic4h |
 | 2026-07-29 | GoonAssOldheads | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.03 | 0.33 | +48.8 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-07-26 | mas paspas | L | 0-1 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.00 | 0.00 | -169.5 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-07-25 | HeadShot Esports | W | W/O | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.03 | 0.35 | +75.7 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |

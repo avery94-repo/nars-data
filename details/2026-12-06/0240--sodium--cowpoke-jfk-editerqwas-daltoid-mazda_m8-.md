@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | TOP SHELF WHIFFERS | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-07 | LAF | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -242.1 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
 | 2026-09-10 | The ESEA Clout Tokens | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.08 | 0.68 | +136.0 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
-| 2026-09-08 | STIM | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.67 | 0.03 | 0.67 | +114.0 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
-| 2026-09-06 | SSP | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.66 | 0.02 | 0.66 | +66.5 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
+| 2026-09-08 | STIM | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.67 | 0.03 | 0.67 | +114.1 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
+| 2026-09-06 | SSP | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.66 | 0.02 | 0.66 | +66.6 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

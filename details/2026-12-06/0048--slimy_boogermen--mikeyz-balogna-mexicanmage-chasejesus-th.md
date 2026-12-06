@@ -4,14 +4,14 @@ Roster: Mikeyz, balogna, mexicanMAGE, chaseJESUS, thanosboy
 NARS Rank: 48 of 444
 
 Final Rating: 1878.3
-Seeded Start: 1418.4
-H2H Adjustment: +459.9
+Seeded Start: 1418.3
+H2H Adjustment: +460.0
 
-Final Rating (1878.3) = Seeded Start (1418.4) + H2H Adjustment (+459.9)
+Final Rating (1878.3) = Seeded Start (1418.3) + H2H Adjustment (+460.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.227 x 1400 = 1418.4
+                = 1100 + 0.227 x 1400 = 1418.3
 
 seed_factor 0.227 = 0.25 x Tier Exposure (0.123) + 0.50 x Quality Wins (0.158) + 0.25 x Opponent Network (0.471)
 
@@ -28,8 +28,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | Sharp | L | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-07 | NZ Gaming | L | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-09-16 | NuTorious | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.66 | 1.55 | 1.00 | 1.02 | 0.00 | 0.00 | -40.3 | Mikeyz, chaseJESUS, siN_ZJ, thanosboy, vastatio |
-| 2026-09-15 | NuTorious | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.65 | 1.60 | 1.00 | 1.04 | 0.00 | 0.00 | -76.0 | core 3/5 |
-| 2026-09-13 | Holy Squid Empire | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.64 | 1.55 | 1.00 | 0.99 | 0.20 | 0.99 | +88.6 | --perhaps, Mikeyz, siN_ZJ, thanosboy, vastatio |
+| 2026-09-15 | NuTorious | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.65 | 1.60 | 1.00 | 1.04 | 0.00 | 0.00 | -76.1 | core 3/5 |
+| 2026-09-13 | Holy Squid Empire | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.64 | 1.55 | 1.00 | 0.99 | 0.20 | 0.99 | +88.7 | --perhaps, Mikeyz, siN_ZJ, thanosboy, vastatio |
 | 2026-09-04 | Endless Esports | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.55 | 1.00 | 0.89 | 0.18 | 0.89 | +73.7 | Mikeyz, chaseJESUS, siN_ZJ, thanosboy, vastatio |
 | 2026-09-03 | Club 333 | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.57 | 1.55 | 1.00 | 0.88 | 0.00 | 0.00 | -172.2 | CHIMPPP, Mikeyz, siN_ZJ, thanosboy, vastatio |
 | 2026-08-29 | EMPIRE | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.54 | 1.47 | 1.00 | 0.80 | 0.62 | 0.80 | +185.2 | --perhaps, Mikeyz, chaseJESUS, thanosboy, vastatio |

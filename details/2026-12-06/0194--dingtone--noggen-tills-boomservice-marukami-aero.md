@@ -34,12 +34,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-06 | Cream Team | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +45.3 | BoomService, Marukami, Tills, aero, s4bre |
 | 2026-11-05 | Kodaks Lettuce | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.08 | 1.04 | +102.9 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-10-30 | FourStrokeGang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +6.8 | BoomService, Marukami, Tills, aero, noggen |
-| 2026-10-28 | WhiteBoyWinter | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.12 | 0.99 | +288.1 | BoomService, Marukami, Tills, aero, noggen |
-| 2026-10-14 | OnThaGear | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -90.6 | BoomService, Marukami, Tills, aero, noggen |
+| 2026-10-28 | WhiteBoyWinter | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.12 | 0.99 | +288.2 | BoomService, Marukami, Tills, aero, noggen |
+| 2026-10-14 | OnThaGear | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -90.7 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-10-09 | Mud Wizards | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -134.7 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-10-07 | Bad Jawn | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -214.6 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-12 | KIS | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.63 | 1.01 | 1.00 | 0.63 | 0.00 | 0.00 | -210.1 | BoomService, Marukami, Tills, aero, noggen |
-| 2026-09-10 | RAZED | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.62 | 1.01 | 1.00 | 0.62 | 0.02 | 0.62 | +124.9 | BoomService, Marukami, Tills, aero, noggen |
+| 2026-09-10 | RAZED | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.62 | 1.01 | 1.00 | 0.62 | 0.02 | 0.62 | +125.0 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-08 | T Shirt Material | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.60 | 1.01 | 1.00 | 0.61 | 0.02 | 0.61 | +92.4 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-06 | Symbiose | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.59 | 1.01 | 1.00 | 0.59 | 0.04 | 0.59 | +113.2 | Marukami, Tills, aero, noggen, s4bre |
 | 2026-09-04 | fiveB | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.58 | 0.00 | 0.00 | -189.4 | BoomService, Marukami, Tills, aero, noggen, signifcnt |

@@ -42,12 +42,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Kings Gambit | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.00 | 0.00 | -252.5 | Char, Ghost_Wraith, PeaseCentral, Swatt-, lckr |
 | 2026-09-08 | Salsas Mazzin Crew | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.60 | 1.16 | 1.00 | 0.70 | 0.00 | 0.00 | -115.5 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-09-06 | Distinguished Ducks | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.04 | 0.68 | +1.7 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-09-04 | Team Amplus | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.67 | 0.00 | 0.00 | -157.5 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-08-28 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -118.0 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-09-04 | Team Amplus | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.67 | 0.00 | 0.00 | -157.6 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-08-28 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -118.1 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-26 | Sedated | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -173.0 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-08-21 | absolute cinema | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.03 | 0.53 | +85.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-08-21 | absolute cinema | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.03 | 0.53 | +85.5 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-19 | Asoka | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.11 | 0.52 | +102.5 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-08-14 | Skyline | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -155.8 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-08-14 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -155.8 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-12 | Wolves | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.06 | 0.47 | +238.1 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-07 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -129.6 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-05 | Kairo | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.06 | 0.42 | +74.5 | Char, PeaseCentral, S1eep, Swatt-, lckr |

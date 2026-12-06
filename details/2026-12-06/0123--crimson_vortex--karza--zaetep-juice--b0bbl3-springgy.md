@@ -39,13 +39,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-29 | DadDick Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.14 | 1.00 | +24.2 | Gnat, Heavydevil69, Karza-, Zander01, zaetep |
 | 2026-10-28 | WhalersOnDaMoon | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -86.9 | Gnat, Heavydevil69, Karza-, Zander01, zaetep |
 | 2026-10-21 | Shaboing Boing Bandits | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.09 | 0.94 | +21.8 | Gnat, Heavydevil69, Karza-, Zander01, zaetep |
-| 2026-10-14 | DESPAIR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.00 | 0.00 | -98.4 | Gnat, Heavydevil69, Karza-, Zander01, wiggless |
+| 2026-10-14 | DESPAIR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.00 | 0.00 | -98.5 | Gnat, Heavydevil69, Karza-, Zander01, wiggless |
 | 2026-10-07 | Saltcrew | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.08 | 0.84 | +74.5 | Gnat, Heavydevil69, Karza-, Zander01, zaetep |
 | 2026-09-10 | OnlyFans | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.62 | 1.09 | 1.00 | 0.67 | 0.00 | 0.00 | -63.2 | Heavydevil69, Karza-, Zander01, juice-, zaetep |
 | 2026-09-06 | VOID ALUNE | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.00 | 0.00 | -30.3 | Heavydevil69, Karza-, Zander01, b0bbl3, zaetep |
 | 2026-09-04 | YHTR | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.58 | 1.09 | 1.00 | 0.63 | 0.11 | 0.63 | +97.1 | Heavydevil69, Karza-, Zander01, b0bbl3, juice-, zaetep |
 | 2026-08-19 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -148.5 | Heavydevil69, Karza-, Zander01, juice-, zaetep |
-| 2026-08-12 | Kinetic | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.07 | 0.46 | +170.8 | Heavydevil69, Karza-, Zander01, juice-, zaetep |
+| 2026-08-12 | Kinetic | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.07 | 0.46 | +170.9 | Heavydevil69, Karza-, Zander01, juice-, zaetep |
 | 2026-08-11 | penazoid | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.45 | 0.07 | 0.45 | +126.5 | Heavydevil69, Karza-, Zander01, juice-, zaetep |
 | 2026-07-31 | Manx Recovery Program | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.02 | 0.37 | +270.3 | Heavydevil69, Karza-, Zander01, juice-, zaetep |
 | 2026-07-28 | Over Your Head | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.32 | 1.08 | 1.00 | 0.35 | 0.00 | 0.00 | -3.3 | Heavydevil69, Karza-, Zander01, juice-, zaetep |

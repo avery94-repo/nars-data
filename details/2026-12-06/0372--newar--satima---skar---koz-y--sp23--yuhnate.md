@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-12-01 | Bottom Fraggers Anonymous | L | 1-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -186.3 | --Skar--, -SP23-, ChambaKillZ, Satima, koz-y |
+| 2026-12-01 | Bottom Fraggers Anonymous | L | 1-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -186.4 | --Skar--, -SP23-, ChambaKillZ, Satima, koz-y |
 | 2026-11-25 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-25 | Dashs Daddies | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -278.3 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
 | 2026-09-11 | Over 30 | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.62 | 1.00 | 1.00 | 0.62 | 0.00 | 0.00 | -141.3 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |

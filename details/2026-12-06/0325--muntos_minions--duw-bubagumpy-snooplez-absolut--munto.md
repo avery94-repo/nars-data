@@ -34,10 +34,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | Veniversum | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -62.9 | Bubagumpy, Snooplez, absolut-, munto, noodleheadd |
 | 2026-10-27 | Biggie Cheese Fan Club | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.05 | 1.00 | 0.98 | 0.00 | 0.00 | -60.7 | Snooplez, absolut-, duw, kil0, munto |
 | 2026-10-21 | Mud Wizards | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.11 | 0.94 | +96.3 | Snooplez, absolut-, duw, kil0, munto |
-| 2026-10-16 | CN Chill Boyz | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.06 | 0.90 | +352.1 | Belloq, Snooplez, duw, kil0, munto |
+| 2026-10-16 | CN Chill Boyz | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.06 | 0.90 | +352.2 | Belloq, Snooplez, duw, kil0, munto |
 | 2026-10-14 | UncsStillGotIt | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -12.3 | Belloq, Snooplez, duw, kil0, munto |
 | 2026-10-09 | OPOZIT | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-09-10 | Samantha 4 | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -107.8 | Snooplez, absolut-, duw, kil0, munto |
+| 2026-09-10 | Samantha 4 | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -107.9 | Snooplez, absolut-, duw, kil0, munto |
 | 2026-09-06 | CN Chill Boyz | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.59 | 1.10 | 1.00 | 0.65 | 0.00 | 0.00 | -154.4 | Snooplez, absolut-, duw, kil0, munto |
 | 2026-09-04 | washed | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.58 | 1.10 | 1.00 | 0.64 | 0.02 | 0.64 | +227.5 | Snooplez, absolut-, duw, kil0, munto |
 

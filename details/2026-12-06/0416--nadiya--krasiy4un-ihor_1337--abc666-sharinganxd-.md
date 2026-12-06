@@ -3,11 +3,11 @@ Team Name: NADIYA
 Roster: krasiy4un, ihor_1337, -abc666, SharinganXD, dek1ing
 NARS Rank: 416 of 444
 
-Final Rating: 816.5
+Final Rating: 816.4
 Seeded Start: 1139.1
-H2H Adjustment: -322.6
+H2H Adjustment: -322.7
 
-Final Rating (816.5) = Seeded Start (1139.1) + H2H Adjustment (-322.6)
+Final Rating (816.4) = Seeded Start (1139.1) + H2H Adjustment (-322.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-26 | HammerHeads | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.00 | 0.00 | -61.4 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
-| 2026-08-21 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -45.1 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
+| 2026-08-21 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -45.0 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-19 | Diamond Mental | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -91.6 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-14 | STFDYSAB | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -7.0 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-12 | DOFUS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.00 | 0.00 | -8.7 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |

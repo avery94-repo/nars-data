@@ -3,11 +3,11 @@ Team Name: Shimmer
 Roster: 174AVA, Ridge, Stx, alicerawr, jjuna
 NARS Rank: 129 of 444
 
-Final Rating: 1615.6
+Final Rating: 1615.5
 Seeded Start: 1390.8
-H2H Adjustment: +224.8
+H2H Adjustment: +224.7
 
-Final Rating (1615.6) = Seeded Start (1390.8) + H2H Adjustment (+224.8)
+Final Rating (1615.5) = Seeded Start (1390.8) + H2H Adjustment (+224.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -38,19 +38,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-27 | Knox Esports | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.52 | 1.33 | 1.00 | 0.70 | 0.04 | 0.70 | +9.0 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-08-26 | Elusive | L | 1-2 | VRS-tracked 2026-08 | A | vrs | 0.52 | 1.60 | 1.00 | 0.83 | 0.00 | 0.00 | -75.0 | core 3/5 |
 | 2026-08-25 | Iowa Stormboar | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.51 | 1.60 | 1.00 | 0.82 | 0.00 | 0.00 | -25.1 | core 3/5 |
-| 2026-08-24 | Beyond Limits | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.50 | 1.33 | 1.00 | 0.67 | 0.00 | 0.00 | -80.2 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
+| 2026-08-24 | Beyond Limits | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.50 | 1.33 | 1.00 | 0.67 | 0.00 | 0.00 | -80.3 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-08-20 | Firstwave | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.64 | 0.11 | 0.64 | +15.1 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-08-19 | SOLA GAMING | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.02 | 0.69 | +0.2 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
-| 2026-08-17 | Swole Patrol | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.33 | 1.00 | 0.61 | 0.14 | 0.61 | +106.3 | Ridge, Serendipity, Stx, alicerawr, jjuna |
+| 2026-08-17 | Swole Patrol | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.33 | 1.00 | 0.61 | 0.14 | 0.61 | +106.4 | Ridge, Serendipity, Stx, alicerawr, jjuna |
 | 2026-08-16 | Koi Pond | W | 1-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.04 | 0.45 | +93.9 | Ridge, Stx, auraZERA666, jjuna, mira |
 | 2026-08-16 | NYX | W | 1-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.04 | 0.00 | +5.9 | Ridge, Stx, auraZERA666, jjuna, mira |
 | 2026-08-16 | Axial | W | 1-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.22 | 0.45 | +13.7 | Ridge, Stx, auraZERA666, jjuna, mira |
 | 2026-08-13 | Elation | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.47 | 1.00 | 0.63 | 0.00 | 0.00 | -270.6 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-08-13 | Fathom Gaming | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.33 | 1.00 | 0.57 | 0.21 | 0.57 | +341.0 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
-| 2026-08-12 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.00 | 0.00 | -90.7 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
-| 2026-08-11 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.61 | 0.00 | 0.00 | -120.5 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
+| 2026-08-12 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.00 | 0.00 | -90.8 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
+| 2026-08-11 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.61 | 0.00 | 0.00 | -120.6 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-08-06 | Desi Boyz | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.57 | 0.00 | 0.00 | -2.8 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
-| 2026-08-03 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.36 | 1.47 | 1.00 | 0.54 | 0.00 | 0.00 | -158.5 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
+| 2026-08-03 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.36 | 1.47 | 1.00 | 0.54 | 0.00 | 0.00 | -158.6 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-07-30 | Elusive | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.50 | 0.00 | 0.00 | -99.7 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-07-19 | NYX | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.02 | 0.00 | +1.7 | Ridge, Stx, alicerawr, auraZERA666, jjuna |
 | 2026-07-19 | Koi Pond | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.02 | 0.00 | +11.1 | Ridge, Stx, alicerawr, auraZERA666, jjuna |

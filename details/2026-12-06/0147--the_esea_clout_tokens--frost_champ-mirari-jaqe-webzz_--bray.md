@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-13 | Green Grove Retirement | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +129.2 | -bray, Frost_Champ, JAQe, Mexi, mirari |
 | 2026-11-11 | NetanYAHOO | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -73.0 | Frost_Champ, JAQe, Mexi, mirari, webzz_ |
 | 2026-11-06 | MONARCH | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +15.4 | -bray, Frost_Champ, JAQe, Mexi, mirari |
-| 2026-11-04 | Defaulting | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +106.4 | Frost_Champ, JAQe, Mexi, mirari, webzz_ |
+| 2026-11-04 | Defaulting | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +106.5 | Frost_Champ, JAQe, Mexi, mirari, webzz_ |
 | 2026-10-30 | GoopT | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +17.7 | -bray, Frost_Champ, JAQe, Mexi, mirari |
 | 2026-10-29 | Thrash | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +28.6 | -bray, Frost_Champ, JAQe, mirari, webzz_ |
 | 2026-10-28 | Will of Dih | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +96.4 | Frost_Champ, JAQe, Mexi, mirari, webzz_ |

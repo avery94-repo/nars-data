@@ -1,17 +1,17 @@
 ### Roster Details
 Team Name: 027fam
 Roster: JKronic, veygo, makku, Peachy-, Kranoli-
-NARS Rank: 330 of 444
+NARS Rank: 331 of 444
 
-Final Rating: 1113.5
-Seeded Start: 1217.8
+Final Rating: 1113.4
+Seeded Start: 1217.7
 H2H Adjustment: -104.3
 
-Final Rating (1113.5) = Seeded Start (1217.8) + H2H Adjustment (-104.3)
+Final Rating (1113.4) = Seeded Start (1217.7) + H2H Adjustment (-104.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.084 x 1400 = 1217.8
+                = 1100 + 0.084 x 1400 = 1217.7
 
 seed_factor 0.084 = 0.25 x Tier Exposure (0.099) + 0.50 x Quality Wins (0.023) + 0.25 x Opponent Network (0.191)
 
@@ -31,13 +31,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-05 | Feistein | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.00 | 0.00 | -2.4 | Jpp, Peachy-, Tori, makku, veygo |
 | 2026-11-05 | KODEX ESPORTS | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.00 | 0.00 | -20.5 | Jpp, Peachy-, Tori, makku, veygo |
 | 2026-10-28 | Axial | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.00 | 0.00 | -17.0 | Jpp, Peachy-, Tori, makku, veygo |
-| 2026-10-16 | NZ Gaming | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.27 | 0.00 | 0.00 | -32.7 | Jpp, Peachy-, Tori, makku, veygo |
+| 2026-10-16 | NZ Gaming | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.26 | 0.00 | 0.00 | -32.7 | Jpp, Peachy-, Tori, makku, veygo |
 | 2026-10-15 | NXG Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.48 | 1.00 | 1.26 | 0.00 | 0.00 | -198.9 | Jpp, Peachy-, Tori, makku, veygo |
 | 2026-10-14 | ABG Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.25 | 0.14 | 1.25 | +397.7 | Jpp, Peachy-, Tori, makku, veygo |
 | 2026-08-28 | Brahmas | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.00 | 0.00 | -0.0 | Kranoli-, Peachy-, catoire, makku, veygo |
 | 2026-08-28 | Omen Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.00 | 0.00 | -0.3 | -Nik, JKronic, Peachy-, makku, veygo |
 | 2026-08-21 | North Forge | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -94.9 | -Nik, JKronic, Peachy-, makku, veygo |
-| 2026-08-20 | NineFlyeSports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.00 | 0.00 | -18.3 | -Nik, JKronic, Peachy-, makku, veygo |
+| 2026-08-20 | NineFlyeSports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.00 | 0.00 | -18.4 | -Nik, JKronic, Peachy-, makku, veygo |
 | 2026-08-19 | academy 4 gifted children | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -5.9 | -Nik, JKronic, Peachy-, makku, veygo |
 | 2026-08-18 | Ex-Tricksters | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.68 | 0.00 | 0.00 | -141.4 | -Nik, JKronic, Peachy-, makku, veygo |
 | 2026-08-14 | Pug Palace | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.10 | 0.64 | +145.8 | JKronic, Peachy-, ST7, makku, veygo |

@@ -37,7 +37,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.09 | 0.91 | +46.0 | Justic11, Plat, The0blivi0us, donkazoid, nowaIk |
 | 2026-10-14 | Tractors | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.18 | 0.89 | +106.9 | Justic11, Plat, The0blivi0us, donkazoid, lizzaarrd |
 | 2026-10-09 | Big Fish | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.08 | 0.86 | +138.3 | Justic11, Plat, The0blivi0us, donkazoid, nowaIk |
-| 2026-10-08 | Kaos | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -381.7 | Justic11, Plat, donkazoid, nowaIk, viper14bite |
+| 2026-10-08 | Kaos | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -381.8 | Justic11, Plat, donkazoid, nowaIk, viper14bite |
 | 2026-09-12 | Over Your Head | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.63 | 1.09 | 1.00 | 0.69 | 0.00 | 0.00 | -65.3 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-09-11 | Evil Reunion | W | 1-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.62 | 1.09 | 1.00 | 0.68 | 0.04 | 0.68 | +155.6 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-09-08 | YHTR | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.60 | 1.09 | 1.00 | 0.66 | 0.12 | 0.66 | +107.3 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
@@ -57,6 +57,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-24 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.04 | 0.32 | +132.2 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-07-22 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.06 | 0.31 | +387.3 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-07-21 | Over Your Head | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.30 | 0.00 | 0.00 | -116.4 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
-| 2026-07-16 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.00 | 0.00 | -295.9 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
+| 2026-07-16 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.00 | 0.00 | -296.0 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

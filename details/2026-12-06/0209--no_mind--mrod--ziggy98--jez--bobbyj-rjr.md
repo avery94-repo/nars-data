@@ -32,7 +32,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-18 | Los Pollos Hermanos | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.67 | 1.00 | 1.00 | 0.67 | 0.05 | 0.67 | +125.1 | -jez-, Volk, Ziggy98, mROD-, rakata |
 | 2026-09-16 | Lesotho Space Force | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.66 | 1.00 | 1.00 | 0.66 | 0.02 | 0.66 | +141.3 | -jez-, Volk, Ziggy98, mROD-, rakata |
 | 2026-09-09 | Core 5 | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.02 | 0.61 | +108.6 | Volk, Ziggy98, bennyboy1, mROD-, rakata |
-| 2026-09-05 | Cheese Gummy Clusters | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.01 | 0.59 | +130.7 | -Cookiee-, -jez-, Volk, mROD-, rakata |
+| 2026-09-05 | Cheese Gummy Clusters | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.01 | 0.58 | +130.7 | -Cookiee-, -jez-, Volk, mROD-, rakata |
 | 2026-09-02 | Chud Esports | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.01 | 0.56 | +130.3 | -jez-, Volk, Ziggy98, mROD-, rakata |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

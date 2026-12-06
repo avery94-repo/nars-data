@@ -33,12 +33,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-05 | Chicken Coop | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.00 | 0.00 | -122.4 | Destro, Jachro, Tiski, ryn, xKold |
 | 2026-11-04 | my life be like | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.98 | 1.48 | 1.00 | 1.45 | 0.57 | 1.45 | +197.9 | Destro, Jachro, Tiski, ryn, xKold |
 | 2026-10-30 | Club 333 | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.95 | 1.48 | 1.00 | 1.40 | 1.02 | 1.40 | +79.3 | Destro, Jachro, Tiski, ryn, xKold |
-| 2026-10-28 | Holly Molly | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.40 | 0.00 | +86.3 | BATSPEED, Destro, Jachro, Tiski, xKold |
+| 2026-10-28 | Holly Molly | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.40 | 0.00 | +86.4 | BATSPEED, Destro, Jachro, Tiski, xKold |
 | 2026-10-27 | MASTER ONE | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.93 | 1.48 | 1.00 | 1.37 | 0.36 | 1.37 | +80.3 | Destro, Jachro, Tiski, ryn, xKold |
 | 2026-10-21 | Marsborne | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.00 | 0.00 | -0.1 | Destro, Jachro, Tiski, ryn, xKold |
 | 2026-10-20 | Beyond Limits | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.88 | 1.48 | 1.00 | 1.30 | 0.70 | 0.00 | +269.2 | Destro, Jachro, Tiski, ryn, xKold |
 | 2026-09-18 | Omen Esports | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.67 | 1.56 | 1.00 | 1.05 | 0.00 | 0.00 | -2.1 | Destro, Tiski, fatguy, ryn, xKold |
-| 2026-09-14 | FarmVille | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.01 | 0.00 | 0.00 | -0.5 | Destro, Springgy, Tiski, ryn, xKold |
+| 2026-09-14 | FarmVille | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.64 | 1.56 | 1.00 | 1.01 | 0.00 | 0.00 | -0.5 | Destro, Springgy, Tiski, ryn, xKold |
 | 2026-09-14 | FarmVille | L | 0-2 | Playoff - CROSSFIRE Season 6 | B | faceit-tournament | 0.64 | 1.52 | 1.00 | 0.98 | 0.00 | 0.00 | -0.6 | Destro, Springgy, Tiski, ryn, xKold |
 | 2026-09-11 | Holy Squid Empire | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.62 | 1.55 | 1.00 | 0.97 | 0.00 | 0.00 | -46.9 | Destro, Springgy, Tiski, ryn, xKold |
 | 2026-09-08 | O Fire | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.83 | 0.13 | 0.83 | +43.7 | Destro, Springgy, Tiski, ryn, xKold |
@@ -57,8 +57,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-13 | makeSHIFT | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.33 | 1.00 | 0.57 | 0.00 | 0.00 | -155.1 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
 | 2026-08-13 | Wanted Goons | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.33 | 1.00 | 0.57 | 0.00 | 0.00 | -187.2 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
 | 2026-08-12 | Shimmer | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.14 | 0.62 | +90.0 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
-| 2026-08-07 | Holly Molly | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.58 | 0.17 | 0.58 | +1.8 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
-| 2026-08-05 | Chicken Coop | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -104.8 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
+| 2026-08-07 | Holly Molly | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.17 | 0.57 | +1.8 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
+| 2026-08-05 | Chicken Coop | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -104.9 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
 | 2026-07-31 | Beyond Limits | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.27 | 0.51 | +418.9 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
 | 2026-07-29 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.00 | 0.00 | -10.6 | Destro, Driftzzzzz, Springgy, Tiski, xKold |
 | 2026-07-17 | Aspyre | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.47 | 1.00 | 0.37 | 0.00 | 0.00 | -256.3 | Destro, Driftzzzzz, Springgy, Tiski, xKold |

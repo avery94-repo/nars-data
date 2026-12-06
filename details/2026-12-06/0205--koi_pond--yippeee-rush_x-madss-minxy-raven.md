@@ -38,6 +38,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-16 | NYX | W | 1-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.04 | 0.45 | +34.8 | Fawx, Minxy, Rush_X, Syn, raven |
 | 2026-07-19 | Empressive | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.01 | 0.26 | +7.1 | Minxy, Rush_X, eLane, raven, yippeee |
 | 2026-07-19 | Shimmer | L | 0-1 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.00 | 0.00 | -11.6 | Minxy, Rush_X, eLane, raven, yippeee |
-| 2026-07-19 | NYX | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.02 | 0.00 | +181.5 | Minxy, Rush_X, eLane, raven, yippeee |
+| 2026-07-19 | NYX | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.02 | 0.00 | +181.6 | Minxy, Rush_X, eLane, raven, yippeee |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

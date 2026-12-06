@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | ABG Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.16 | 1.38 | +17.7 | -Kiri, DeSerT_PunK, Fortune_-, RoughFire, zBanss |
 | 2026-10-22 | Holy Squid Empire | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.90 | 1.48 | 1.00 | 1.32 | 0.00 | 0.00 | -84.1 | -Kiri, DeSerT_PunK, Fortune_-, RoughFire, rpm |
 | 2026-10-21 | Team Hyper | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.13 | 1.31 | +1.3 | -Kiri, DeSerT_PunK, Fortune_-, RoughFire, rpm |
-| 2026-10-20 | House Platypus ESC | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.88 | 1.48 | 1.00 | 1.30 | 0.00 | 0.00 | -169.9 | -Kiri, DeSerT_PunK, Fortune_-, RoughFire, rpm |
+| 2026-10-20 | House Platypus ESC | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.88 | 1.48 | 1.00 | 1.30 | 0.00 | 0.00 | -170.0 | -Kiri, DeSerT_PunK, Fortune_-, RoughFire, rpm |
 | 2026-10-13 | Hairy Scary Bandits | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.24 | 0.00 | 0.00 | -217.5 | DeSerT_PunK, Fortune_-, RoughFire, eutopia, replacedcar |
 | 2026-10-09 | Olympus | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.81 | 1.48 | 1.00 | 1.20 | 0.65 | 1.20 | +412.7 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
 | 2026-10-07 | Fathom Gaming | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.00 | 0.00 | -75.9 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
@@ -42,10 +42,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-26 | SOLA GAMING | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.03 | 0.76 | +1.3 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
 | 2026-08-21 | Celestial Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.25 | 0.71 | +135.7 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
 | 2026-08-19 | Olympus | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -0.0 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
-| 2026-08-19 | NXG Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -231.3 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
+| 2026-08-19 | NXG Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -231.4 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
 | 2026-08-12 | NineFly Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.06 | 0.62 | +93.5 | DeSerT_PunK, Fortune_-, RoughFire, replacedcar, rpm |
 | 2026-08-06 | North Forge | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.57 | 0.00 | 0.00 | -48.0 | DeSerT_PunK, Fortune_-, RoughFire, SaberCat, replacedcar |
-| 2026-08-05 | FlyQuest RED | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -239.3 | DeSerT_PunK, Fortune_-, RoughFire, SaberCat, replacedcar |
+| 2026-08-05 | FlyQuest RED | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -239.4 | DeSerT_PunK, Fortune_-, RoughFire, SaberCat, replacedcar |
 | 2026-07-30 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.50 | 0.05 | 0.50 | +2.0 | DeSerT_PunK, Fortune_-, RoughFire, SaberCat, replacedcar |
 | 2026-07-17 | New Legends | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.47 | 1.00 | 0.37 | 0.21 | 0.37 | +360.0 | DeSerT_PunK, Fortune_-, RoughFire, SaberCat, replacedcar |
 

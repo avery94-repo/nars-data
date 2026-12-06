@@ -4,14 +4,14 @@ Roster: xstakk, AstrayHito, tippyjdog, Zerkzzy, sonar
 NARS Rank: 418 of 444
 
 Final Rating: 806.6
-Seeded Start: 1222.7
-H2H Adjustment: -416.1 (capped at +-300, raw -416.0)
+Seeded Start: 1222.6
+H2H Adjustment: -416.0
 
-Final Rating (806.6) = Seeded Start (1222.7) + H2H Adjustment (-416.1)
+Final Rating (806.6) = Seeded Start (1222.6) + H2H Adjustment (-416.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.088 x 1400 = 1222.7
+                = 1100 + 0.088 x 1400 = 1222.6
 
 seed_factor 0.088 = 0.25 x Tier Exposure (0.074) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.248)
 
@@ -41,8 +41,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-17 | Goyim Gladiators | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.67 | 1.00 | 1.00 | 0.67 | 0.00 | 0.00 | -3.4 | AstrayHito, Doggzofwar, Zerkzzy, sonar, tippyjdog |
 | 2026-08-28 | NATIONAL CS UNI | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -170.8 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
 | 2026-08-26 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -0.0 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
-| 2026-08-21 | MakeYouSayLate | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -152.2 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
-| 2026-08-14 | TahMeow | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -155.4 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
+| 2026-08-21 | MakeYouSayLate | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -152.3 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
+| 2026-08-14 | TahMeow | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -155.5 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
 | 2026-08-12 | Conduit eSports | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.02 | 0.43 | +84.3 | AstrayHito, CharlesUU, Zerkzzy, sonar, tippyjdog |
 | 2026-08-07 | Moniseum | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.02 | 0.39 | +206.7 | AstrayHito, CharlesUU, Zerkzzy, iCEcREAMkILL, sonar |
 | 2026-08-05 | Rejects | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -68.2 | AstrayHito, CharlesUU, Zerkzzy, iCEcREAMkILL, sonar |

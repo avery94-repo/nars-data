@@ -38,7 +38,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | APEX | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.07 | 0.94 | +132.1 | Therman_, efme, p0se_, snoop_, uuwoo |
 | 2026-10-16 | Double Dink | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -252.5 | Therman_, efme, p0se_, snoop_, uuwoo |
 | 2026-10-14 | Alternate Earth | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.11 | 0.89 | +130.5 | Therman_, efme, p0se_, snoop_, uuwoo |
-| 2026-10-09 | Brick by Brick | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.86 | 0.06 | 0.86 | +181.0 | Therman_, efme, p0se_, snoop_, uuwoo |
+| 2026-10-09 | Brick by Brick | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +181.0 | Therman_, efme, p0se_, snoop_, uuwoo |
 | 2026-10-07 | 37U Passion | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-06 | For Fun Gamers | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.59 | 1.06 | 1.00 | 0.63 | 0.00 | 0.00 | -114.2 | ARK-DGM, Therman_, p0se_, snoop_, uuwoo |
 | 2026-09-04 | Boomhogs 2 | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.58 | 1.06 | 1.00 | 0.62 | 0.04 | 0.62 | +209.4 | ARK-DGM, Therman_, p0se_, snoop_, uuwoo |

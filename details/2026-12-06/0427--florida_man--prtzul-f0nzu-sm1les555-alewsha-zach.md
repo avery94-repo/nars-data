@@ -5,7 +5,7 @@ NARS Rank: 427 of 444
 
 Final Rating: 764.0
 Seeded Start: 1240.5
-H2H Adjustment: -476.5
+H2H Adjustment: -476.5 (capped at +-300, raw -476.6)
 
 Final Rating (764.0) = Seeded Start (1240.5) + H2H Adjustment (-476.5)
 

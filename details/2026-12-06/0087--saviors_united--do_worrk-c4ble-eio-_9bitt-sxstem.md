@@ -5,7 +5,7 @@ NARS Rank: 87 of 444
 
 Final Rating: 1708.5
 Seeded Start: 1255.8
-H2H Adjustment: +452.7
+H2H Adjustment: +452.7 (capped at +-300, raw +452.8)
 
 Final Rating (1708.5) = Seeded Start (1255.8) + H2H Adjustment (+452.7)
 
@@ -24,12 +24,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-15 | Bird Squishers | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.65 | 1.09 | 1.00 | 0.71 | 0.00 | 0.00 | -74.7 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
+| 2026-09-15 | Bird Squishers | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.65 | 1.09 | 1.00 | 0.71 | 0.00 | 0.00 | -74.8 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
 | 2026-09-08 | MASTER ONE | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.60 | 1.09 | 1.00 | 0.66 | 0.00 | 0.00 | -60.1 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
 | 2026-09-06 | Evil Reunion | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.03 | 0.64 | +179.0 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
-| 2026-09-04 | OnlyFans | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.58 | 1.09 | 1.00 | 0.63 | 0.04 | 0.63 | +214.5 | Do_Worrk, _9bitt, c4ble, eIo, endercat07 |
-| 2026-09-02 | Aers Money Crew | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.06 | 0.61 | +42.5 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
-| 2026-08-28 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -110.0 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
+| 2026-09-04 | OnlyFans | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.58 | 1.09 | 1.00 | 0.63 | 0.03 | 0.63 | +214.5 | Do_Worrk, _9bitt, c4ble, eIo, endercat07 |
+| 2026-09-02 | Aers Money Crew | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.06 | 0.61 | +42.6 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
+| 2026-08-28 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -110.1 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
 | 2026-08-26 | FUELED BY HATE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.07 | 0.56 | +71.2 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
 | 2026-08-21 | strawberry poptarts | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.03 | 0.52 | +95.5 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |
 | 2026-08-19 | WhalersOnDaMoon | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -106.0 | Do_Worrk, _9bitt, c4ble, eIo, sxstem |

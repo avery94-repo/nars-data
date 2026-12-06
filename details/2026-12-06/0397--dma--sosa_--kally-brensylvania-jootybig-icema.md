@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | Muncle | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +2.4 | -paulrudd, Iceman67, JootyBIG, Kally, Sosa_- |
 | 2026-10-28 | Brick by Brick | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +127.2 | -paulrudd, Brensylvania, Iceman67, Kally, Sosa_- |
 | 2026-10-16 | 69 | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-14 | NATIONAL CS UNI | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -38.0 | -paulrudd, Brensylvania, Iceman67, Kally, Sosa_- |
+| 2026-10-14 | NATIONAL CS UNI | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -37.9 | -paulrudd, Brensylvania, Iceman67, Kally, Sosa_- |
 | 2026-10-09 | Team TahMeow | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -247.5 | -paulrudd, Brensylvania, Iceman67, Kally, Sosa_- |
 | 2026-10-07 | KIS | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -140.6 | -paulrudd, Brensylvania, Iceman67, Kally, Sosa_- |
 | 2026-09-08 | Employed | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.60 | 1.04 | 1.00 | 0.63 | 0.02 | 0.63 | +44.2 | Brensylvania, Iceman67, JootyBIG, Kally, Sosa_- |

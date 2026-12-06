@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-05 | COGNITIVE | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.23 | 1.04 | +50.3 | -Gerry, Alons0-, Chamosama, D4V1Z1HN0SSJ, MambaHAPPY |
 | 2026-11-04 | Casual Mature Gamers | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -65.6 | -Gerry, Alons0-, Chamosama, D4V1Z1HN0SSJ, MambaHAPPY |
 | 2026-10-30 | LAF | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.12 | 1.00 | +105.9 | -Gerry, Alons0-, Chamosama, D4V1Z1HN0SSJ, MambaHAPPY |
-| 2026-10-28 | GOYPEEKING | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -111.3 | -Gerry, Alons0-, D4V1Z1HN0SSJ, FLIXfps, MambaHAPPY |
+| 2026-10-28 | GOYPEEKING | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -111.4 | -Gerry, Alons0-, D4V1Z1HN0SSJ, FLIXfps, MambaHAPPY |
 | 2026-10-21 | WhiteBoyWinter | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.11 | 0.94 | +146.3 | -Gerry, Alons0-, D4V1Z1HN0SSJ, LOBOSO_R, MambaHAPPY |
 | 2026-10-14 | Boop Boop Gang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.11 | 0.89 | +67.7 | Alons0-, D4V1Z1HN0SSJ, FLIXfps, LOBOSO_R, MambaHAPPY |
 | 2026-10-09 | RH Help Desk | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.11 | 0.85 | +144.8 | -Gerry, Alons0-, D4V1Z1HN0SSJ, FLIXfps, MambaHAPPY |

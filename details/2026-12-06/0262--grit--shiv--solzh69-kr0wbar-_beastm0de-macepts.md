@@ -44,6 +44,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-29 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.05 | 0.49 | +241.4 | Kr0wbar, _Beastm0de, a1mb4t-_-, macepts, solzh69 |
 | 2026-07-27 | SportsBetExpert | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.32 | 1.47 | 1.00 | 0.47 | 0.00 | 0.00 | -0.0 | Kr0wbar, _Beastm0de, a1mb4t-_-, macepts, solzh69 |
 | 2026-07-24 | Marsborne | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.00 | 0.00 | -0.0 | Kr0wbar, _Beastm0de, a1mb4t-_-, macepts, solzh69 |
-| 2026-07-22 | EMPIRE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.42 | 0.00 | 0.00 | -44.1 | Kr0wbar, T-Bo, _Beastm0de, macepts, solzh69 |
+| 2026-07-22 | EMPIRE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.42 | 0.00 | 0.00 | -44.2 | Kr0wbar, T-Bo, _Beastm0de, macepts, solzh69 |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | FarmVille | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -55.6 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |
 | 2026-10-28 | Arnes Wit Attitudes | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +83.4 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |
 | 2026-10-21 | Vlandian knights | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.17 | 0.94 | +94.5 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |
-| 2026-10-16 | Team GREAT | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.07 | 0.90 | +186.5 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |
+| 2026-10-16 | Team GREAT | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.07 | 0.90 | +186.6 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |
 | 2026-10-14 | Eightball | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.07 | 0.89 | +93.4 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |
 | 2026-10-09 | drunk cigs dont count | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.11 | 0.85 | +182.7 | -NoM-, Acrus, Reaperz-, Tomshade, floydanyahu |
 | 2026-10-07 | house | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.10 | 0.84 | +119.0 | -NoM-, Acrus, Reaperz-, Tolerant201, floydanyahu |

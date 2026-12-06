@@ -3,11 +3,11 @@ Team Name: Kahoot Squad
 Roster: COMRADSNIPER, _Kotomi, KrispyKremer, Dark_Potato, Hayvo
 NARS Rank: 337 of 444
 
-Final Rating: 1105.9
+Final Rating: 1105.8
 Seeded Start: 1242.3
-H2H Adjustment: -136.4
+H2H Adjustment: -136.5
 
-Final Rating (1105.9) = Seeded Start (1242.3) + H2H Adjustment (-136.4)
+Final Rating (1105.8) = Seeded Start (1242.3) + H2H Adjustment (-136.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

@@ -3,11 +3,11 @@ Team Name: Chopped
 Roster: Merle, Casteeya, FullyLaced, _aido_, fatchud
 NARS Rank: 261 of 444
 
-Final Rating: 1300.2
+Final Rating: 1300.1
 Seeded Start: 1425.6
-H2H Adjustment: -125.4
+H2H Adjustment: -125.5
 
-Final Rating (1300.2) = Seeded Start (1425.6) + H2H Adjustment (-125.4)
+Final Rating (1300.1) = Seeded Start (1425.6) + H2H Adjustment (-125.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-25 | bye | W | W/O | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-25 | Lynnsanity | L | 0-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.00 | 0.00 | -40.0 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-11-20 | Sleepers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.12 | 1.06 | +58.7 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-11-18 | Shaboing Boing Bandits | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -69.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-11-18 | Shaboing Boing Bandits | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -69.6 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-11-13 | Lynnsanity | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.12 | 1.06 | +55.7 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-11-11 | Flow Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.15 | 1.06 | +23.6 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-11-06 | enigma | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -71.9 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
@@ -41,13 +41,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | Kings Gambit | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.00 | 0.00 | -84.4 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-10-09 | DadDick Esports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -195.6 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-10-07 | MadaNASCAR | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.11 | 0.84 | +120.3 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-09-06 | Bird Lickers | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.00 | 0.00 | -117.4 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-09-06 | Bird Lickers | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.00 | 0.00 | -117.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-09-04 | Hairy Scary Bandits | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.67 | 0.00 | 0.00 | -56.9 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-09-02 | Solace | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.04 | 0.65 | +45.9 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-08-28 | No Leaders Please | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.09 | 0.58 | +148.7 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-08-26 | BONK | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -168.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-08-21 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.05 | 0.53 | +95.4 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-08-19 | juked | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.03 | 0.52 | +185.3 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-08-26 | BONK | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -168.6 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-08-21 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.05 | 0.53 | +95.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-08-19 | juked | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.03 | 0.52 | +185.4 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-08-14 | Resurgence | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -125.7 | Casteeya, FullyLaced, Homie, Merle, fatchud |
 | 2026-08-12 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -150.2 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-08-07 | TEMPR | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.02 | 0.43 | +191.3 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
@@ -57,6 +57,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-24 | Distinguished Ducks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -113.6 | Casteeya, FullyLaced, Homie, _aido_, fatchud |
 | 2026-07-22 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +128.9 | Casteeya, FullyLaced, Homie, Merle, fatchud |
 | 2026-07-17 | The Burger People | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -158.1 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-07-15 | PASSION | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -243.4 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-07-15 | PASSION | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -243.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

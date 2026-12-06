@@ -3,11 +3,11 @@ Team Name: SOLA GAMING
 Roster: FromBehind, nrb, Meechu, 1LEFTY, Darke-
 NARS Rank: 344 of 444
 
-Final Rating: 1090.9
+Final Rating: 1090.8
 Seeded Start: 1178.6
-H2H Adjustment: -87.7
+H2H Adjustment: -87.8
 
-Final Rating (1090.9) = Seeded Start (1178.6) + H2H Adjustment (-87.7)
+Final Rating (1090.8) = Seeded Start (1178.6) + H2H Adjustment (-87.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | Shimmer | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -0.2 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-08-14 | New Legends | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -0.4 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-08-12 | counterstrike Team | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.00 | 0.00 | -297.8 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
-| 2026-08-07 | Team Hyper | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.58 | 0.06 | 0.58 | +27.5 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
+| 2026-08-07 | Team Hyper | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.06 | 0.57 | +27.5 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-08-05 | NineFlyeSports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -12.7 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-07-31 | Ex-Tricksters | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.00 | 0.00 | -148.1 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-07-24 | Xiaoma Gaming | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.00 | 0.00 | -90.5 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |

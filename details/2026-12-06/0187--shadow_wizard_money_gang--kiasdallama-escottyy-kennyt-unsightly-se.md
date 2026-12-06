@@ -44,15 +44,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-26 | Full White | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -162.6 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-08-21 | Meepins | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.03 | 0.53 | +133.7 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-08-19 | Saltcrew | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -165.3 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
-| 2026-08-14 | Bird Lickers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.03 | 0.48 | +201.2 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
+| 2026-08-14 | Bird Lickers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.03 | 0.48 | +201.3 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-08-11 | Salsas Mazzin Crew | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.46 | 0.00 | 0.00 | -134.6 | KennyT, KiasDaLlama, Moosezera, SethP, unsightly |
 | 2026-08-07 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.04 | 0.43 | +282.1 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-08-05 | teamington | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -172.2 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-07-31 | Texas Orange | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -179.2 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-07-29 | Pro Lapse | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.01 | 0.36 | +52.2 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 | 2026-07-24 | Kurrupted Mindz | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +211.9 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
-| 2026-07-22 | Tractors | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -302.1 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
-| 2026-07-17 | mas paspas | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.07 | 0.28 | +264.9 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
-| 2026-07-15 | No Leaders Please | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -220.5 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
+| 2026-07-22 | Tractors | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -302.2 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
+| 2026-07-17 | mas paspas | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.07 | 0.28 | +265.0 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
+| 2026-07-15 | No Leaders Please | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -220.6 | EScottyy, KennyT, KiasDaLlama, SethP, unsightly |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

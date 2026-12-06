@@ -3,15 +3,15 @@ Team Name: Olympus
 Roster: Bizarre666, Sanzh1k33, relan, aawayyy, k6rdon
 NARS Rank: 18 of 444
 
-Final Rating: 2169.9
-Seeded Start: 2105.6
-H2H Adjustment: +64.3
+Final Rating: 2170.0
+Seeded Start: 2105.5
+H2H Adjustment: +64.5
 
-Final Rating (2169.9) = Seeded Start (2105.6) + H2H Adjustment (+64.3)
+Final Rating (2170.0) = Seeded Start (2105.5) + H2H Adjustment (+64.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.718 x 1400 = 2105.6
+                = 1100 + 0.718 x 1400 = 2105.5
 
 seed_factor 0.718 = 0.25 x Tier Exposure (0.546) + 0.50 x Quality Wins (0.691) + 0.25 x Opponent Network (0.945)
 
@@ -48,14 +48,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-18 | LAG Gaming | L |  | VRS-tracked 2026-09 | A | vrs | 0.67 | 1.60 | 1.00 | 1.07 | 0.00 | 0.00 | -14.9 | core 3/5 |
 | 2026-09-17 | Omen Esports | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.66 | 1.55 | 1.00 | 1.03 | 0.28 | 1.03 | +32.6 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-09-16 | BucketJonsBoys | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.66 | 1.56 | 1.00 | 1.03 | 0.28 | 1.03 | +2.3 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
-| 2026-09-15 | Wanted Goons | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.65 | 1.55 | 1.00 | 1.01 | 0.96 | 1.01 | +27.0 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
-| 2026-09-14 | Zomblers | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.01 | 0.71 | 0.00 | +22.0 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
+| 2026-09-15 | Wanted Goons | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.65 | 1.55 | 1.00 | 1.01 | 0.96 | 1.01 | +27.1 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
+| 2026-09-14 | Zomblers | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.64 | 1.56 | 1.00 | 1.01 | 0.71 | 0.00 | +22.0 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-09-14 | Zomblers | W | 2-0 | Playoff - CROSSFIRE Season 6 | B | faceit-tournament | 0.64 | 1.52 | 1.00 | 0.98 | 0.69 | 0.98 | +29.8 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-09-14 | Wanted Goons | W | 2-1 | VRS-tracked 2026-09 | A | vrs | 0.64 | 1.60 | 1.00 | 1.03 | 0.98 | 0.00 | +46.7 | core 3/5 |
-| 2026-09-11 | Marsborne | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.62 | 1.55 | 1.00 | 0.97 | 0.00 | 0.00 | -67.6 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
-| 2026-09-10 | Beyond Limits | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.84 | 0.45 | 0.00 | +272.5 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
+| 2026-09-11 | Marsborne | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.62 | 1.55 | 1.00 | 0.96 | 0.00 | 0.00 | -67.6 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
+| 2026-09-10 | Beyond Limits | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.84 | 0.45 | 0.00 | +272.6 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-09-10 | Marsborne | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.62 | 1.60 | 1.00 | 0.99 | 0.00 | 0.00 | -0.7 | core 3/5 |
-| 2026-09-09 | dice | L | 1-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.84 | 0.00 | 0.00 | -223.2 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
+| 2026-09-09 | dice | L | 1-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.84 | 0.00 | 0.00 | -223.3 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-09-06 | Tractors | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.59 | 1.37 | 1.00 | 0.81 | 0.16 | 0.81 | +0.0 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-09-03 | Desi Boyz | L | 0-2 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.57 | 1.52 | 1.00 | 0.87 | 0.00 | 0.00 | -57.4 | Bizarre666, Sanzh1k33, b6ttom, relan, tarturb0b |
 | 2026-09-02 | counterstrike Team | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.56 | 1.52 | 1.00 | 0.86 | 0.17 | 0.86 | +7.9 | Bizarre666, Sanzh1k33, b6ttom, relan, tarturb0b |
@@ -82,10 +82,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-22 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.42 | 0.04 | 0.42 | +2.1 | Bizarre666, MARTIN_R0SE, Sanzh1k33, b6ttom, relan |
 | 2026-06-15 | Club 333 | L | 0-2 | S57 NA Advanced Central - Playoffs | A | faceit-league | 0.04 | 1.53 | 1.00 | 0.06 | 0.00 | 0.00 | -411.9 | Bizarre666, b6ttom, botanix666, relan, tarturb0b |
 | 2026-06-14 | Wanted Goons | W | 2-0 | S57 NA Advanced Central - Playoffs | A | faceit-league | 0.03 | 1.53 | 1.00 | 0.05 | 0.05 | 0.00 | +206.9 | -tw1nkl3, Bizarre666, b6ttom, relan, tarturb0b |
-| 2026-06-14 | Club 333 | L | 0-2 | VRS-tracked 2026-06 | A | vrs | 0.03 | 1.58 | 1.00 | 0.05 | 0.00 | 0.00 | -466.8 | core 3/5 |
+| 2026-06-14 | Club 333 | L | 0-2 | VRS-tracked 2026-06 | A | vrs | 0.03 | 1.58 | 1.00 | 0.05 | 0.00 | 0.00 | -466.9 | core 3/5 |
 | 2026-06-13 | LAG Gaming | W | 2-0 | S57 NA Advanced Central - Playoffs | A | faceit-league | 0.02 | 1.53 | 1.00 | 0.04 | 0.04 | 0.04 | +15.1 | Bizarre666, b6ttom, botanix666, relan, tarturb0b |
 | 2026-06-13 | Wanted Goons | W | 2-0 | VRS-tracked 2026-06 | A | vrs | 0.02 | 1.58 | 1.00 | 0.04 | 0.04 | 0.00 | +1.6 | core 3/5 |
 | 2026-06-12 | LAG Gaming | W |  | VRS-tracked 2026-06 | A | vrs | 0.02 | 1.58 | 1.00 | 0.03 | 0.03 | 0.00 | +250.7 | core 3/5 |
-| 2026-06-11 | EMPIRE | W | 2-1 | S57 NA Advanced Central - Playoffs | A | faceit-league | 0.01 | 1.53 | 1.00 | 0.02 | 0.01 | 0.02 | +324.5 | Bizarre666, MARTIN_R0SE, b6ttom, botanix666, relan |
+| 2026-06-11 | EMPIRE | W | 2-1 | S57 NA Advanced Central - Playoffs | A | faceit-league | 0.01 | 1.53 | 1.00 | 0.02 | 0.01 | 0.02 | +324.6 | Bizarre666, MARTIN_R0SE, b6ttom, botanix666, relan |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

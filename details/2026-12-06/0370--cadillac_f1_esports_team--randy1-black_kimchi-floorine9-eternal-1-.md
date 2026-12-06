@@ -4,14 +4,14 @@ Roster: Randy1, BLACK_KIMCHI, floorine9, Eternal-1, Spr3ad
 NARS Rank: 370 of 444
 
 Final Rating: 1034.4
-Seeded Start: 1307.2
-H2H Adjustment: -272.8
+Seeded Start: 1307.1
+H2H Adjustment: -272.7
 
-Final Rating (1034.4) = Seeded Start (1307.2) + H2H Adjustment (-272.8)
+Final Rating (1034.4) = Seeded Start (1307.1) + H2H Adjustment (-272.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.148 x 1400 = 1307.2
+                = 1100 + 0.148 x 1400 = 1307.1
 
 seed_factor 0.148 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.039) + 0.25 x Opponent Network (0.444)
 
@@ -37,13 +37,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | Costco Family | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.08 | 0.89 | +297.2 | BLACK_KIMCHI, Eternal-1, Loop619, Randy1, Spr3ad |
 | 2026-10-09 | Absent Minded | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-07 | Shadow Wizard Money Gang | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.00 | 0.00 | -17.8 | BLACK_KIMCHI, Eternal-1, Randy1, dieg, kappster |
-| 2026-08-28 | gooshedd | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -121.4 | BLACK_KIMCHI, Eternal-1, MyKeys, Randy1, Spr3ad |
+| 2026-08-28 | gooshedd | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.57 | 0.00 | 0.00 | -121.4 | BLACK_KIMCHI, Eternal-1, MyKeys, Randy1, Spr3ad |
 | 2026-08-26 | Feels MAIN Man | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.04 | 0.56 | +68.5 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
-| 2026-08-21 | Temple of Swing | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.06 | 0.52 | +122.2 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
+| 2026-08-21 | Temple of Swing | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.06 | 0.52 | +122.3 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
 | 2026-08-19 | Florida Man | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -11.0 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
-| 2026-08-14 | Square1 | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -178.5 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
+| 2026-08-14 | Square1 | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -178.6 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
 | 2026-08-12 | shirtcockin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.01 | 0.46 | +10.8 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
-| 2026-08-07 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.01 | 0.42 | +108.6 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
+| 2026-08-07 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.01 | 0.42 | +108.7 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
 | 2026-08-05 | HammerHeads | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.01 | 0.41 | +154.2 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
 | 2026-07-31 | 5Frag Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.00 | 0.00 | -23.4 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |
 | 2026-07-29 | Absent Minded | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.00 | 0.00 | -24.4 | BLACK_KIMCHI, Eternal-1, Randy1, Spr3ad, floorine9 |

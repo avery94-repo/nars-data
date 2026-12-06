@@ -27,8 +27,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-17 | Goyim Gladiators | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.67 | 1.00 | 1.00 | 0.67 | 0.00 | 0.00 | -69.9 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
 | 2026-09-02 | Bald | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.00 | 0.00 | -24.1 | Nigh-T, Sp00b, aam, glimpus-, seans |
 | 2026-08-28 | MadaNASCAR | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -111.2 | Nigh-T, Sp00b, aam, glimpus-, seans |
-| 2026-08-26 | Cojomo Academy Roster | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -138.5 | Nigh-T, Sp00b, aam, glimpus-, seans |
-| 2026-08-21 | TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.01 | 0.49 | +158.8 | Nigh-T, Sp00b, aam, glimpus-, seans |
+| 2026-08-26 | Cojomo Academy Roster | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -138.6 | Nigh-T, Sp00b, aam, glimpus-, seans |
+| 2026-08-21 | TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.01 | 0.49 | +158.9 | Nigh-T, Sp00b, aam, glimpus-, seans |
 | 2026-08-19 | Bald | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -105.6 | Nigh-T, Sp00b, aam, glimpus-, seans |
 | 2026-08-12 | Climbers | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.03 | 0.43 | +66.8 | Nigh-T, Sp00b, aam, glimpus-, seans |
 | 2026-08-12 | Rejects | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -130.4 | Nigh-T, Sp00b, aam, glimpus-, seans |
@@ -38,6 +38,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-29 | Brothers United | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.33 | +132.7 | Nigh-T, Sp00b, aam, glimpus-, seans |
 | 2026-07-22 | Conduit eSports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.29 | 0.00 | 0.00 | -220.9 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
 | 2026-07-17 | GOMI dot CLUB | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +244.1 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
-| 2026-07-15 | AURA Esports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -184.7 | Nigh-T, Sp00b, aam, glimpus-, seans |
+| 2026-07-15 | unction | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -184.7 | Nigh-T, Sp00b, aam, glimpus-, seans |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

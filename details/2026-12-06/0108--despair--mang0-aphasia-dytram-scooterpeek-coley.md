@@ -1,7 +1,7 @@
 ### Roster Details
 Team Name: DESPAIR
 Roster: mang0, aphasia, dytram, ScooterPeek, coley
-NARS Rank: 107 of 444
+NARS Rank: 108 of 444
 
 Final Rating: 1659.2
 Seeded Start: 1415.8
@@ -28,8 +28,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-29 | The Homies | W | 2-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.20 | 0.00 | +61.5 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
 | 2026-11-20 | Kinetic | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -65.3 | ScooterPeek, WILDFL0WER, _Wilson_, dytram, mang0 |
 | 2026-11-13 | Fortis Fortuna Adiuvat | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.15 | 1.06 | +52.4 | ScooterPeek, TranQuille-, WILDFL0WER, dytram, mang0 |
-| 2026-11-11 | Entertainment Cheese | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -180.6 | ScooterPeek, _Wilson_, coley, dytram, mang0 |
-| 2026-10-29 | VOID ALUNE | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -152.6 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
+| 2026-11-11 | Entertainment Cheese | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -180.7 | ScooterPeek, _Wilson_, coley, dytram, mang0 |
+| 2026-10-29 | VOID ALUNE | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -152.7 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
 | 2026-10-28 | Asoka | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-21 | BucketJonsBoys | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.26 | 0.94 | +1.9 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
 | 2026-10-19 | The Homies | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.88 | 1.06 | 1.00 | 0.93 | 0.17 | 0.93 | +0.2 | ScooterPeek, WILDFL0WER, coley, dytram, mang0, skrimp |
@@ -45,13 +45,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-02 | Binky | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.06 | 0.61 | +6.7 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
 | 2026-08-28 | Diamond Mental | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.03 | 0.58 | +12.0 | ScooterPeek, WILDFL0WER, _Wilson_, coley, mang0 |
 | 2026-08-26 | SwagMonkeyHats | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.09 | 0.56 | +14.9 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
-| 2026-08-21 | Shaboing Boing Bandits | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.05 | 0.00 | +135.7 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
-| 2026-08-19 | 1NT | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -166.1 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
+| 2026-08-21 | Shaboing Boing Bandits | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.05 | 0.00 | +135.8 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
+| 2026-08-19 | 1NT | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -166.2 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
 | 2026-08-14 | TheMotherLovers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -122.9 | ScooterPeek, WILDFL0WER, coley, dytram, mang0 |
 | 2026-08-07 | Evil Reunion | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.00 | 0.00 | -172.0 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
 | 2026-08-05 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.04 | 0.41 | +114.1 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
 | 2026-07-31 | Old Meta | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.00 | 0.00 | -136.1 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
-| 2026-07-29 | crescent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.02 | 0.36 | +153.0 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
+| 2026-07-29 | crescent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.02 | 0.36 | +153.1 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
 | 2026-07-24 | Feels MAIN Man | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.02 | 0.32 | +186.5 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
 | 2026-07-22 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.01 | 0.31 | +7.1 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |
 | 2026-07-17 | Temple of Swing | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.08 | 1.00 | 0.27 | 0.03 | 0.27 | +84.1 | ScooterPeek, WILDFL0WER, coley, dytram, skrimp |

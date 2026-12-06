@@ -36,15 +36,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | Feistein | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.25 | 0.33 | 1.25 | +145.9 | -Kiri, AaronJH, FuuuZion, VoltageJM, presence |
 | 2026-10-07 | DETONATE | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.00 | 0.00 | -0.4 | -Kiri, AaronJH, FuuuZion, VoltageJM, presence |
 | 2026-08-26 | House Platypus ESC | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.07 | 0.76 | +70.4 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
-| 2026-08-26 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -183.9 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
+| 2026-08-26 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -184.0 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
 | 2026-08-21 | FlyQuest RED | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -19.4 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
 | 2026-08-19 | DETONATE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -36.4 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
-| 2026-08-14 | unreal nightmare | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -133.0 | AaronJH, FuuuZion, Gibbyatl, _PandaKing_, presence |
+| 2026-08-14 | unreal nightmare | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -133.1 | AaronJH, FuuuZion, Gibbyatl, _PandaKing_, presence |
 | 2026-08-13 | Shimmer | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.47 | 1.00 | 0.63 | 0.15 | 0.63 | +247.2 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
 | 2026-08-11 | Olympus | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.61 | 0.00 | 0.00 | -23.3 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
-| 2026-07-30 | Aspyre | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.50 | 0.03 | 0.50 | +249.5 | -Kiri, AaronJH, FuuuZion, Gibbyatl, presence |
+| 2026-07-30 | Aspyre | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.50 | 0.03 | 0.50 | +249.6 | -Kiri, AaronJH, FuuuZion, Gibbyatl, presence |
 | 2026-07-29 | Demolition | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.00 | 0.00 | -334.7 | -Kiri, AaronJH, FuuuZion, _PandaKing_, presence |
-| 2026-07-24 | Addice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.11 | 0.44 | +256.8 | -Kiri, AaronJH, FuuuZion, IseeUdere, _PandaKing_ |
+| 2026-07-24 | Addice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.11 | 0.44 | +256.9 | -Kiri, AaronJH, FuuuZion, IseeUdere, _PandaKing_ |
 | 2026-07-16 | counterstrike Team | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.47 | 1.00 | 0.36 | 0.07 | 0.36 | +342.8 | -Kiri, AaronJH, FuuuZion, IseeUdere, _PandaKing_ |
 | 2026-07-15 | Imperium | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.47 | 1.00 | 0.35 | 0.00 | 0.00 | -332.3 | -Kiri, AaronJH, FuuuZion, Sentrex, _PandaKing_ |
 

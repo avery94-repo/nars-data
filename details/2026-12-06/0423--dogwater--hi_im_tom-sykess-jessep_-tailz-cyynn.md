@@ -3,11 +3,11 @@ Team Name: dogwater
 Roster: HI_IM_TOM, Sykess, JesseP_, Tailz, Cyynn
 NARS Rank: 423 of 444
 
-Final Rating: 777.4
+Final Rating: 777.3
 Seeded Start: 1257.8
-H2H Adjustment: -480.4
+H2H Adjustment: -480.5
 
-Final Rating (777.4) = Seeded Start (1257.8) + H2H Adjustment (-480.4)
+Final Rating (777.3) = Seeded Start (1257.8) + H2H Adjustment (-480.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-13 | HUMA | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.07 | 1.06 | +35.3 | Cyynn, HI_IM_TOM, JesseP_, Sykess, cancel |
 | 2026-11-12 | bye | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-11 | Macs Snacks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -91.9 | Cyynn, HI_IM_TOM, JesseP_, Sykess, cancel |
-| 2026-11-04 | MadaNASCAR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -69.3 | Cyynn, HI_IM_TOM, JesseP_, _matter, cancel |
+| 2026-11-04 | MadaNASCAR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -69.4 | Cyynn, HI_IM_TOM, JesseP_, _matter, cancel |
 | 2026-10-30 | BucketJonsBoys | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -15.7 | HI_IM_TOM, JesseP_, NA_B0T, Sykess, cancel |
 | 2026-10-29 | YHTR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -84.1 | HI_IM_TOM, JesseP_, NA_B0T, Sykess, cancel |
 | 2026-10-28 | The Homies | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -105.8 | HI_IM_TOM, JesseP_, NA_B0T, Sykess, cancel |
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Firstwave | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.00 | 0.00 | -3.0 | Cyynn, HI_IM_TOM, JesseP_, Sykess, wafis |
 | 2026-09-02 | Sound of Arthritis | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.00 | 0.00 | -0.0 | Cyynn, HI_IM_TOM, JesseP_, Sykess, Tailz, wafis |
 | 2026-08-26 | Casipanther | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +17.5 | Cyynn, HI_IM_TOM, JesseP_, Sykess, Tailz |
-| 2026-08-21 | Team TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.06 | 0.49 | +182.1 | Cyynn, HI_IM_TOM, JesseP_, Sykess, Tailz |
+| 2026-08-21 | Team TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.06 | 0.49 | +182.2 | Cyynn, HI_IM_TOM, JesseP_, Sykess, Tailz |
 | 2026-08-19 | NATIONAL CS UNI | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -58.9 | Cyynn, HI_IM_TOM, Sykess, Tailz, wafis |
 | 2026-08-14 | Climbers | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -96.5 | Cyynn, HI_IM_TOM, JesseP_, Sykess, Tailz |
 | 2026-08-12 | Solbound | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -168.3 | Cyynn, HI_IM_TOM, JesseP_, Tailz, wafis |

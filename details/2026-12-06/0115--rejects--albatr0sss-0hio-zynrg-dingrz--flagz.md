@@ -24,11 +24,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-27 | FLOW STATE | L | 0-1 | NA Revival | C | faceit-tournament | 0.73 | 1.22 | 1.00 | 0.89 | 0.00 | 0.00 | -66.9 | -FlagZ, 0hio, Dingrz, Springgy, b0bbl3 |
+| 2026-09-27 | FLOW STATE | L | 0-1 | NA Revival | C | faceit-tournament | 0.73 | 1.22 | 1.00 | 0.89 | 0.00 | 0.00 | -67.0 | -FlagZ, 0hio, Dingrz, Springgy, b0bbl3 |
 | 2026-09-15 | DUMBO | L | 1-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.65 | 1.00 | 1.00 | 0.65 | 0.00 | 0.00 | -46.1 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
 | 2026-09-09 | flat earth | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.00 | 0.00 | -2.9 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
-| 2026-09-06 | offBalance | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.08 | 0.59 | +96.2 | -FlagZ, Albatr0ssS, Artaxian, Dingrz, ZynRG |
-| 2026-09-04 | Torii | W | 2-1 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.08 | 0.58 | +85.2 | -FlagZ, Albatr0ssS, Artaxian, Dingrz, ZynRG |
+| 2026-09-06 | offBalance | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.08 | 0.59 | +96.3 | -FlagZ, Albatr0ssS, Artaxian, Dingrz, ZynRG |
+| 2026-09-04 | Torii | W | 2-1 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.08 | 0.58 | +85.3 | -FlagZ, Albatr0ssS, Artaxian, Dingrz, ZynRG |
 | 2026-09-02 | Goyim Gladiators | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.08 | 0.57 | +4.7 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
 | 2026-08-27 | Hairy Scary Bandits | L | W/O | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.52 | 1.46 | 1.00 | 0.76 | 0.00 | 0.00 | -90.2 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
 | 2026-08-26 | Void | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -10.8 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
@@ -37,7 +37,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Dynasty | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.02 | 0.49 | +71.1 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
 | 2026-08-20 | dice | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.70 | 0.00 | 0.00 | -85.6 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
 | 2026-08-19 | MommySports | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +36.5 | -FlagZ, 0hio, Albatr0ssS, Dingrz, ZynRG |
-| 2026-08-13 | Skyline | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.00 | 0.00 | -38.0 | -FlagZ, 0hio, Artaxian, Dingrz, ZynRG |
+| 2026-08-13 | AURA Esports | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.00 | 0.00 | -38.0 | -FlagZ, 0hio, Artaxian, Dingrz, ZynRG |
 | 2026-08-13 | Zomblers | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.00 | 0.00 | -24.7 | -FlagZ, 0hio, Artaxian, Dingrz, ZynRG |
 | 2026-08-12 | MakeYouSayLate | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.04 | 0.43 | +85.4 | -FlagZ, 0hio, Artaxian, Dingrz, ZynRG |
 | 2026-08-12 | Lan Bears | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.02 | 0.43 | +130.8 | -FlagZ, 0hio, Artaxian, Dingrz, ZynRG |

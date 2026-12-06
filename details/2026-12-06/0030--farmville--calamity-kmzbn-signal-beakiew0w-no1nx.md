@@ -3,15 +3,15 @@ Team Name: FarmVille
 Roster: calamity, kmzbn, Signal, BeaKiew0w, no1nx
 NARS Rank: 30 of 444
 
-Final Rating: 2036.7
-Seeded Start: 2169.2
-H2H Adjustment: -132.5
+Final Rating: 2036.8
+Seeded Start: 2169.1
+H2H Adjustment: -132.3
 
-Final Rating (2036.7) = Seeded Start (2169.2) + H2H Adjustment (-132.5)
+Final Rating (2036.8) = Seeded Start (2169.1) + H2H Adjustment (-132.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.764 x 1400 = 2169.2
+                = 1100 + 0.764 x 1400 = 2169.1
 
 seed_factor 0.764 = 0.25 x Tier Exposure (1.000) + 0.50 x Quality Wins (0.630) + 0.25 x Opponent Network (0.795)
 
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | barry pickers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.12 | 1.00 | +21.4 | BeaKiew0w, Signal, calamity, myline, sava9e |
 | 2026-10-28 | O Fire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.15 | 0.00 | +57.3 | BeaKiew0w, Grimblee, Signal, calamity, s3rum_ |
 | 2026-10-28 | ODIN | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-24 | Marsborne | L | 0-2 | CCT North America 2026 Cup #1 | C | liquipedia | 0.92 | 1.60 | 1.00 | 1.47 | 0.00 | 0.00 | -5.3 | BeaKie, Signal, calamity, myline, s3rum |
+| 2026-10-24 | Marsborne | L | 0-2 | CCT North America 2026 Cup #1 | C | liquipedia | 0.92 | 1.60 | 1.00 | 1.46 | 0.00 | 0.00 | -5.3 | BeaKie, Signal, calamity, myline, s3rum |
 | 2026-10-21 | Veniversum | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-20 | monitor off | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.88 | 1.05 | 1.00 | 0.93 | 0.06 | 0.93 | +0.0 | BeaKiew0w, Signal, calamity, myline, s3rum_ |
 | 2026-10-18 | DETONATE | L | 0-2 | NSTLGA Emerald Cup 2026 | B | hltv | 0.87 | 1.59 | 1.00 | 1.39 | 0.00 | 0.00 | -29.6 | core 3/5 |
@@ -54,12 +54,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-24 | unreal nightmare | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.71 | 1.60 | 1.00 | 1.14 | 0.72 | 1.14 | +16.4 | core 3/5 |
 | 2026-09-23 | regain | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.70 | 1.60 | 1.00 | 1.13 | 0.00 | 0.00 | -25.4 | core 3/5 |
 | 2026-09-22 | NuTorious | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.70 | 1.60 | 1.00 | 1.12 | 1.04 | 1.12 | +34.4 | core 3/5 |
-| 2026-09-21 | feet67 | L | 1-3 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.69 | 1.04 | 1.00 | 0.72 | 0.00 | 0.00 | -56.5 | BeaKiew0w, LiLScoop_, Signal, no1nx, sava9e, z0rka- |
+| 2026-09-21 | feet67 | L | 1-3 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.69 | 1.04 | 1.00 | 0.72 | 0.00 | 0.00 | -56.6 | BeaKiew0w, LiLScoop_, Signal, no1nx, sava9e, z0rka- |
 | 2026-09-20 | LAG Gaming | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.68 | 1.56 | 1.00 | 1.07 | 0.00 | 0.00 | -5.6 | BeaKiew0w, Signal, calamity, sava9e, slugy |
-| 2026-09-14 | Celestial Esports | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.01 | 0.36 | 1.01 | +0.5 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
+| 2026-09-14 | Celestial Esports | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.64 | 1.56 | 1.00 | 1.01 | 0.36 | 1.01 | +0.5 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
 | 2026-09-14 | Celestial Esports | W | 2-0 | Playoff - CROSSFIRE Season 6 | B | faceit-tournament | 0.64 | 1.52 | 1.00 | 0.98 | 0.35 | 0.00 | +0.7 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
 | 2026-09-12 | feet67 | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.63 | 1.04 | 1.00 | 0.66 | 0.02 | 0.66 | +38.4 | BeaKiew0w, Signal, kmzbn, no1nx, sava9e, z0rkales |
-| 2026-09-12 | Overtake Sector | L | 0-2 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.63 | 1.60 | 1.00 | 1.01 | 0.00 | 0.00 | -51.0 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
+| 2026-09-12 | Overtake Sector | L | 0-2 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.63 | 1.60 | 1.00 | 1.01 | 0.00 | 0.00 | -51.1 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
 | 2026-09-11 | SportsBetExpert | L | 0-2 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.62 | 1.60 | 1.00 | 1.00 | 0.00 | 0.00 | -0.5 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
 | 2026-09-11 | Overtake Sector | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.62 | 1.60 | 1.00 | 1.00 | 0.00 | 0.00 | -101.2 | core 3/5 |
 | 2026-09-10 | makeSHIFT | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.62 | 1.04 | 1.00 | 0.64 | 0.05 | 0.64 | +0.9 | BeaKiew0w, LiLScoop_, Signal, kmzbn, sava9e |
@@ -71,8 +71,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-06 | O Fire | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.59 | 1.04 | 1.00 | 0.61 | 0.10 | 0.61 | +0.2 | BeaKiew0w, LiLScoop_, Signal, kmzbn, sava9e |
 | 2026-09-06 | DETONATE | L | 0-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.59 | 1.60 | 1.00 | 0.94 | 0.00 | 0.00 | -47.1 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
 | 2026-09-06 | DETONATE | L | 0-1 | NSTLGA League S2 \| RD3 1-1 Games | B | faceit-tournament | 0.59 | 1.57 | 1.00 | 0.93 | 0.00 | 0.00 | -77.7 | BeaKiew0w, Signal, calamity, slugy, z0rka- |
-| 2026-09-06 | Beyond Limits | W | 2-1 | VRS-tracked 2026-09 | A | vrs | 0.59 | 1.60 | 1.00 | 0.94 | 0.51 | 0.00 | +92.1 | core 3/5 |
-| 2026-09-05 | DETONATE | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.93 | 0.00 | 0.00 | -57.2 | core 3/5 |
+| 2026-09-06 | Beyond Limits | W | 2-1 | VRS-tracked 2026-09 | A | vrs | 0.59 | 1.60 | 1.00 | 0.94 | 0.51 | 0.00 | +92.2 | core 3/5 |
+| 2026-09-05 | DETONATE | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.93 | 0.00 | 0.00 | -57.3 | core 3/5 |
 | 2026-09-04 | Packet Loss | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.60 | 0.02 | 0.60 | +0.1 | BeaKiew0w, Signal, kmzbn, sava9e, z0rka- |
 | 2026-09-04 | Marsborne | L | 0-1 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.58 | 1.60 | 1.00 | 0.92 | 0.00 | 0.00 | -2.8 | BeaKiew0w, Signal, calamity, kmzbn, slugy |
 | 2026-09-04 | regain | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.92 | 0.71 | 0.92 | +6.8 | core 3/5 |
@@ -84,12 +84,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-02 | babaG | W | 2-0 | NSTLGA League S2 \| Stage 1 Ruby Tiebreakers \| Group B | B | faceit-tournament | 0.56 | 1.59 | 1.00 | 0.90 | 0.30 | 0.00 | +26.3 | BeaKiew0w, Signal, calamity, kmzbn, no1nx |
 | 2026-09-02 | Elusive | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.77 | 0.46 | 0.77 | +101.0 | BeaKiew0w, Signal, calamity, kmzbn, no1nx |
 | 2026-09-02 | STAGE-IV | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.56 | 1.04 | 1.00 | 0.59 | 0.04 | 0.59 | +0.2 | BeaKiew0w, Signal, kmzbn, no1nx, sava9e |
-| 2026-08-27 | Zomblers | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.52 | 1.60 | 1.00 | 0.84 | 0.00 | 0.00 | -208.9 | core 3/5 |
+| 2026-08-27 | Zomblers | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.52 | 1.60 | 1.00 | 0.84 | 0.00 | 0.00 | -209.0 | core 3/5 |
 | 2026-08-26 | Voca | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.52 | 1.60 | 1.00 | 0.83 | 0.00 | 0.00 | -10.8 | core 3/5 |
 | 2026-08-25 | Club 333 | W | 2-1 | VRS-tracked 2026-08 | A | vrs | 0.51 | 1.60 | 1.00 | 0.82 | 0.59 | 0.82 | +145.2 | core 3/5 |
 | 2026-08-24 | Rejects | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.73 | 0.09 | 0.73 | +5.5 | BeaKiew0w, Signal, kmzbn, no1nx, z0rka- |
-| 2026-08-23 | Skyline | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.72 | 0.27 | 0.72 | +9.8 | BeaKiew0w, Signal, kmzbn, no1nx, z0rka- |
-| 2026-08-17 | Zomblers | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.46 | 1.00 | 0.67 | 0.47 | 0.67 | +137.5 | BeaKiew0w, Signal, kmzbn, no1nx, z0rka- |
+| 2026-08-23 | AURA Esports | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.72 | 0.27 | 0.72 | +9.8 | BeaKiew0w, Signal, kmzbn, no1nx, z0rka- |
+| 2026-08-17 | Zomblers | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.46 | 1.00 | 0.67 | 0.47 | 0.67 | +137.6 | BeaKiew0w, Signal, kmzbn, no1nx, z0rka- |
 | 2026-08-13 | dice | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.07 | 0.63 | +6.0 | BeaKiew0w, Signal, calamity, kmzbn, no1nx |
 | 2026-08-11 | Hairy Scary Bandits | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.46 | 1.00 | 0.62 | 0.00 | 0.00 | -164.7 | BeaKiew0w, Signal, calamity, kmzbn, no1nx |
 

@@ -30,7 +30,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | Mud Wizards | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-13 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +6.5 | Rage, Syn_MH, bellicose, hoydoy, jvw |
 | 2026-11-11 | mokey mokey | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +79.2 | Rage, Syn_MH, bellicose, hoydoy, jvw |
-| 2026-11-06 | Solbound | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -66.0 | Rage, Syn_MH, bellicose, hoydoy, jvw |
+| 2026-11-06 | Solbound | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -66.1 | Rage, Syn_MH, bellicose, hoydoy, jvw |
 | 2026-11-05 | Defaulting | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +57.7 | Rage, Syn_MH, bellicose, hoydoy, jvw |
 | 2026-11-04 | Black Dragon Society | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-30 | Dead Pixel | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +0.5 | Rage, Syn_MH, bellicose, hoydoy, jvw |

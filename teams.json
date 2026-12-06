@@ -230,7 +230,7 @@
   "wins": 8
  },
  "c7b45641-cc98-4377-88fa-09f3e577e997": {
-  "name": "Skyline",
+  "name": "AURA Esports",
   "matches": 59,
   "wins": 34
  },
@@ -344,15 +344,15 @@
   "matches": 32,
   "wins": 21
  },
- "468b5f66-b16f-4e18-8954-c0e60d99061e": {
-  "name": "Down To Frag",
-  "matches": 25,
-  "wins": 15
- },
  "b1afb56d-f8b7-4b0d-a940-d2280659d841": {
   "name": "VOID ALUNE",
   "matches": 39,
   "wins": 26
+ },
+ "468b5f66-b16f-4e18-8954-c0e60d99061e": {
+  "name": "Down To Frag",
+  "matches": 25,
+  "wins": 15
  },
  "a5cad615-68a7-4a9c-a611-25647f36f3a0": {
   "name": "MommySports",
@@ -380,7 +380,7 @@
   "wins": 8
  },
  "a1ce259c-c9e1-4dd3-9f68-1bda3b7b0f6a": {
-  "name": "AURA Esports",
+  "name": "unction",
   "matches": 19,
   "wins": 9
  },
@@ -529,15 +529,15 @@
   "matches": 33,
   "wins": 20
  },
- "1fa454b8-385a-4c5d-b9c8-a666be19368b": {
-  "name": "DESPAIR",
-  "matches": 30,
-  "wins": 20
- },
  "63057073-b1b1-4cee-9335-448893e828db": {
   "name": "ASCEND",
   "matches": 24,
   "wins": 13
+ },
+ "1fa454b8-385a-4c5d-b9c8-a666be19368b": {
+  "name": "DESPAIR",
+  "matches": 30,
+  "wins": 20
  },
  "72263c06-d38f-40a7-8e3d-b06fe30ceb5e": {
   "name": "GOYPEEKING",
@@ -919,15 +919,15 @@
   "matches": 11,
   "wins": 7
  },
- "008c1679-7183-49ad-9f67-06b320a63ee8": {
-  "name": "Wolves",
-  "matches": 23,
-  "wins": 13
- },
  "f5f8c5c8-22e7-4c23-9403-a385bed6d86c": {
   "name": "LAF",
   "matches": 19,
   "wins": 10
+ },
+ "008c1679-7183-49ad-9f67-06b320a63ee8": {
+  "name": "Wolves",
+  "matches": 23,
+  "wins": 13
  },
  "65eb1c03-6d39-47ed-b0aa-9e31db6b55dd": {
   "name": "Shadow Wizard Money Gang",
@@ -1644,15 +1644,15 @@
   "matches": 13,
   "wins": 6
  },
- "eef4db8d-5639-4f0d-9722-7dc6309853e8": {
-  "name": "027fam",
-  "matches": 24,
-  "wins": 5
- },
  "cc118538-a576-4adb-9db2-5c99b062b930": {
   "name": "DingTone",
   "matches": 25,
   "wins": 10
+ },
+ "eef4db8d-5639-4f0d-9722-7dc6309853e8": {
+  "name": "027fam",
+  "matches": 24,
+  "wins": 5
  },
  "0b1750c6-729a-4acd-891e-7977c14c45f3": {
   "name": "STAGE-IV",

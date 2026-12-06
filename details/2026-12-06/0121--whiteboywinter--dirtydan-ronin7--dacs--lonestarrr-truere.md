@@ -34,9 +34,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-05 | mokey mokey | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +74.5 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
 | 2026-10-30 | Remnant | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.12 | 1.00 | +75.2 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
 | 2026-10-28 | DingTone | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -257.4 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
-| 2026-10-27 | Double Dink | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.05 | 1.00 | 0.98 | 0.07 | 0.98 | +103.0 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
-| 2026-10-21 | Adria eSports | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.00 | 0.00 | -146.7 | -DacS-, LoneStarrr, Tr1ck, dirtydan, fatguy, ronin7 |
-| 2026-10-14 | Black Dragon Society | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.06 | 0.89 | +168.6 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |
+| 2026-10-27 | Double Dink | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.05 | 1.00 | 0.98 | 0.07 | 0.98 | +103.1 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
+| 2026-10-21 | Adria eSports | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.00 | 0.00 | -146.8 | -DacS-, LoneStarrr, Tr1ck, dirtydan, fatguy, ronin7 |
+| 2026-10-14 | Black Dragon Society | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.06 | 0.89 | +168.7 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |
 | 2026-10-14 | Veniversum | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -173.7 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |
 | 2026-10-09 | Samantha 4 | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.11 | 0.85 | +119.6 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |
 | 2026-10-07 | After Peak | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.10 | 0.84 | +0.7 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |

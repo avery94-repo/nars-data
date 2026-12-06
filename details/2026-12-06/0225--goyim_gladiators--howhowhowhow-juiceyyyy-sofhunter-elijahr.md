@@ -32,15 +32,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | Crimson Vortex | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -53.8 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-11-13 | Binky | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -65.8 | ElijahReborn, HowHowHowHow, Perree, SoFHunter, m0s9 |
 | 2026-11-11 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.10 | 1.06 | +13.3 | HowHowHowHow, Perree, SoFHunter, Sp1cy_NA, m0s9 |
-| 2026-11-06 | The Homies | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.20 | 1.06 | +101.7 | HackerAIM, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
-| 2026-11-04 | BucketJonsBoys | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -210.5 | HowHowHowHow, Perree, SoFHunter, Sp1cy_NA, m0s9 |
+| 2026-11-06 | The Homies | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.20 | 1.06 | +101.8 | HackerAIM, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
+| 2026-11-04 | BucketJonsBoys | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -210.6 | HowHowHowHow, Perree, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-10-30 | Lynnsanity | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.12 | 1.01 | +183.0 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-10-28 | TheMotherLovers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.14 | 0.99 | +165.0 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-10-28 | Flow Esports | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-21 | MINDTRIP | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.14 | 0.94 | +108.0 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-10-16 | Florida Man | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.06 | 0.91 | +82.2 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-10-14 | JPG | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-09 | Entertainment Cheese | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -211.1 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
+| 2026-10-09 | Entertainment Cheese | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -211.2 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-10-07 | YHTR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.00 | 0.00 | -197.9 | ElijahReborn, HowHowHowHow, SoFHunter, Sp1cy_NA, m0s9 |
 | 2026-09-17 | Dead Pixel | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.67 | 1.00 | 1.00 | 0.67 | 0.05 | 0.67 | +3.7 | Copier, ElijahReborn, HowHowHowHow, Juiceyyyy, SoFHunter |
 | 2026-09-17 | Lan Bears | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.67 | 1.00 | 1.00 | 0.67 | 0.04 | 0.67 | +69.4 | ElijahReborn, HowHowHowHow, Juiceyyyy, SoFHunter, Sp1cy_NA |
@@ -50,7 +50,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Torii | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -29.2 | HowHowHowHow, Juiceyyyy, Matsuno, SoFHunter, Sp1cy_NA |
 | 2026-08-26 | Kings Gambit | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -61.7 | HowHowHowHow, Juiceyyyy, Matsuno, SoFHunter, Sp1cy_NA |
 | 2026-08-14 | Dynasty | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -9.4 | ElijahReborn, HowHowHowHow, Juiceyyyy, SoFHunter, Sp1cy_NA |
-| 2026-08-12 | Ninjas In Boxer | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -138.1 | ElijahReborn, HowHowHowHow, Juiceyyyy, SoFHunter, Sp1cy_NA |
+| 2026-08-12 | Ninjas In Boxer | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -138.2 | ElijahReborn, HowHowHowHow, Juiceyyyy, SoFHunter, Sp1cy_NA |
 | 2026-08-05 | Armored Talent | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.06 | 0.38 | +221.7 | ElijahReborn, HowHowHowHow, Matsuno, SoFHunter, Sp1cy_NA |
 | 2026-07-31 | MommySports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.00 | 0.00 | -34.3 | HowHowHowHow, Juiceyyyy, Matsuno, SoFHunter, Sp1cy_NA |
 | 2026-07-15 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -272.3 | ElijahReborn, HowHowHowHow, Juiceyyyy, SoFHunter, Sp1cy_NA |

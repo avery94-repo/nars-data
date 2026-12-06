@@ -27,11 +27,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | Dynasty | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -45.8 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-09-02 | Void | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.00 | 0.00 | -0.0 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-28 | GoonAssOldheads | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -107.8 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
-| 2026-08-26 | Mace Lindu Ruff Rebound | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.04 | 0.52 | +135.4 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
+| 2026-08-26 | Mace Lindu Ruff Rebound | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.04 | 0.52 | +135.5 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-21 | WaterDrinkers | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -94.4 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-19 | 69 | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.03 | 0.47 | +90.8 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-14 | Kings Gambit | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -80.7 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
-| 2026-08-07 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -204.7 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
+| 2026-08-07 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -204.8 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-05 | 929 Arrival Gang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.02 | 0.38 | +52.2 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-07-31 | Ubiquiti | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.02 | 0.35 | +208.1 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-07-29 | MommySports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -40.9 | Monochrome, Yugomar, h4mmus, kalani, man01337 |

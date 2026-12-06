@@ -27,8 +27,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-06 | Alternate Earth | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-06 | Vlandian knights | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-04 | Arnes Wit Attitudes | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
-| 2026-10-30 | fih hou | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.12 | 1.00 | +100.9 | K4rnage975, Steaux, kyritosan, oer, ttvPL_Epic |
-| 2026-10-28 | muntos minions | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +63.7 | -sandwich, K4rnage975, Steaux, kyritosan, ttvPL_Epic |
+| 2026-10-30 | fih hou | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.12 | 1.00 | +101.0 | K4rnage975, Steaux, kyritosan, oer, ttvPL_Epic |
+| 2026-10-28 | muntos minions | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +63.8 | -sandwich, K4rnage975, Steaux, kyritosan, ttvPL_Epic |
 | 2026-10-21 | FarmVille | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-14 | fiveB | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.06 | 0.89 | +8.8 | K4rnage975, Steaux, kyritosan, oer, ttvPL_Epic |
 | 2026-10-14 | WhiteBoyWinter | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.11 | 0.89 | +163.5 | K4rnage975, Steaux, kyritosan, oer, ttvPL_Epic |

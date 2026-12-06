@@ -3,11 +3,11 @@ Team Name: house
 Roster: voltix, vigilant, prossper, _grey, Desoward
 NARS Rank: 312 of 444
 
-Final Rating: 1155.6
+Final Rating: 1155.5
 Seeded Start: 1325.5
-H2H Adjustment: -169.9
+H2H Adjustment: -170.0
 
-Final Rating (1155.6) = Seeded Start (1325.5) + H2H Adjustment (-169.9)
+Final Rating (1155.5) = Seeded Start (1325.5) + H2H Adjustment (-170.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | Mace Lindu Ruff Rebound | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -138.6 | Desoward, _grey, kud0s, vigilant, voltix |
 | 2026-10-09 | crazy minecraft hangover | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -17.8 | Desoward, _grey, kud0s, vigilant, voltix |
 | 2026-10-07 | O Fire | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -124.0 | Desoward, _grey, kud0s, vigilant, voltix |
-| 2026-09-10 | TOP SHELF WHIFFERS | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -163.5 | Desoward, _grey, kud0s, vigilant, voltix |
+| 2026-09-10 | TOP SHELF WHIFFERS | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -163.6 | Desoward, _grey, kud0s, vigilant, voltix |
 | 2026-09-06 | Good Vibes Gaming | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.59 | 1.10 | 1.00 | 0.65 | 0.00 | 0.00 | -204.1 | Desoward, _grey, prossper, vigilant, voltix |
 | 2026-09-04 | Double Dink | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.58 | 1.10 | 1.00 | 0.64 | 0.05 | 0.64 | +151.2 | Desoward, _grey, kud0s, vigilant, voltix |
 | 2026-09-03 | Potential to Stack Dough | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.57 | 1.10 | 1.00 | 0.63 | 0.02 | 0.63 | +107.8 | Desoward, _grey, prossper, vigilant, voltix |

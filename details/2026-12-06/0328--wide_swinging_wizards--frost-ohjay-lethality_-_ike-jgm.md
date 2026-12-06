@@ -3,11 +3,11 @@ Team Name: Wide Swinging Wizards
 Roster: Frost, Ohjay, Lethality_, _ike, JGM
 NARS Rank: 328 of 444
 
-Final Rating: 1122.1
+Final Rating: 1122.0
 Seeded Start: 1163.3
-H2H Adjustment: -41.2
+H2H Adjustment: -41.3
 
-Final Rating (1122.1) = Seeded Start (1163.3) + H2H Adjustment (-41.2)
+Final Rating (1122.0) = Seeded Start (1163.3) + H2H Adjustment (-41.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.10 | 0.48 | +37.1 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-08-12 | puggin4seb | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.03 | 0.47 | +96.0 | Frost, JGM, Lethality_, Ohjay, SaxyLlama |
 | 2026-08-07 | Real Hustle Club | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -17.6 | Frost, JGM, Lethality_, Ohjay, _ike |
-| 2026-08-05 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -182.7 | Frost, JGM, Lethality_, Ohjay, _ike |
+| 2026-08-05 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -182.8 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-07-31 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.01 | 0.38 | +0.7 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-07-29 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.02 | 0.36 | +292.4 | Frost, JGM, Ohjay, SaxyLlama, _ike |
 | 2026-07-22 | NYX | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -188.7 | Frost, JGM, Ohjay, SaxyLlama, _ike |

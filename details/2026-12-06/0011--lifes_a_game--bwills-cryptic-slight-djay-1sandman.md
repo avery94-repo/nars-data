@@ -4,14 +4,14 @@ Roster: bwills, Cryptic, SLIGHT, djay, 1Sandman
 NARS Rank: 11 of 444
 
 Final Rating: 2298.2
-Seeded Start: 2466.7
-H2H Adjustment: -168.5
+Seeded Start: 2466.6
+H2H Adjustment: -168.4
 
-Final Rating (2298.2) = Seeded Start (2466.7) + H2H Adjustment (-168.5)
+Final Rating (2298.2) = Seeded Start (2466.6) + H2H Adjustment (-168.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.976 x 1400 = 2466.7
+                = 1100 + 0.976 x 1400 = 2466.6
 
 seed_factor 0.976 = 0.25 x Tier Exposure (1.000) + 0.50 x Quality Wins (0.965) + 0.25 x Opponent Network (0.974)
 
@@ -45,7 +45,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-02 | NuTorious | W | 3-1 | NSTLGA Texas Open 2026 | B | hltv | 0.97 | 1.44 | 1.00 | 1.40 | 1.30 | 0.00 | +1.1 | core 3/5 |
 | 2026-10-31 | Sutti's Money Crew | W | 2-0 | NSTLGA Texas Open 2026 | B | hltv | 0.96 | 1.44 | 1.00 | 1.38 | 0.08 | 1.38 | +0.0 | core 3/5 |
 | 2026-10-31 | Holly Molly | W | 2-0 | NSTLGA Texas Open 2026 | B | tosheet | 0.96 | 1.44 | 1.00 | 1.38 | 0.40 | 1.38 | +2.5 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
-| 2026-10-30 | Muzzle | W | 2-0 | NSTLGA Texas Open 2026 | B | tosheet | 0.96 | 1.44 | 1.00 | 1.38 | 0.08 | 1.38 | +0.0 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
+| 2026-10-30 | Muzzle | W | 2-0 | NSTLGA Texas Open 2026 | B | tosheet | 0.96 | 1.44 | 1.00 | 1.37 | 0.08 | 1.37 | +0.0 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-10-21 | Villainous | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 1.31 | 1.31 | +2.4 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-10-19 | EMPIRE | W | 2-0 | NSTLGA Emerald Cup 2026 | B | hltv | 0.88 | 1.59 | 1.00 | 1.40 | 1.09 | 0.00 | +3.9 | core 3/5 |
 | 2026-10-19 | DETONATE | W | 2-0 | NSTLGA Emerald Cup 2026 | B | hltv | 0.88 | 1.59 | 1.00 | 1.40 | 1.40 | 0.00 | +19.0 | core 3/5 |
@@ -54,7 +54,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | Shimmer | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-10 | Phantom Sense | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.82 | 1.48 | 1.00 | 1.21 | 0.34 | 1.21 | +0.5 | 1Sandman, Cryptic, SLIGHT, bwills, xaler |
 | 2026-10-05 | Without a Roof | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.78 | 1.56 | 1.00 | 1.23 | 0.00 | 0.00 | -29.6 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
-| 2026-09-29 | Villainous | W | 2-1 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.74 | 1.56 | 1.00 | 1.17 | 1.17 | 0.00 | +3.4 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
+| 2026-09-29 | Villainous | W | 2-1 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.74 | 1.56 | 1.00 | 1.16 | 1.16 | 0.00 | +3.4 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-09-29 | Marsborne | L |  | VRS-tracked 2026-09 | A | vrs | 0.74 | 1.60 | 1.00 | 1.19 | 0.00 | 0.00 | -49.8 | core 3/5 |
 | 2026-09-27 | regain | W |  | VRS-tracked 2026-09 | A | vrs | 0.73 | 1.60 | 1.00 | 1.17 | 0.90 | 0.00 | +30.0 | core 3/5 |
 | 2026-09-26 | SportsBetExpert | L |  | VRS-tracked 2026-09 | A | vrs | 0.72 | 1.60 | 1.00 | 1.16 | 0.00 | 0.00 | -6.3 | core 3/5 |
@@ -78,7 +78,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-11 | regain | W | 2-0 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.62 | 1.60 | 1.00 | 1.00 | 0.77 | 0.00 | +2.2 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-09-11 | NuTorious | W |  | VRS-tracked 2026-09 | A | vrs | 0.62 | 1.60 | 1.00 | 1.00 | 0.93 | 0.00 | +0.2 | core 3/5 |
 | 2026-09-10 | regain | W |  | VRS-tracked 2026-09 | A | vrs | 0.62 | 1.60 | 1.00 | 0.99 | 0.76 | 0.00 | +2.4 | core 3/5 |
-| 2026-09-09 | EMPIRE | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.61 | 1.55 | 1.00 | 0.95 | 0.73 | 0.95 | +1.2 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
+| 2026-09-09 | EMPIRE | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.61 | 1.55 | 1.00 | 0.94 | 0.73 | 0.94 | +1.2 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-09-06 | SportsBetExpert | L | 0-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.60 | 1.60 | 1.00 | 0.95 | 0.00 | 0.00 | -50.9 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-09-06 | Desi Boyz | W | 2-1 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.60 | 1.60 | 1.00 | 0.95 | 0.73 | 0.00 | +7.5 | 1Sandman, SLIGHT, bwills, djay, xaler |
 | 2026-09-06 | Marsborne | L | 0-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.59 | 1.60 | 1.00 | 0.94 | 0.00 | 0.00 | -44.6 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
@@ -94,18 +94,18 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-29 | DETONATE | W |  | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.86 | 0.86 | 0.00 | +0.5 | core 3/5 |
 | 2026-08-29 | FOR FUN | W |  | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.86 | 0.87 | 0.00 | +51.4 | core 3/5 |
 | 2026-08-27 | Xiaoma Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.77 | 0.11 | 0.77 | +1.1 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
-| 2026-08-27 | Olympus | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.77 | 0.42 | 0.00 | +128.6 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
+| 2026-08-27 | Olympus | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.77 | 0.42 | 0.00 | +128.7 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-26 | SportsBetExpert | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -204.1 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
-| 2026-08-24 | Overtake Sector | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.50 | 1.47 | 1.00 | 0.74 | 0.73 | 0.74 | +89.2 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
+| 2026-08-24 | Overtake Sector | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.50 | 1.47 | 1.00 | 0.74 | 0.73 | 0.74 | +89.3 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-21 | Marsborne | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -114.8 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-20 | Club 333 | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.51 | 0.70 | +119.0 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-19 | regain | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.53 | 0.69 | +47.0 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-18 | Elusive | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.68 | 0.41 | 0.68 | +39.8 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-11 | NineFlyeSports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.61 | 0.08 | 0.00 | +0.5 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
-| 2026-08-07 | Desi Boyz | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.44 | 0.57 | +115.6 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
+| 2026-08-07 | Desi Boyz | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.44 | 0.57 | +115.7 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-08-01 | SportsBetExpert | L | 1-2 | StarSeries S20 - Closed Qualifier NA1 | C | faceit-tournament | 0.35 | 1.60 | 1.00 | 0.56 | 0.00 | 0.00 | -4.9 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-07-31 | SportsBetExpert | L |  | VRS-tracked 2026-07 | A | vrs | 0.34 | 1.60 | 1.00 | 0.55 | 0.00 | 0.00 | -146.9 | core 3/5 |
-| 2026-07-29 | Iowa Stormboar | W |  | VRS-tracked 2026-07 | A | vrs | 0.33 | 1.60 | 1.00 | 0.53 | 0.33 | 0.53 | +200.8 | core 3/5 |
+| 2026-07-29 | Iowa Stormboar | W |  | VRS-tracked 2026-07 | A | vrs | 0.33 | 1.60 | 1.00 | 0.53 | 0.33 | 0.53 | +200.9 | core 3/5 |
 | 2026-07-28 | Marsborne | L | 0-2 | StarSeries S20 - Closed Qualifier NA | C | faceit-tournament | 0.33 | 1.60 | 1.00 | 0.53 | 0.00 | 0.00 | -122.3 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-07-28 | Axial | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.32 | 1.47 | 1.00 | 0.48 | 0.23 | 0.48 | +6.8 | 1Sandman, Cryptic, SLIGHT, bwills, djay |
 | 2026-07-27 | DETONATE | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.32 | 1.47 | 1.00 | 0.47 | 0.47 | 0.47 | +33.9 | 1Sandman, Cryptic, SLIGHT, bwills, djay |

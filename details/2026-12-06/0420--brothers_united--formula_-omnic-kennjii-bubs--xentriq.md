@@ -5,7 +5,7 @@ NARS Rank: 420 of 444
 
 Final Rating: 795.3
 Seeded Start: 1113.1
-H2H Adjustment: -317.8 (capped at +-300, raw -317.7)
+H2H Adjustment: -317.8
 
 Final Rating (795.3) = Seeded Start (1113.1) + H2H Adjustment (-317.8)
 
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-07-29 | Lan Bears | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -131.7 | -DavidTK-, Jman_Jman, XentriQ, bubs-, kenNjii |
-| 2026-07-24 | GOMI dot CLUB | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -282.1 | A1den, Omnic, XentriQ, bubs-, kenNjii |
+| 2026-07-24 | GOMI dot CLUB | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -282.2 | A1den, Omnic, XentriQ, bubs-, kenNjii |
 | 2026-07-22 | AML | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.29 | 0.02 | 0.29 | +180.1 | A1den, Omnic, XentriQ, bubs-, kenNjii |
 | 2026-07-20 | Qup Mana | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.27 | 1.00 | 1.00 | 0.27 | 0.00 | 0.00 | -40.4 | A1den, Omnic, XentriQ, bubs-, kenNjii |
 | 2026-07-15 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -43.5 | -DavidTK-, Omnic, XentriQ, forMula_, kenNjii |

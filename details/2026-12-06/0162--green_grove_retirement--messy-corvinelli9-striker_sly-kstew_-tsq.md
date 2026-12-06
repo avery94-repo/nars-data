@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | ASCEND | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.17 | 0.89 | +9.1 | Corvinelli9, Striker_Sly, TSQRD, fuhlexer, kstew_ |
 | 2026-10-09 | OnThaGear | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +1.4 | Corvinelli9, Messy, Striker_Sly, TSQRD, kstew_ |
 | 2026-10-07 | 69 | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-09-20 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.68 | 1.06 | 1.00 | 0.73 | 0.00 | 0.00 | -71.6 | Corvinelli9, Messy, TSQRD, fuhlexer, kstew_ |
+| 2026-09-20 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.68 | 1.06 | 1.00 | 0.73 | 0.00 | 0.00 | -71.7 | Corvinelli9, Messy, TSQRD, fuhlexer, kstew_ |
 | 2026-09-19 | ODIN | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.68 | 1.06 | 1.00 | 0.72 | 0.09 | 0.72 | +83.6 | Corvinelli9, Messy, TSQRD, fuhlexer, kstew_ |
 | 2026-09-18 | PBP | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.67 | 1.06 | 1.00 | 0.71 | 0.09 | 0.71 | +92.6 | Corvinelli9, Messy, Striker_Sly, TSQRD, fuhlexer |
 | 2026-09-10 | Swole Patrol | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.62 | 1.06 | 1.00 | 0.66 | 0.00 | 0.00 | -67.4 | Messy, Striker_Sly, TSQRD, fuhlexer, kstew_ |

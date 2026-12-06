@@ -30,14 +30,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-05 | Team Hyper | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.14 | 1.46 | +0.6 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
 | 2026-11-04 | MASTER ONE | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.98 | 1.48 | 1.00 | 1.45 | 0.00 | 0.00 | -74.4 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
 | 2026-10-30 | ABG Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.95 | 1.48 | 1.00 | 1.40 | 0.16 | 1.40 | +2.7 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
-| 2026-10-29 | Skyline | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.39 | 0.52 | 1.39 | +131.6 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
+| 2026-10-29 | AURA Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.39 | 0.52 | 1.39 | +131.6 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
 | 2026-10-28 | Shadow Wizard Money Gang | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.00 | 0.00 | -275.9 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
 | 2026-10-22 | Marsborne | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.90 | 1.48 | 1.00 | 1.32 | 0.00 | 0.00 | -0.3 | Enkae, Fade1, RMV1207, Spectur-, coolgamer42 |
-| 2026-10-16 | Overtake Sector | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.27 | 0.00 | 0.00 | -1.4 | Enkae, Fade1, SgtBAx, Spectur-, coolgamer42 |
-| 2026-10-15 | mas paspas | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.48 | 1.00 | 1.26 | 0.30 | 1.26 | +179.4 | Enkae, Fade1, SgtBAx, Spectur-, coolgamer42 |
+| 2026-10-16 | Overtake Sector | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.26 | 0.00 | 0.00 | -1.4 | Enkae, Fade1, SgtBAx, Spectur-, coolgamer42 |
+| 2026-10-15 | mas paspas | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.48 | 1.00 | 1.25 | 0.30 | 1.25 | +179.4 | Enkae, Fade1, SgtBAx, Spectur-, coolgamer42 |
 | 2026-10-13 | Hairy Scary Bandits | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.24 | 0.00 | 0.00 | -71.2 | Enkae, Fade1, SgtBAx, Spectur-, coolgamer42 |
 | 2026-09-11 | Brahmas | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.62 | 1.55 | 1.00 | 0.97 | 0.00 | 0.00 | -3.8 | Enkae, RMV1207, Spectur-, coolgamer42, duLuded_- |
-| 2026-09-05 | EXODIA | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.59 | 1.55 | 1.00 | 0.90 | 0.53 | 0.90 | +108.9 | Enkae, RMV1207, Spectur-, coolgamer42, duLuded_- |
+| 2026-09-05 | EXODIA | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.55 | 1.00 | 0.90 | 0.53 | 0.90 | +108.9 | Enkae, RMV1207, Spectur-, coolgamer42, duLuded_- |
 | 2026-09-03 | LAG Gaming | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.57 | 1.55 | 1.00 | 0.88 | 0.00 | 0.00 | -0.0 | Enkae, RMV1207, Spectur-, coolgamer42, emile- |
 | 2026-08-26 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.09 | 0.76 | +15.1 | Enkae, RMV1207, Spectur-, coolgamer42, emile- |
 | 2026-08-20 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.07 | 0.70 | +18.1 | Enkae, RMV1207, Spectur-, coolgamer42, emile- |

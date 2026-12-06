@@ -3,11 +3,11 @@ Team Name: AscendentEsport
 Roster: jerseyshore, 1neu, add_e, 1FL, rengif
 NARS Rank: 173 of 444
 
-Final Rating: 1526.1
+Final Rating: 1526.2
 Seeded Start: 1242.5
-H2H Adjustment: +283.6
+H2H Adjustment: +283.7
 
-Final Rating (1526.1) = Seeded Start (1242.5) + H2H Adjustment (+283.6)
+Final Rating (1526.2) = Seeded Start (1242.5) + H2H Adjustment (+283.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-19 | fih hou | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.68 | 1.01 | 1.00 | 0.68 | 0.00 | 0.00 | -74.9 | 1FL, LAD-OHTANI, add_e, chefBAKER, nudder, pr1mopeek |
 | 2026-09-17 | VARTOVIK | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.66 | 1.01 | 1.00 | 0.67 | 0.05 | 0.67 | +80.5 | 1FL, LAD-OHTANI, chefBAKER, nudder, pr1mopeek |
 | 2026-09-15 | PogSquad | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.65 | 1.01 | 1.00 | 0.66 | 0.05 | 0.66 | +77.4 | LAD-OHTANI, add_e, chefBAKER, pr1mopeek, rengif |
-| 2026-09-12 | TELETUBEASTS | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.63 | 1.01 | 1.00 | 0.64 | 0.04 | 0.64 | +110.2 | LAD-OHTANI, chefBAKER, nudder, pr1mopeek, rengif |
+| 2026-09-12 | TELETUBEASTS | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.63 | 1.01 | 1.00 | 0.63 | 0.04 | 0.63 | +110.2 | LAD-OHTANI, chefBAKER, nudder, pr1mopeek, rengif |
 | 2026-09-10 | Brobies | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.62 | 1.01 | 1.00 | 0.62 | 0.04 | 0.62 | +104.2 | 1FL, LAD-OHTANI, add_e, chefBAKER, nudder, pr1mopeek |
 | 2026-09-08 | ARRACHED | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.60 | 1.01 | 1.00 | 0.61 | 0.04 | 0.61 | +116.6 | LAD-OHTANI, chefBAKER, nudder, pr1mopeek, rengif |
 | 2026-09-06 | Propaniacs | W | 1-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.59 | 1.01 | 1.00 | 0.59 | 0.02 | 0.59 | +48.0 | 1FL, add_e, chefBAKER, nudder, rengif |

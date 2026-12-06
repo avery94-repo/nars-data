@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-06 | Salsas Mazzin Crew | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.00 | 0.00 | -48.3 | 1Spice, Boomm, aydenPEEK, dadjorts, jshuwaa |
 | 2026-09-02 | Chopped | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.00 | 0.00 | -46.0 | -Blast, 1Spice, aydenPEEK, dadjorts, jshuwaa |
-| 2026-08-25 | Fortis Fortuna Adiuvat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.51 | 1.10 | 1.00 | 0.56 | 0.08 | 0.56 | +144.6 | -Blast, 1Spice, Boomm, aydenPEEK, jshuwaa |
+| 2026-08-25 | Fortis Fortuna Adiuvat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.51 | 1.10 | 1.00 | 0.56 | 0.08 | 0.56 | +144.7 | -Blast, 1Spice, Boomm, aydenPEEK, jshuwaa |
 | 2026-08-21 | Read You Like a Kindle | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -118.5 | -Blast, 1Spice, Boomm, aydenPEEK, dadjorts |
 | 2026-08-19 | Les Ptis Jus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -123.9 | -Blast, 1Spice, aydenPEEK, dadjorts, jshuwaa |
 | 2026-08-14 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.04 | 0.48 | +30.3 | -Blast, 1Spice, aydenPEEK, dadjorts, jshuwaa |

@@ -27,11 +27,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Saltcrew | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -22.4 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-08-26 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.01 | 0.57 | +135.8 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-08-21 | Distinguished Ducks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -88.5 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
-| 2026-08-19 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.14 | 0.52 | +242.0 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
+| 2026-08-19 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.14 | 0.52 | +242.1 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-08-14 | Meepins | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -115.1 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
-| 2026-08-13 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -81.9 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
+| 2026-08-13 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -81.8 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-08-07 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -172.8 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
-| 2026-08-05 | Real Hustle Club | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -188.5 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
+| 2026-08-05 | Real Hustle Club | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -188.6 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-07-31 | Fortis Fortuna Adiuvat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.06 | 0.38 | +158.4 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-07-29 | Solace | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.02 | 0.36 | +80.6 | Equ1pment_, He1st-, aoaoaohuan, nyIong, ss-_ |
 | 2026-07-22 | Grandpa Berets | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.04 | 0.31 | +255.5 | Equ1pment_, Fridayy, He1st-, nyIong, ss-_ |

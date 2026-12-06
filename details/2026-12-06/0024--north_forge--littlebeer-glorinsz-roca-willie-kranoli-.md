@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-23 | Celestial Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.53 | 1.48 | +20.3 | Redman_-, Willie, glorinsz, kmzbn, roca |
 | 2026-11-23 | NuTorious | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 1.37 | 1.48 | +37.1 | Redman_-, Willie, glorinsz, kmzbn, roca |
 | 2026-11-20 | NZ Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.13 | 1.48 | +1.6 | Redman_-, Willie, glorinsz, kmzbn, roca |
-| 2026-11-13 | EMPIRE | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 1.15 | 1.48 | +93.4 | Redman_-, Willie, glorinsz, kmzbn, roca |
+| 2026-11-13 | EMPIRE | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 1.15 | 1.48 | +93.5 | Redman_-, Willie, glorinsz, kmzbn, roca |
 | 2026-11-06 | Chicken Coop | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.47 | 0.00 | 0.00 | -26.2 | Redman_-, Willie, glorinsz, kmzbn, roca |
 | 2026-11-03 | NXG Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.98 | 1.48 | 1.00 | 1.44 | 0.19 | 1.44 | +30.1 | Redman_-, Willie, glorinsz, kmzbn, roca |
 | 2026-10-30 | Overtake Sector | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.95 | 1.48 | 1.00 | 1.40 | 1.39 | 1.40 | +95.2 | Redman_-, Willie, glorinsz, kmzbn, roca |
@@ -42,25 +42,25 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-17 | Beyond Limits | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.66 | 1.56 | 1.00 | 1.04 | 0.00 | 0.00 | -81.0 | 50b9cc25, Kranoli-, Willie, glorinsz, roca |
 | 2026-09-15 | NuTorious | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.02 | 0.00 | 0.00 | -69.4 | 50b9cc25, Kranoli-, Willie, glorinsz, roca |
 | 2026-09-11 | FUELED BY HATE | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.85 | 0.11 | 0.85 | +0.2 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-09-10 | Phantom Sense | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.85 | 0.24 | 0.85 | +97.9 | 50b9cc25, Kranoli-, Willie, glorinsz, roca |
+| 2026-09-10 | Phantom Sense | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.85 | 0.24 | 0.85 | +98.0 | 50b9cc25, Kranoli-, Willie, glorinsz, roca |
 | 2026-09-03 | UltimateDarklordWizardz | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.57 | 1.37 | 1.00 | 0.78 | 0.17 | 0.78 | +72.5 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-28 | Brahmas | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.00 | 0.00 | -39.1 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-28 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.09 | 0.78 | +0.5 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-08-27 | Conscious Gaming | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.52 | 1.46 | 1.00 | 0.76 | 0.09 | 0.76 | +240.0 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-08-25 | Tacos Tiramisu and Lies | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.51 | 1.46 | 1.00 | 0.74 | 0.11 | 0.74 | +215.2 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
+| 2026-08-27 | Conscious Gaming | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.52 | 1.46 | 1.00 | 0.76 | 0.09 | 0.76 | +240.1 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
+| 2026-08-25 | Tacos Tiramisu and Lies | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.51 | 1.46 | 1.00 | 0.74 | 0.11 | 0.74 | +215.3 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-24 | FlockMunchers | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.73 | 0.08 | 0.73 | +61.3 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-21 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.07 | 0.71 | +95.2 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-20 | Overtake Sector | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.70 | 0.00 | 0.00 | -0.0 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-19 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -232.1 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-08-17 | Fathom Gaming | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.67 | 0.00 | 0.00 | -202.1 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
+| 2026-08-17 | Fathom Gaming | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.67 | 0.00 | 0.00 | -202.2 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-14 | NuTorious | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -114.1 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-13 | Without a Roof | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.00 | 0.00 | -133.5 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-12 | Holly Molly | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.46 | 1.00 | 0.62 | 0.18 | 0.62 | +2.2 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-08-10 | regain | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.41 | 1.47 | 1.00 | 0.61 | 0.00 | 0.00 | -89.8 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
+| 2026-08-10 | regain | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.41 | 1.47 | 1.00 | 0.60 | 0.00 | 0.00 | -89.9 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-07 | Omen Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.16 | 0.57 | +173.8 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
 | 2026-08-06 | firesale | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.57 | 0.05 | 0.57 | +48.1 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-08-05 | dice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.06 | 0.56 | +136.5 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
-| 2026-07-29 | DETONATE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.00 | 0.00 | -223.4 | LittleBEER, Willie, glorinsz, roca, soulsurvivor |
+| 2026-08-05 | dice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.06 | 0.56 | +136.6 | Kranoli-, LittleBEER, Willie, glorinsz, roca |
+| 2026-07-29 | DETONATE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.00 | 0.00 | -223.5 | LittleBEER, Willie, glorinsz, roca, soulsurvivor |
 | 2026-07-23 | Club 333 | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.29 | 1.47 | 1.00 | 0.43 | 0.00 | 0.00 | -17.4 | LittleBEER, Willie, glorinsz, roca, soulsurvivor |
 | 2026-07-21 | Xiaoma Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.41 | 0.06 | 0.41 | +7.2 | LittleBEER, Willie, glorinsz, roca, soulsurvivor |
 

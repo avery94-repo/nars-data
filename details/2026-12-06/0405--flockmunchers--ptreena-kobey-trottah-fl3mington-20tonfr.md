@@ -41,8 +41,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | Pixel Peek | W | 2-1 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.58 | 1.06 | 1.00 | 0.62 | 0.02 | 0.62 | +205.1 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-09-02 | Crab Rangooners | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.06 | 1.00 | 0.60 | 0.00 | 0.00 | -167.8 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-26 | Without a Roof | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.52 | 1.46 | 1.00 | 0.75 | 0.00 | 0.00 | -0.0 | Kobey, Muzic, Trottah, fl3mington, ptreena |
-| 2026-08-24 | Holly Molly | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.51 | 1.46 | 1.00 | 0.73 | 0.00 | 0.00 | -30.6 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
-| 2026-08-24 | North Forge | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.73 | 0.00 | 0.00 | -61.4 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
+| 2026-08-24 | Holly Molly | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.73 | 0.00 | 0.00 | -30.6 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
+| 2026-08-24 | North Forge | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.73 | 0.00 | 0.00 | -61.5 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-23 | Overtake Sector | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.72 | 0.00 | 0.00 | -0.0 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-18 | Tacos Tiramisu and Lies | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.46 | 1.00 | 0.68 | 0.00 | 0.00 | -0.2 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-11 | Conscious Gaming | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.46 | 1.00 | 0.61 | 0.00 | 0.00 | -92.6 | Kobey, Muzic, Trottah, fl3mington, ptreena |

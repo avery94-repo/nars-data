@@ -31,7 +31,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-06 | Kodaks Lettuce | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +39.3 | Kanapez, andrew-OwO, diamondtest, fumaan, maples19 |
 | 2026-11-05 | The Kerbins | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +73.4 | Ant2steppa, F0ur-, andrew-OwO, diamondtest, maples19 |
 | 2026-11-04 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.07 | 1.04 | +13.7 | Ant2steppa, F0ur-, andrew-OwO, dabgoblin, maples19 |
-| 2026-10-30 | Black Dragon Society | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +170.2 | Ant2steppa, andrew-OwO, dabgoblin, diamondtest, maples19 |
+| 2026-10-30 | Black Dragon Society | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +170.3 | Ant2steppa, andrew-OwO, dabgoblin, diamondtest, maples19 |
 | 2026-10-28 | Solbound | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -235.0 | Ant2steppa, andrew-OwO, diamondtest, fumaan, maples19 |
 | 2026-10-21 | Sodium | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-16 | innerFire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.06 | 0.90 | +85.4 | Ant2steppa, Kanapez, andrew-OwO, dabgoblin, maples19 |

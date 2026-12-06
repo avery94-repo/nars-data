@@ -34,8 +34,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | Nomadic Tactics | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.00 | 0.00 | -17.3 | -brz, -ethn, Vitalz, fuLLi, mythii |
 | 2026-07-29 | Conscious Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.00 | 0.00 | -172.3 | -brz, -ethn, Vitalz, fuLLi, mythii |
 | 2026-07-24 | Entertainment Cheese | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.00 | 0.00 | -295.1 | -ethn, Vitalz, fuLLi, kaleq, mythii |
-| 2026-07-22 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.03 | 0.31 | +217.3 | -brz, -ethn, Vitalz, fuLLi, mythii |
+| 2026-07-22 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.03 | 0.31 | +217.4 | -brz, -ethn, Vitalz, fuLLi, mythii |
 | 2026-07-17 | Viral Pro | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.08 | 1.00 | 0.27 | 0.03 | 0.27 | +381.9 | -brz, -ethn, Vitalz, fuLLi, mythii |
-| 2026-07-15 | Shaboing Boing Bandits | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.00 | 0.00 | -137.1 | -brz, -ethn, Vitalz, fuLLi, mythii |
+| 2026-07-15 | Shaboing Boing Bandits | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.00 | 0.00 | -137.2 | -brz, -ethn, Vitalz, fuLLi, mythii |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

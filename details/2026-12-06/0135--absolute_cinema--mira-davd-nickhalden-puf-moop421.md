@@ -4,14 +4,14 @@ Roster: mira, davd, NICKHALDEN, puf, Moop421
 NARS Rank: 135 of 444
 
 Final Rating: 1595.1
-Seeded Start: 1259.1
-H2H Adjustment: +336.0
+Seeded Start: 1259.0
+H2H Adjustment: +336.1 (capped at +-300, raw +336.0)
 
-Final Rating (1595.1) = Seeded Start (1259.1) + H2H Adjustment (+336.0)
+Final Rating (1595.1) = Seeded Start (1259.0) + H2H Adjustment (+336.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.114 x 1400 = 1259.1
+                = 1100 + 0.114 x 1400 = 1259.0
 
 seed_factor 0.114 = 0.25 x Tier Exposure (0.057) + 0.50 x Quality Wins (0.041) + 0.25 x Opponent Network (0.315)
 
@@ -24,12 +24,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-15 | Kairo | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.65 | 1.16 | 1.00 | 0.75 | 0.00 | 0.00 | -69.4 | Moop421, NICKHALDEN, kevin, mira, puf |
+| 2026-09-15 | Kairo | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.65 | 1.16 | 1.00 | 0.75 | 0.00 | 0.00 | -69.5 | Moop421, NICKHALDEN, kevin, mira, puf |
 | 2026-09-12 | UnitedStatesArmy Esports | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.63 | 1.16 | 1.00 | 0.73 | 0.04 | 0.73 | +59.5 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-09-06 | FLOW STATE | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.00 | 0.00 | -65.4 | Moop421, NICKHALDEN, chevyus1, davd, kevin |
-| 2026-09-04 | enigma | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.67 | 0.14 | 0.67 | +68.6 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-09-04 | enigma | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.67 | 0.14 | 0.67 | +68.7 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-08-28 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -181.8 | Moop421, NICKHALDEN, chevyus1, mira, puf |
-| 2026-08-26 | Skyline | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -125.7 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-08-26 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -125.8 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-08-21 | noname | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -84.7 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-08-19 | Kairo | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.08 | 0.52 | +5.0 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-08-14 | Sedated | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.04 | 0.48 | +10.1 | Moop421, NICKHALDEN, chevyus1, davd, puf |

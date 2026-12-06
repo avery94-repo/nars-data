@@ -3,17 +3,17 @@ Team Name: duck crew
 Roster: L33TG4M3R_, WhiteShadew, Zynxx, Cynxz, pierson
 NARS Rank: 25 of 444
 
-Final Rating: 2106.8
-Seeded Start: 1173.4
-H2H Adjustment: +933.4 (capped at +-300, raw +933.5)
+Final Rating: 2106.9
+Seeded Start: 1173.3
+H2H Adjustment: +933.6
 
-Final Rating (2106.8) = Seeded Start (1173.4) + H2H Adjustment (+933.4)
+Final Rating (2106.9) = Seeded Start (1173.3) + H2H Adjustment (+933.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.052 x 1400 = 1173.4
+                = 1100 + 0.052 x 1400 = 1173.3
 
-seed_factor 0.052 = 0.25 x Tier Exposure (0.018) + 0.50 x Quality Wins (0.016) + 0.25 x Opponent Network (0.160)
+seed_factor 0.052 = 0.25 x Tier Exposure (0.018) + 0.50 x Quality Wins (0.016) + 0.25 x Opponent Network (0.159)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-07 | Down To Frag | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.06 | 0.42 | +189.7 | Alheeti, Cynxz, F0ur-, L33TG4M3R_, Zynxx |
+| 2026-08-07 | Down To Frag | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.06 | 0.42 | +189.8 | Alheeti, Cynxz, F0ur-, L33TG4M3R_, Zynxx |
 | 2026-08-05 | Old Meta | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.00 | 0.00 | -120.6 | Cynxz, F0ur-, L33TG4M3R_, WhiteShadew, zioh |
 | 2026-07-31 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.03 | 0.37 | +124.6 | Cynxz, F0ur-, L33TG4M3R_, pierson, zioh |
 | 2026-07-29 | OnlyFans | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.02 | 0.36 | +145.5 | Alheeti, Cynxz, F0ur-, L33TG4M3R_, pierson |

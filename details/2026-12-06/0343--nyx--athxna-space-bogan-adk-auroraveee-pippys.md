@@ -28,11 +28,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-20 | Suboptimal counterstrike | W | 1-0 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.68 | 1.00 | 1.00 | 0.68 | 0.04 | 0.68 | +93.6 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
 | 2026-09-20 | Shimmer | L | 0-1 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.68 | 1.00 | 1.00 | 0.68 | 0.00 | 0.00 | -5.3 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
 | 2026-09-20 | Belladonna | W | 1-0 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.68 | 1.00 | 1.00 | 0.68 | 0.04 | 0.68 | +190.5 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
-| 2026-08-28 | puggin4seb | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -106.6 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
+| 2026-08-28 | puggin4seb | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -106.7 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
 | 2026-08-26 | Pro Lapse | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.01 | 0.57 | +79.2 | AuroraVeee, Bouchyy, PippySippy, adk, athxna |
-| 2026-08-21 | The Homies | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -185.3 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, adk |
+| 2026-08-21 | The Homies | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -185.4 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, adk |
 | 2026-08-19 | Schadenfreude | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.01 | 0.52 | +161.9 | AuroraVeee, PippySippy, Space-Bogan, athxna, odbreezy |
-| 2026-08-16 | Axial | L | 0-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.00 | 0.00 | -90.7 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, c99ca2e4 |
+| 2026-08-16 | Axial | L | 0-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.00 | 0.00 | -90.8 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, c99ca2e4 |
 | 2026-08-16 | Shimmer | L | 0-1 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.00 | 0.00 | -5.2 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, c99ca2e4 |
 | 2026-08-16 | Koi Pond | L | 0-1 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.45 | 1.00 | 1.00 | 0.45 | 0.00 | 0.00 | -36.9 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, c99ca2e4 |
 | 2026-08-14 | Solace | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -30.3 | AuroraVeee, Bouchyy, PippySippy, Space-Bogan, odbreezy |
@@ -44,9 +44,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-24 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -164.3 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
 | 2026-07-22 | Wide Swinging Wizards | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +180.5 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
 | 2026-07-19 | Shimmer | L | 0-1 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.00 | 0.00 | -1.7 | AuroraVeee, PippySippy, Space-Bogan, adk, c99ca2e4 |
-| 2026-07-19 | Empressive | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.01 | 0.26 | +164.0 | AuroraVeee, PippySippy, Space-Bogan, adk, c99ca2e4 |
-| 2026-07-19 | Koi Pond | L | 0-1 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.00 | 0.00 | -172.3 | AuroraVeee, PippySippy, Space-Bogan, adk, c99ca2e4 |
+| 2026-07-19 | Empressive | W | 1-0 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.01 | 0.26 | +164.1 | AuroraVeee, PippySippy, Space-Bogan, adk, c99ca2e4 |
+| 2026-07-19 | Koi Pond | L | 0-1 | Brace For Impact: NA Women's Cash Cup July 2026 | C | faceit-tournament | 0.26 | 1.00 | 1.00 | 0.26 | 0.00 | 0.00 | -172.4 | AuroraVeee, PippySippy, Space-Bogan, adk, c99ca2e4 |
 | 2026-07-18 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.26 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -273.3 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
-| 2026-07-17 | Bird Lickers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +301.7 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
+| 2026-07-17 | Bird Lickers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +301.8 | AuroraVeee, PippySippy, Space-Bogan, adk, athxna |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

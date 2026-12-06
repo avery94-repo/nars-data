@@ -43,13 +43,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-10 | The Vicious Kitties | W | 2-1 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.62 | 1.00 | 1.00 | 0.62 | 0.03 | 0.62 | +121.9 | -linK, 1KBRZ, 2fab, Tirlexx, portu |
 | 2026-09-08 | Void | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.60 | 1.00 | 1.00 | 0.61 | 0.03 | 0.61 | +173.0 | -linK, 1KBRZ, 2fab, Tirlexx, portu |
 | 2026-09-06 | Epochal Esports | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.07 | 0.00 | +52.4 | -linK, 1KBRZ, 2fab, Tirlexx, portu |
-| 2026-09-04 | Rejects | L | 1-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -84.9 | -linK, 1KBRZ, 2fab, MiStAkE666, portu |
+| 2026-09-04 | Rejects | L | 1-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -85.0 | -linK, 1KBRZ, 2fab, MiStAkE666, portu |
 | 2026-09-02 | WaterDrinkers | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.08 | 0.57 | +110.7 | -linK, 1KBRZ, 2fab, MiStAkE666, portu |
 | 2026-08-28 | Goyim Gladiators | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.08 | 0.53 | +29.3 | -linK, 1KBRZ, 2fab, MiStAkE666, tracyyyyyyyy |
 | 2026-08-26 | MadaNASCAR | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.07 | 0.52 | +153.1 | -linK, 1KBRZ, 2fab, MiStAkE666, portu |
 | 2026-08-21 | Climbers | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -193.4 | -linK, 1KBRZ, 2fab, portu, tracyyyyyyyy |
 | 2026-08-19 | Epochal Esports | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.06 | 0.47 | +130.7 | 1KBRZ, 2fab, Tirlexx, portu, tracyyyyyyyy |
-| 2026-08-13 | offBalance | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.43 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -83.7 | -linK, 1KBRZ, 2fab, portu, tracyyyyyyyy |
+| 2026-08-13 | offBalance | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.43 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -83.8 | -linK, 1KBRZ, 2fab, portu, tracyyyyyyyy |
 | 2026-08-07 | TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +187.1 | -linK, 1KBRZ, 2fab, portu, tracyyyyyyyy |
 | 2026-08-05 | WaterDrinkers | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -224.0 | -linK, 1KBRZ, 2fab, Tirlexx, portu |
 | 2026-07-29 | Void | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -170.2 | -linK, 1KBRZ, 2fab, portu, tracyyyyyyyy |

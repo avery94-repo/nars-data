@@ -4,14 +4,14 @@ Roster: Fraq, hotel, chr-1s, SnakeG9, 1Bash
 NARS Rank: 290 of 444
 
 Final Rating: 1227.2
-Seeded Start: 1312.1
-H2H Adjustment: -84.9
+Seeded Start: 1312.0
+H2H Adjustment: -84.8
 
-Final Rating (1227.2) = Seeded Start (1312.1) + H2H Adjustment (-84.9)
+Final Rating (1227.2) = Seeded Start (1312.0) + H2H Adjustment (-84.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.151 x 1400 = 1312.1
+                = 1100 + 0.151 x 1400 = 1312.0
 
 seed_factor 0.151 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.036) + 0.25 x Opponent Network (0.463)
 
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-20 | LAF | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-18 | Cortex Jellies | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -44.1 | -Jincks, 1Bash, Fraq, SnakeG9, chr-1s, hotel |
 | 2026-11-13 | Defaulting | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +82.6 | 1Bash, Fraq, SnakeG9, chr-1s, hotel |
-| 2026-11-11 | Eightball | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +152.6 | -Jincks, 1Bash, Fraq, SnakeG9, chr-1s, hotel |
+| 2026-11-11 | Eightball | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +152.7 | -Jincks, 1Bash, Fraq, SnakeG9, chr-1s, hotel |
 | 2026-11-06 | The ESEA Clout Tokens | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -15.2 | 1Bash, Fraq, SnakeG9, chr-1s, hotel |
 | 2026-11-04 | The Kerbins | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -96.5 | -Jincks, 1Bash, Fraq, SnakeG9, hotel |
 | 2026-10-29 | FourStrokeGang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +25.2 | 1Bash, Fraq, SnakeG9, chr-1s, hotel |
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-08 | APEX | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -107.1 | 1Bash, Fraq, SnakeG9, chr-1s, hotel |
 | 2026-09-10 | OPOZIT | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.62 | 1.01 | 1.00 | 0.62 | 0.00 | 0.00 | -80.4 | -Jincks, 1Bash, Fraq, SnakeG9, chr-1s, hotel |
 | 2026-09-08 | Uncs United | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.60 | 1.01 | 1.00 | 0.61 | 0.02 | 0.61 | +34.6 | 1Bash, 43O4, Fraq, SnakeG9, chr-1s, hotel |
-| 2026-09-06 | Employed | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.59 | 1.01 | 1.00 | 0.59 | 0.02 | 0.59 | +52.9 | -Jincks, 1Bash, Fraq, Neido, chr-1s |
+| 2026-09-06 | Employed | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.59 | 1.01 | 1.00 | 0.59 | 0.02 | 0.59 | +53.0 | -Jincks, 1Bash, Fraq, Neido, chr-1s |
 | 2026-09-04 | deez | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.58 | 0.00 | 0.00 | -110.2 | 1Bash, Fraq, Neido, SnakeG9, hotel |
 | 2026-09-02 | Ablert and Co | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.57 | 0.01 | 0.57 | +126.0 | 1Bash, 43O4, Fraq, SnakeG9, hotel |
 

@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
- "snapshot": "2026-12-06T10:08:03.536883+00:00",
- "exported_at": "2026-12-06T10:08:53Z",
+ "snapshot": "2026-12-06T10:33:26.860464+00:00",
+ "exported_at": "2026-12-06T10:34:17Z",
  "engine": "nars-v2 (seeding + H2H w/ diminishing returns + forfeit protection)",
  "window_days": 180,
  "matches_qualifying": 5669,

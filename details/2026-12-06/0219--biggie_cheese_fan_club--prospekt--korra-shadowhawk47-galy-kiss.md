@@ -44,7 +44,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-15 | COGNITIVE | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.65 | 1.10 | 1.00 | 0.72 | 0.16 | 0.72 | +161.9 | Kybrid, galy, kiss, korra, prospekt- |
 | 2026-09-08 | Good Vibes Gaming | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.67 | 0.00 | 0.00 | -140.0 | Kybrid, SHADOWHAWK47, kiss, korra, prospekt- |
 | 2026-09-06 | The ESEA Clout Tokens | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.59 | 1.10 | 1.00 | 0.65 | 0.08 | 0.65 | +126.0 | SHADOWHAWK47, galy, kiss, korra, prospekt- |
-| 2026-09-04 | ERICKFARRAR | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.58 | 1.10 | 1.00 | 0.64 | 0.05 | 0.64 | +151.2 | SHADOWHAWK47, galy, kiss, korra, prospekt- |
+| 2026-09-04 | ERICKFARRAR | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.58 | 1.10 | 1.00 | 0.64 | 0.05 | 0.64 | +151.3 | SHADOWHAWK47, galy, kiss, korra, prospekt- |
 | 2026-08-30 | YHUBEPCAM | L | 1-2 | Bish Bash Bosh ( knife giveaway live) | C | faceit-tournament | 0.54 | 1.02 | 1.00 | 0.56 | 0.00 | 0.00 | -10.5 | Owen, SHADOWHAWK47, galy, korra, prospekt- |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

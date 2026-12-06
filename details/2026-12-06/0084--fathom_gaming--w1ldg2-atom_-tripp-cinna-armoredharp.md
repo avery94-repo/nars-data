@@ -40,7 +40,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | firesale | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.11 | 1.18 | +79.2 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
 | 2026-09-24 | F5 Esports | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.71 | 1.56 | 1.00 | 1.11 | 0.00 | 0.00 | -84.9 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
 | 2026-09-21 | Wanted Goons | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.69 | 1.56 | 1.00 | 1.08 | 1.03 | 1.08 | +112.5 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
-| 2026-09-18 | Club 333 | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.67 | 1.56 | 1.00 | 1.05 | 0.76 | 1.05 | +112.6 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
+| 2026-09-18 | Club 333 | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.67 | 1.56 | 1.00 | 1.05 | 0.76 | 1.05 | +112.7 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
 | 2026-09-15 | Marsborne | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.02 | 0.00 | 0.00 | -0.3 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
 | 2026-09-08 | EMPIRE | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.60 | 1.37 | 1.00 | 0.83 | 0.00 | 0.00 | -24.7 | ArmoredHarp, Cinna, atom_, no1nx, tripp |
 | 2026-09-07 | Team Amplus | W | 2-1 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.60 | 1.37 | 1.00 | 0.82 | 0.15 | 0.82 | +61.1 | ArmoredHarp, Cinna, W1LDG2, atom_, no1nx |
@@ -55,7 +55,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-20 | Firstwave | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.63 | 0.11 | 0.63 | +74.3 | ArmoredHarp, Cinna, atom_, tripp, xtios |
 | 2026-08-18 | New Legends | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.68 | 0.39 | 0.68 | +140.2 | ArmoredHarp, Cinna, atom_, tripp, xtios |
 | 2026-08-18 | Playing for fun | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.68 | 0.00 | 0.00 | -133.6 | ArmoredHarp, Cinna, atom_, tripp, xtios |
-| 2026-08-17 | North Forge | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.67 | 0.19 | 0.67 | +217.1 | ArmoredHarp, Cinna, atom_, tripp, xtios |
+| 2026-08-17 | North Forge | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.67 | 0.19 | 0.67 | +217.2 | ArmoredHarp, Cinna, atom_, tripp, xtios |
 | 2026-08-14 | Beyond Limits | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -43.9 | ArmoredHarp, Cinna, atom_, tripp, xtios |
 | 2026-08-13 | Shimmer | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.33 | 1.00 | 0.57 | 0.00 | 0.00 | -421.9 | ArmoredHarp, Cinna, atom_, tripp, xtios |
 | 2026-08-07 | Axial | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.28 | 0.57 | +51.0 | ArmoredHarp, COIN, Cinna, atom_, tripp |

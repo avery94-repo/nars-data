@@ -4,14 +4,14 @@ Roster: summers, rickster, JPussay, reham-, KPussay
 NARS Rank: 208 of 444
 
 Final Rating: 1425.6
-Seeded Start: 1210.4
-H2H Adjustment: +215.2
+Seeded Start: 1210.3
+H2H Adjustment: +215.3
 
-Final Rating (1425.6) = Seeded Start (1210.4) + H2H Adjustment (+215.2)
+Final Rating (1425.6) = Seeded Start (1210.3) + H2H Adjustment (+215.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.079 x 1400 = 1210.4
+                = 1100 + 0.079 x 1400 = 1210.3
 
 seed_factor 0.079 = 0.25 x Tier Exposure (0.055) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.223)
 
@@ -25,17 +25,17 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-08 | Dude Picks | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.60 | 1.16 | 1.00 | 0.70 | 0.00 | 0.00 | -85.6 | KPussay, PLOCH, reham-, rickster, summers |
-| 2026-09-06 | Chopped | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.10 | 0.68 | +121.3 | JPussay, KPussay, PLOCH, reham-, summers |
+| 2026-09-06 | Chopped | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.10 | 0.68 | +121.4 | JPussay, KPussay, PLOCH, reham-, summers |
 | 2026-08-26 | Saltcrew | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -140.9 | JPussay, KPussay, reham-, rickster, summers |
 | 2026-08-21 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.01 | 0.53 | +68.5 | JPussay, KPussay, reham-, rickster, summers |
 | 2026-08-19 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.03 | 0.52 | +193.5 | JPussay, KPussay, reham-, rickster, summers |
 | 2026-08-14 | Shadow Wizard Money Gang | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -198.4 | Clayford, JPussay, KPussay, PLOCH, reham- |
-| 2026-08-12 | PASSION | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.05 | 0.47 | +196.0 | JPussay, KPussay, PLOCH, reham-, summers |
+| 2026-08-12 | PASSION | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.05 | 0.47 | +196.1 | JPussay, KPussay, PLOCH, reham-, summers |
 | 2026-08-07 | Gregs New Cut | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -189.1 | JPussay, KPussay, PLOCH, reham-, summers |
 | 2026-08-05 | Les Ptis Jus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.02 | 0.42 | +278.2 | JPussay, KPussay, reham-, rickster, summers |
 | 2026-07-31 | MINDTRIP | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -108.5 | JPussay, KPussay, PLOCH, reham-, summers |
-| 2026-07-29 | Full White | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.02 | 0.36 | +314.0 | JPussay, KPussay, reham-, rickster, summers |
-| 2026-07-24 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -233.0 | JPussay, KPussay, reham-, rickster, summers |
+| 2026-07-29 | Full White | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.02 | 0.36 | +314.1 | JPussay, KPussay, reham-, rickster, summers |
+| 2026-07-24 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -233.1 | JPussay, KPussay, reham-, rickster, summers |
 | 2026-07-17 | NYX | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -293.7 | JPussay, KPussay, PLOCH, rickster, summers |
 | 2026-07-15 | Grandpa Berets | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.03 | 0.26 | +292.8 | JPussay, KPussay, PLOCH, rickster, summers |
 

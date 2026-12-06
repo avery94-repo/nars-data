@@ -5,7 +5,7 @@ NARS Rank: 39 of 444
 
 Final Rating: 1906.2
 Seeded Start: 1574.3
-H2H Adjustment: +331.9 (capped at +-300, raw +331.8)
+H2H Adjustment: +331.9
 
 Final Rating (1906.2) = Seeded Start (1574.3) + H2H Adjustment (+331.9)
 
@@ -27,10 +27,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-25 | LAG Gaming | L |  | VRS-tracked 2026-09 | A | vrs | 0.72 | 1.60 | 1.00 | 1.15 | 0.00 | 0.00 | -0.5 | core 3/5 |
 | 2026-09-20 | Zomblers | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.68 | 1.56 | 1.00 | 1.07 | 0.00 | 0.00 | -50.4 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-09-17 | regain | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.66 | 1.56 | 1.00 | 1.04 | 0.00 | 0.00 | -87.4 | -Dodge-, -runi, gamble, picky, yuush1 |
-| 2026-09-14 | FlyQuest RED | L |  | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.01 | 0.00 | 0.00 | -125.3 | -Dodge-, -runi, gamble, picky, yuush1 |
+| 2026-09-14 | FlyQuest RED | L |  | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.64 | 1.56 | 1.00 | 1.01 | 0.00 | 0.00 | -125.3 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-09-14 | FlyQuest RED | W | 2-1 | Playoff - CROSSFIRE Season 6 | B | faceit-tournament | 0.64 | 1.52 | 1.00 | 0.98 | 0.48 | 0.98 | +5.8 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-09-12 | Swole Patrol | W | 2-1 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.63 | 1.06 | 1.00 | 0.67 | 0.16 | 0.67 | +42.5 | -Dodge-, -runi, gamble, picky, yuush1 |
-| 2026-09-11 | Skyline | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.85 | 0.32 | 0.85 | +26.9 | -Dodge-, -runi, gamble, picky, yuush1 |
+| 2026-09-11 | AURA Esports | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.85 | 0.32 | 0.85 | +26.9 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-09-10 | fast8 | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.62 | 1.06 | 1.00 | 0.66 | 0.02 | 0.66 | +12.0 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-09-09 | Overtake Sector | W | 2-1 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.84 | 0.83 | 0.84 | +189.6 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-09-08 | Aspyre | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.83 | 0.06 | 0.83 | +4.5 | -Dodge-, -runi, gamble, picky, yuush1 |
@@ -47,7 +47,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-20 | Tractors | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.70 | 0.14 | 0.70 | +0.0 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-08-18 | unreal nightmare | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.46 | 1.00 | 0.68 | 0.43 | 0.68 | +110.5 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-08-13 | DETONATE | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.00 | 0.00 | -6.6 | -Dodge-, -runi, gamble, picky, yuush1 |
-| 2026-08-11 | Phantom Sense | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.46 | 1.00 | 0.61 | 0.17 | 0.61 | +175.7 | -Dodge-, -runi, gamble, picky, yuush1 |
+| 2026-08-11 | Phantom Sense | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.46 | 1.00 | 0.61 | 0.17 | 0.61 | +175.8 | -Dodge-, -runi, gamble, picky, yuush1 |
 | 2026-07-14 | Quality | W | 2-0 | Counter Strike 2 at 2026 Esports Nations Cup: United States of America | C | faceit-tournament | 0.24 | 1.37 | 1.00 | 0.32 | 0.01 | 0.32 | +16.6 | -runi, henry-, picky, shonk, yuush1 |
 | 2026-07-14 | X3 Esports | W | 2-0 | Counter Strike 2 at 2026 Esports Nations Cup: United States of America | C | faceit-tournament | 0.24 | 1.37 | 1.00 | 0.32 | 0.00 | 0.32 | +14.2 | -runi, henry-, picky, shonk, yuush1 |
 

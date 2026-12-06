@@ -25,12 +25,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-16 | Los Pollos Hermanos | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.66 | 1.00 | 1.00 | 0.66 | 0.00 | 0.00 | -121.7 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
-| 2026-09-11 | REMM | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.62 | 1.00 | 1.00 | 0.62 | 0.02 | 0.62 | +109.7 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
-| 2026-09-09 | Rogue Dungeon | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.02 | 0.61 | +120.3 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
+| 2026-09-11 | REMM | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.62 | 1.00 | 1.00 | 0.62 | 0.02 | 0.62 | +109.8 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
+| 2026-09-09 | Rogue Dungeon | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.02 | 0.61 | +120.4 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-04 | Team Dobeg | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.01 | 0.58 | +132.1 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-02 | FlatEarthers | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.01 | 0.56 | +131.7 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-08-09 | STALLOONS BALLOONS | L | 0-1 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.00 | 0.00 | -271.4 | -M1as-, DeBagelQueen, ThatSlothBoi, Timbo_S, xSweets |
-| 2026-08-09 | enigma | W | W/O | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.11 | 0.52 | +143.8 | -M1as-, DeBagelQueen, ThatSlothBoi, Timbo_S, xSweets |
+| 2026-08-09 | enigma | W | W/O | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.11 | 0.52 | +143.9 | -M1as-, DeBagelQueen, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-08-09 | ARES GAMING | W | 1-0 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.02 | 0.52 | +130.5 | -M1as-, DeBagelQueen, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-07-26 | Omen Esports | L | 0-1 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.00 | 0.00 | -4.9 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-07-25 | Strafe | W | W/O | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.05 | 0.35 | +52.6 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |

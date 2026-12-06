@@ -3,11 +3,11 @@ Team Name: Bird Squishers
 Roster: n0na, deez_tyson, Stu, -Red, yuppy-
 NARS Rank: 42 of 444
 
-Final Rating: 1894.1
+Final Rating: 1894.2
 Seeded Start: 1296.9
-H2H Adjustment: +597.2
+H2H Adjustment: +597.3
 
-Final Rating (1894.1) = Seeded Start (1296.9) + H2H Adjustment (+597.2)
+Final Rating (1894.2) = Seeded Start (1296.9) + H2H Adjustment (+597.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Exnitas | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.06 | 0.58 | +123.8 | -Red, deez_tyson, jorker, n0na, yup-- |
 | 2026-08-26 | DingTone | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.04 | 0.56 | +72.2 | -Red, deez_tyson, jorker, n0na, yup-- |
 | 2026-08-21 | NADIYA | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.01 | 0.52 | +45.0 | -Red, deez_tyson, jorker, n0na, yup-- |
-| 2026-08-19 | Top One Percent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.06 | 0.51 | +169.8 | -Red, deez_tyson, jorker, n0na, yup-- |
+| 2026-08-19 | Top One Percent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.06 | 0.51 | +169.9 | -Red, deez_tyson, jorker, n0na, yup-- |
 | 2026-08-14 | Feels MAIN Man | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.03 | 0.47 | +107.3 | -Red, deez_tyson, jorker, n0na, yup-- |
 | 2026-08-12 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.03 | 0.46 | +143.0 | -Red, deez_tyson, jorker, n0na, yup-- |
 | 2026-08-05 | Emerald Isle | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.00 | 0.00 | -143.0 | -Red, Scrubian, jorker, n0na, yup-- |

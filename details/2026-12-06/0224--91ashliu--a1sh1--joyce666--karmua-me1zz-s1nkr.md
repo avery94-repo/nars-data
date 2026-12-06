@@ -26,9 +26,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-26 | penazoid | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.08 | 0.56 | +75.2 | A1Sh1, Ash-1, Karmua, MilkDragon, s1nKr |
 | 2026-08-21 | SwagMonkeyHats | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.09 | 0.52 | +159.5 | A1Sh1, Ash-1, Karmua, MilkDragon, s1nKr |
-| 2026-08-19 | ALL IN | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -99.0 | A1Sh1, Karmua, MilkDragon, RushYourB, s1nKr |
+| 2026-08-19 | ALL IN | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -99.1 | A1Sh1, Karmua, MilkDragon, RushYourB, s1nKr |
 | 2026-08-14 | DOFUS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -88.2 | -Joyce666-, A1Sh1, MilkDragon, RushYourB, s1nKr |
-| 2026-08-12 | STFDYSAB | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.00 | 0.00 | -254.1 | A1Sh1, Karmua, MilkDragon, RushYourB, s1nKr |
+| 2026-08-12 | STFDYSAB | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.00 | 0.00 | -254.2 | A1Sh1, Karmua, MilkDragon, RushYourB, s1nKr |
 | 2026-08-07 | DingTone | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.03 | 0.42 | +11.2 | A1Sh1, Karmua, MaidSakuya, RushYourB, s1nKr |
 | 2026-08-05 | Exnitas | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.04 | 0.41 | +228.0 | A1Sh1, Karmua, MaidSakuya, RushYourB, s1nKr |
 | 2026-07-24 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.01 | 0.32 | +121.5 | A1Sh1, Karmua, MaidSakuya, RushYourB, s1nKr |

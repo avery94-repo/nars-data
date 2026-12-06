@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-08 | pasta fazool | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.60 | 1.06 | 1.00 | 0.64 | 0.00 | 0.00 | -74.6 | 4blur, Brizzy_, Chase591, Gater, Muscles_CL |
+| 2026-09-08 | pasta fazool | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.60 | 1.06 | 1.00 | 0.64 | 0.00 | 0.00 | -74.7 | 4blur, Brizzy_, Chase591, Gater, Muscles_CL |
 | 2026-09-06 | Crab Rangooners | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.59 | 1.06 | 1.00 | 0.63 | 0.04 | 0.63 | +173.0 | 4blur, Brizzy_, Chase591, Gater, Muscles_CL |
 | 2026-09-04 | counter strokin | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.58 | 1.06 | 1.00 | 0.62 | 0.02 | 0.62 | +298.9 | 4blur, Chase591, Gater, Sil, Spiritwalker |
 | 2026-09-02 | Double Poop Cheeseburger | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.06 | 1.00 | 0.60 | 0.00 | 0.00 | -127.6 | 4blur, Brizzy_, Chase591, Gater, Spiritwalker |

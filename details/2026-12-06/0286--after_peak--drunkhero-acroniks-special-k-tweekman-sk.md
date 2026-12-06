@@ -39,13 +39,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.07 | 0.94 | +108.0 | Chewie, Special-K, Tweekman, WorldChaos, skrrrrleet |
 | 2026-10-16 | EZ2025 | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.06 | 0.90 | +111.4 | Chewie, Special-K, Tweekman, WorldChaos, skrrrrleet |
 | 2026-10-14 | Dead Pixel | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.07 | 0.89 | +266.9 | Chewie, Special-K, Tweekman, WorldChaos, skrrrrleet |
-| 2026-10-09 | Remnant | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -148.7 | Special-K, Tweekman, WorldChaos, oh_Kenny, skrrrrleet |
+| 2026-10-09 | Remnant | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -148.8 | Special-K, Tweekman, WorldChaos, oh_Kenny, skrrrrleet |
 | 2026-10-07 | WhiteBoyWinter | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -0.5 | Tweekman, WorldChaos, acroniks, oh_Kenny, skrrrrleet |
 | 2026-08-28 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -15.8 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-08-26 | Grandpa Berets | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.07 | 0.57 | +199.1 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-08-21 | Courage | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.04 | 0.53 | +222.7 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-08-14 | The Homies | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -4.9 | Special-K, Tweekman, acroniks, hoodrych, skrrrrleet |
-| 2026-08-12 | HUMA | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -159.9 | Special-K, Tweekman, acroniks, drunkhero, hoodrych |
+| 2026-08-12 | HUMA | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -160.0 | Special-K, Tweekman, acroniks, drunkhero, hoodrych |
 | 2026-08-07 | Baja Blasters | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -91.2 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-08-05 | Schadenfreude | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -25.1 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-07-31 | Sleepers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -40.4 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |

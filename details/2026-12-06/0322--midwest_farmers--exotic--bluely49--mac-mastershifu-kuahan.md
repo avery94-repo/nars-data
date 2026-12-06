@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-11-20 | UltimateDarklordWizardz | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-18 | Resurgence | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -125.6 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu |
-| 2026-11-11 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.11 | 1.06 | +53.0 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu |
+| 2026-11-11 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.11 | 1.06 | +53.1 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu |
 | 2026-11-06 | THE GUILD | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.07 | 1.06 | +89.7 | -MaC, Bezerker, Bluely49, Kuahana, quick1H |
 | 2026-11-04 | GoonAssOldheads | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -97.3 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu |
 | 2026-10-30 | 5Frag Gaming | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -13.6 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu |
@@ -39,9 +39,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | Mach 10 | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -115.0 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-09-02 | High-Tech Performance | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.00 | 0.00 | -158.1 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-28 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -50.0 | Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
-| 2026-08-26 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -80.0 | -MaC, Bezerker, Bluely49, MasterShifu, exotic- |
+| 2026-08-26 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -80.1 | -MaC, Bezerker, Bluely49, MasterShifu, exotic- |
 | 2026-08-21 | JPG | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.02 | 0.48 | +120.9 | -MaC, Bezerker, Bluely49, MasterShifu, exotic- |
-| 2026-08-19 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +118.8 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
+| 2026-08-19 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +118.9 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-14 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -186.7 | Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-12 | UltimateDarklordWizardz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.09 | 0.42 | +80.6 | -MaC, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-07 | Anchors Anonymous | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.02 | 0.39 | +255.2 | -MaC, Bluely49, Kuahana, MasterShifu, exotic- |

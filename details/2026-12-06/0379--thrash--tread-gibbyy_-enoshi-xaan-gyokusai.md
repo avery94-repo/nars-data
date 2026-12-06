@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | COGNITIVE | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-16 | fiveB | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -35.4 | Gyokusai, _sj, arvn, gibbyy_, naitraM |
 | 2026-10-14 | Casipanther | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-09 | Grandpa Berets | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.10 | 0.85 | +151.6 | Gyokusai, Tread, _sj, arvn, gnuhc |
+| 2026-10-09 | Grandpa Berets | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.10 | 0.85 | +151.7 | Gyokusai, Tread, _sj, arvn, gnuhc |
 | 2026-10-07 | PogSquad | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -1.7 | Gyokusai, Tread, _sj, arvn, gnuhc |
 | 2026-08-28 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.06 | 0.53 | +133.4 | Gyokusai, _sj, arvn, enoshi, gibbyy_ |
 | 2026-08-26 | Shaq Diesel | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -152.9 | Gyokusai, _sj, arvn, enoshi, gibbyy_ |
@@ -43,7 +43,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | EZ2025 | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.03 | 0.47 | +140.7 | Gyokusai, _sj, arvn, enoshi, gibbyy_ |
 | 2026-08-14 | Mach 10 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -79.7 | Gyokusai, _sj, arvn, enoshi, gibbyy_ |
 | 2026-08-12 | Flow Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -6.6 | Gyokusai, Tread, _sj, enoshi, gibbyy_ |
-| 2026-08-07 | Mach 5 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -90.9 | Gyokusai, MehAtBest, Tread, enoshi, gibbyy_ |
+| 2026-08-07 | Mach 5 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -91.0 | Gyokusai, MehAtBest, Tread, enoshi, gibbyy_ |
 | 2026-07-31 | NOVAIR | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -35.6 | Gyokusai, MehAtBest, Tread, _sj, enoshi |
 | 2026-07-28 | Aetheris | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.32 | 1.00 | 1.00 | 0.32 | 0.00 | 0.00 | -24.3 | Gyokusai, Tread, _sj, enoshi, gibbyy_ |
 | 2026-07-17 | Firstwave | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -20.6 | Gyokusai, MehAtBest, Tread, _sj, gibbyy_ |

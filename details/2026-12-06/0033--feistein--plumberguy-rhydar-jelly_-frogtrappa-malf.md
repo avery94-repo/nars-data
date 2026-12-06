@@ -35,15 +35,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-11 | Sharp | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.24 | 1.48 | +36.3 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, Jolts, PlumberGuy |
 | 2026-11-09 | Marsborne | L | 0-2 | CCT 2026 Challengers North America Series 1 | B | hltv | 1.00 | 1.57 | 1.00 | 1.57 | 0.00 | 0.00 | -9.6 | core 3/5 |
 | 2026-11-08 | DETONATE | W | 2-0 | CCT 2026 Challengers North America Series 1 | B | hltv | 1.00 | 1.57 | 1.00 | 1.57 | 1.57 | 1.57 | +114.7 | core 3/5 |
-| 2026-11-07 | Villainous | W | 2-0 | CCT 2026 Challengers North America Series 1 | B | hltv | 1.00 | 1.57 | 1.00 | 1.57 | 1.57 | 1.57 | +127.1 | core 3/5 |
+| 2026-11-07 | Villainous | W | 2-0 | CCT 2026 Challengers North America Series 1 | B | hltv | 1.00 | 1.57 | 1.00 | 1.57 | 1.57 | 1.57 | +127.2 | core 3/5 |
 | 2026-11-07 | mas paspas | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.36 | 1.48 | +74.7 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-11-05 | 027fam | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.14 | 1.46 | +2.2 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
-| 2026-11-05 | Xiaoma Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.21 | 1.46 | +132.9 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
+| 2026-11-05 | Xiaoma Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.99 | 1.48 | 1.00 | 1.46 | 0.21 | 1.46 | +133.0 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-11-04 | Fathom Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.98 | 1.48 | 1.00 | 1.45 | 0.54 | 1.45 | +89.2 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-11-02 | unreal nightmare | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.97 | 1.48 | 1.00 | 1.43 | 0.00 | 0.00 | -2.5 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-10-28 | Old Meta | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.17 | 1.38 | +165.7 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-10-15 | bye | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-14 | Elation | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.25 | 0.00 | 0.00 | -155.7 | Element28, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
+| 2026-10-14 | Elation | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.25 | 0.00 | 0.00 | -155.8 | Element28, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-10-07 | GRIT | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.00 | 0.00 | -332.8 | FROGTRAPPA, Jelly-iwnl-, PlumberGuy, RhyDaR, malfik |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

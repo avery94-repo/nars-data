@@ -1,13 +1,13 @@
 ### Roster Details
 Team Name: VOID ALUNE
 Roster: -lnsane-, Znorux, Don_therian, -Tacho-, sum_ke
-NARS Rank: 71 of 444
+NARS Rank: 70 of 444
 
-Final Rating: 1770.2
+Final Rating: 1770.3
 Seeded Start: 1452.4
-H2H Adjustment: +317.8
+H2H Adjustment: +317.9
 
-Final Rating (1770.2) = Seeded Start (1452.4) + H2H Adjustment (+317.8)
+Final Rating (1770.3) = Seeded Start (1452.4) + H2H Adjustment (+317.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -35,8 +35,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-04 | 1NT | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.15 | 0.00 | +14.0 | -Mexii-, Don_therian, Ichigo, Znorux, sum_ke |
 | 2026-10-29 | DESPAIR | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.15 | 0.00 | +124.8 | -Mexii-, Don_therian, Ichigo, Znorux, sum_ke |
 | 2026-10-28 | Kevin James Fan Club | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -122.0 | -Mexii-, Don_therian, Ichigo, Znorux, sum_ke |
-| 2026-10-27 | offBalance | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.93 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -176.6 | -Mexii-, Don_therian, Ichigo, Znorux, sum_ke |
-| 2026-10-21 | Read You Like a Kindle | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.14 | 0.94 | +131.0 | -Tacho-, Don_therian, Ichigo, Znorux, sum_ke |
+| 2026-10-27 | offBalance | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.93 | 1.06 | 1.00 | 0.98 | 0.00 | 0.00 | -176.7 | -Mexii-, Don_therian, Ichigo, Znorux, sum_ke |
+| 2026-10-21 | Read You Like a Kindle | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.14 | 0.94 | +131.1 | -Tacho-, Don_therian, Ichigo, Znorux, sum_ke |
 | 2026-10-16 | GOOZPEEK | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -325.7 | -Tacho-, Don_therian, Ichigo, Znorux, sum_ke |
 | 2026-10-14 | Torii | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.13 | 0.89 | +79.9 | -Tacho-, Don_therian, Ichigo, Znorux, sum_ke |
 | 2026-10-09 | Spin da block | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.10 | 0.86 | +0.0 | -Tacho-, Don_therian, Ichigo, Znorux, sum_ke |
@@ -47,7 +47,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-06 | Crimson Vortex | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.14 | 0.64 | +30.8 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-09-04 | penazoid | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.58 | 1.09 | 1.00 | 0.63 | 0.09 | 0.63 | +0.5 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-28 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.05 | 0.58 | +54.7 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
-| 2026-08-26 | Skyline | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.21 | 0.56 | +198.9 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
+| 2026-08-26 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.21 | 0.56 | +199.0 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-21 | Kinetic | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.08 | 0.52 | +9.8 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-19 | YHTR | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.09 | 0.51 | +83.4 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-14 | 1NT | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.07 | 0.47 | +262.4 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
@@ -59,7 +59,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | WhalersOnDaMoon | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.06 | 0.37 | +294.7 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-29 | Binky | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.00 | 0.00 | -136.2 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-26 | Appalachian Apes | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.03 | 0.35 | +239.2 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
-| 2026-07-24 | gooshedd | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.00 | 0.00 | -228.1 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
+| 2026-07-24 | gooshedd | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.00 | 0.00 | -228.2 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-22 | penazoid | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.00 | 0.00 | -386.4 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-17 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.08 | 1.00 | 0.27 | 0.01 | 0.27 | +3.3 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-15 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.03 | 0.26 | +151.6 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |

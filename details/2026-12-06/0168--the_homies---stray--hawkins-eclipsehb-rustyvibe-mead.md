@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-11 | Fortis Fortuna Adiuvat | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -54.1 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-11-11 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.10 | 1.06 | +17.0 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-11-08 | No Future Lifes Over | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.13 | 1.06 | +110.5 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
-| 2026-11-06 | Goyim Gladiators | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -99.2 | -Stray-, Balto-, Hawkins, RustyVibe, mead |
+| 2026-11-06 | Goyim Gladiators | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -99.3 | -Stray-, Balto-, Hawkins, RustyVibe, mead |
 | 2026-10-30 | 1NT | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.15 | 1.01 | +108.5 | -Stray-, Balto-, EclipseHB, RustyVibe, mead |
 | 2026-10-28 | dogwater | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.09 | 0.99 | +109.6 | -Stray-, Balto-, EclipseHB, RustyVibe, mead |
 | 2026-10-21 | Saltcrew | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.09 | 0.00 | +238.0 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
@@ -45,14 +45,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-27 | Playing for fun | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.52 | 1.33 | 1.00 | 0.70 | 0.00 | 0.00 | -0.3 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-27 | Sedated | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.52 | 1.33 | 1.00 | 0.70 | 0.00 | 0.00 | -0.2 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-26 | Specter Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.01 | 0.57 | +161.9 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
-| 2026-08-21 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.05 | 0.53 | +179.6 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
+| 2026-08-21 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.05 | 0.53 | +179.7 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-20 | makeSHIFT | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.64 | 0.00 | 0.00 | -0.0 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-20 | Wanted Goons | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.63 | 0.00 | 0.00 | -0.0 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
-| 2026-08-19 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -135.8 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
+| 2026-08-19 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -135.9 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-14 | After Peak | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.06 | 0.48 | +5.1 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-13 | counterstrike Team | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.33 | 1.00 | 0.57 | 0.00 | 0.00 | -29.8 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-07 | Old Dads Banging | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -173.5 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
-| 2026-08-06 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.04 | 0.42 | +227.5 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
+| 2026-08-06 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.04 | 0.42 | +227.6 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-07-31 | In Our Prime | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -195.7 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
 | 2026-07-30 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.00 | 0.00 | -121.2 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
 | 2026-07-24 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +36.2 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |

@@ -49,7 +49,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-27 | ThirdSite | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.58 | 0.10 | 0.58 | +39.2 | --mj-, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-08-26 | butt | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.03 | 0.57 | +149.1 | --mj-, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-08-19 | Gregs New Cut | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.01 | 0.52 | +10.3 | --mj-, 1depressed, Dath, TONY99999, s1Ience |
-| 2026-08-14 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.01 | 0.48 | +150.9 | --mj-, 1depressed, Dath, TONY99999, s1Ience |
+| 2026-08-14 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.01 | 0.48 | +151.0 | --mj-, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-08-12 | Wealth Reduction | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +13.5 | --mj-, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-08-09 | STALLOONS BALLOONS | L | 0-1 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.00 | 0.00 | -117.5 | 1depressed, Clank, Dath, TONY99999, henry- |
 | 2026-08-09 | Ninjas In Boxer | W | 1-0 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.04 | 0.52 | +175.6 | 1depressed, Clank, Dath, TONY99999, henry- |
@@ -59,7 +59,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-26 | mas paspas | L | 0-1 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.36 | 0.00 | 0.00 | -14.6 | 1depressed, Clank, Dath, TONY99999, s1Ience |
 | 2026-07-26 | Tractors | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.07 | 0.35 | +321.1 | 1depressed, Clank, Dath, TONY99999, s1Ience |
 | 2026-07-23 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.29 | 1.10 | 1.00 | 0.32 | 0.00 | 0.00 | -93.9 | -bpl, 1depressed, Dath, TONY99999, s1Ience |
-| 2026-07-22 | SAFIR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -190.2 | -bpl, 1depressed, Dath, TONY99999, s1Ience |
+| 2026-07-22 | SAFIR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -190.3 | -bpl, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-07-17 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +82.6 | -bpl, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-07-16 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.27 | 0.00 | 0.00 | -362.2 | -bpl, 1depressed, Dath, TONY99999, s1Ience |
 | 2026-07-14 | LUMA | W | 2-0 | Counter Strike 2 at 2026 Esports Nations Cup: United States of America | C | faceit-tournament | 0.24 | 1.37 | 1.00 | 0.32 | 0.03 | 0.32 | +41.8 | -bpl, 1depressed, Dath, TONY99999, s1Ience |

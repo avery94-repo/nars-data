@@ -45,7 +45,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-12 | DUMBO | L | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.83 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-09-23 | YAWARA | L |  | VRS-tracked 2026-09 | A | vrs | 0.70 | 1.60 | 1.00 | 1.13 | 0.00 | 0.00 | -5.5 | core 3/5 |
 | 2026-09-22 | GALORYS | L |  | VRS-tracked 2026-09 | A | vrs | 0.70 | 1.60 | 1.00 | 1.12 | 0.00 | 0.00 | -1.4 | core 3/5 |
-| 2026-09-05 | NineFlyeSports | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.59 | 1.55 | 1.00 | 0.90 | 0.00 | 0.00 | -110.3 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
+| 2026-09-05 | NineFlyeSports | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.55 | 1.00 | 0.90 | 0.00 | 0.00 | -110.3 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-09-03 | EMPIRE | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.57 | 1.55 | 1.00 | 0.88 | 0.00 | 0.00 | -94.3 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-08-31 | BESTIA ACADEMY | L |  | VRS-tracked 2026-08 | A | vrs | 0.55 | 1.60 | 1.00 | 0.88 | 0.00 | 0.00 | -32.4 | core 3/5 |
 | 2026-08-29 | MEIA NOITE | L |  | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.86 | 0.00 | 0.00 | -48.6 | core 3/5 |
@@ -55,21 +55,21 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-25 | GUARA | W |  | VRS-tracked 2026-08 | A | vrs | 0.51 | 1.60 | 1.00 | 0.82 | 0.48 | 0.00 | +149.3 | core 3/5 |
 | 2026-08-21 | Omen Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.19 | 0.71 | +86.8 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-08-20 | Diggers | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.11 | 0.70 | +162.5 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
-| 2026-08-07 | Playing for fun | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.58 | 0.00 | 0.00 | -127.4 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
+| 2026-08-07 | Playing for fun | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.00 | 0.00 | -127.4 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-08-05 | Phantom Sense | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -132.9 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-08-03 | Shimmer | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.36 | 1.47 | 1.00 | 0.54 | 0.12 | 0.54 | +150.2 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-07-31 | House Platypus ESC | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.05 | 0.51 | +160.1 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
-| 2026-07-24 | Aspyre | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.00 | 0.00 | -157.5 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
+| 2026-07-24 | Aspyre | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.00 | 0.00 | -157.6 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-07-22 | SOLA GAMING | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.42 | 0.01 | 0.42 | +130.3 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
-| 2026-07-20 | YOUR END | L |  | VRS-tracked 2026-07 | A | vrs | 0.27 | 1.60 | 1.00 | 0.43 | 0.00 | 0.00 | -28.5 | core 3/5 |
+| 2026-07-20 | YOUR END | L |  | VRS-tracked 2026-07 | A | vrs | 0.27 | 1.60 | 1.00 | 0.43 | 0.00 | 0.00 | -28.4 | core 3/5 |
 | 2026-07-17 | MASTER ONE | L | 0-0 | Esports Nations Cup 2026: South America Qualifier | C | faceit-tournament | 0.26 | 1.48 | 1.00 | 0.38 | 0.00 | 0.00 | -289.5 | 1SNAKE-, 4TAYLOR, Slayerh-, points, spamzzy |
-| 2026-07-17 | DKR Esports | L | 0-0 | Esports Nations Cup 2026: South America Qualifier | C | faceit-tournament | 0.26 | 1.48 | 1.00 | 0.38 | 0.00 | 0.00 | -285.0 | 1SNAKE-, 4TAYLOR, Slayerh-, points, spamzzy |
-| 2026-07-17 | VASCO | W |  | VRS-tracked 2026-07 | A | vrs | 0.25 | 1.60 | 1.00 | 0.40 | 0.28 | 0.00 | +353.0 | core 3/5 |
+| 2026-07-17 | DKR Esports | L | 0-0 | Esports Nations Cup 2026: South America Qualifier | C | faceit-tournament | 0.26 | 1.48 | 1.00 | 0.38 | 0.00 | 0.00 | -285.1 | 1SNAKE-, 4TAYLOR, Slayerh-, points, spamzzy |
+| 2026-07-17 | VASCO | W |  | VRS-tracked 2026-07 | A | vrs | 0.25 | 1.60 | 1.00 | 0.40 | 0.28 | 0.00 | +353.1 | core 3/5 |
 | 2026-07-16 | PAIN ACADEMY | L |  | VRS-tracked 2026-07 | A | vrs | 0.24 | 1.60 | 1.00 | 0.39 | 0.00 | 0.00 | -204.0 | core 3/5 |
 | 2026-07-15 | Celestial Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.47 | 1.00 | 0.35 | 0.12 | 0.35 | +139.8 | Slayerh-, dosuno, points, spamzzy, tor1towOw |
 | 2026-07-15 | MEIA NOITE | L |  | VRS-tracked 2026-07 | A | vrs | 0.24 | 1.60 | 1.00 | 0.38 | 0.00 | 0.00 | -145.0 | core 3/5 |
-| 2026-07-03 | ALKA | L |  | VRS-tracked 2026-07 | A | vrs | 0.16 | 1.60 | 1.00 | 0.25 | 0.00 | 0.00 | -181.4 | core 3/5 |
-| 2026-06-30 | VASCO | W |  | VRS-tracked 2026-06 | A | vrs | 0.14 | 1.58 | 1.00 | 0.22 | 0.15 | 0.00 | +424.4 | core 3/5 |
+| 2026-07-03 | ALKA | L |  | VRS-tracked 2026-07 | A | vrs | 0.16 | 1.60 | 1.00 | 0.25 | 0.00 | 0.00 | -181.5 | core 3/5 |
+| 2026-06-30 | VASCO | W |  | VRS-tracked 2026-06 | A | vrs | 0.14 | 1.58 | 1.00 | 0.22 | 0.15 | 0.00 | +424.5 | core 3/5 |
 | 2026-06-29 | PAIN ACADEMY | L |  | VRS-tracked 2026-06 | A | vrs | 0.13 | 1.58 | 1.00 | 0.21 | 0.00 | 0.00 | -193.8 | core 3/5 |
 | 2026-06-28 | YAWARA | L |  | VRS-tracked 2026-06 | A | vrs | 0.12 | 1.58 | 1.00 | 0.20 | 0.00 | 0.00 | -140.5 | core 3/5 |
 

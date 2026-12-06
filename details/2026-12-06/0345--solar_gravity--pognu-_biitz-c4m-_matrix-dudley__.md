@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Wealth Reduction | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -137.0 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-08-19 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.01 | 0.52 | +43.0 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-08-14 | Courage | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.03 | 0.48 | +21.7 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
-| 2026-08-12 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.05 | 0.47 | +256.9 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
+| 2026-08-12 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.05 | 0.47 | +257.0 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-08-07 | Schadenfreude | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -133.5 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-08-05 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.01 | 0.42 | +162.6 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-07-31 | PASSION | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -5.0 | C4M, Dudley__, Pognu, _Matrix, _bIitz |

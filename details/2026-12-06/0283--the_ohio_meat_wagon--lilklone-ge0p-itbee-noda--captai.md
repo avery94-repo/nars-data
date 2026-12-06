@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-04 | D1NK Esports | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -64.3 | Noda-, captai, ge0p, itBee, solflame |
+| 2026-09-04 | D1NK Esports | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -64.4 | Noda-, captai, ge0p, itBee, solflame |
 | 2026-09-02 | ABG Esports | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.00 | 0.00 | -52.9 | Noda-, captai, ge0p, itBee, solflame |
 | 2026-08-28 | Big Fish | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.05 | 0.53 | +121.3 | captai, ge0p, itBee, lilklone, solflame |
 | 2026-08-21 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -101.3 | Noda-, captai, ge0p, itBee, solflame |
@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-07 | VeryBigDoogoos | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +103.4 | Noda-, captai, ge0p, itBee, solflame |
 | 2026-08-06 | We Play Naked | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.04 | 0.38 | +174.8 | Noda-, captai, ge0p, itBee, lilklone |
 | 2026-07-29 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -75.4 | Noda-, captai, itBee, lilklone, solflame |
-| 2026-07-24 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -217.3 | Noda-, captai, ge0p, lilklone, solflame |
+| 2026-07-24 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -217.4 | Noda-, captai, ge0p, lilklone, solflame |
 | 2026-07-23 | UltimateDarklordWizardz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.29 | 1.00 | 1.00 | 0.29 | 0.06 | 0.29 | +295.5 | Noda-, captai, ge0p, lilklone, solflame |
 | 2026-07-17 | Muncle | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.02 | 0.25 | +153.3 | Noda-, captai, ge0p, lilklone, solflame |
 

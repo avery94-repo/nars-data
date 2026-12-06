@@ -26,11 +26,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-08 | Aetheris | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.60 | 1.00 | 1.00 | 0.60 | 0.00 | 0.00 | -213.5 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-09-06 | Mach 10 | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.03 | 0.59 | +23.6 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
-| 2026-09-04 | The Sweepers | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -286.9 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
+| 2026-09-04 | The Sweepers | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -287.0 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-09-02 | After Hours | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.03 | 0.56 | +0.0 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-28 | katzwitgunz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.03 | 0.53 | +1.4 | Boyller, Eryyie, Gnat, SHLiZZarD, _Stuffy |
 | 2026-08-26 | JPG | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.03 | 0.52 | +19.0 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
-| 2026-08-19 | Sharp | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.08 | 0.47 | +234.8 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
+| 2026-08-19 | Sharp | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.08 | 0.47 | +234.9 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-14 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -170.3 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-12 | Firstwave | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.07 | 0.42 | +2.7 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-07 | D1NK Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.03 | 0.39 | +142.0 | Boyller, Carter, Gnat, _Stuffy, hoogs |

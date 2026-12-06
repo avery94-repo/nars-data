@@ -3,11 +3,11 @@ Team Name: DeathMark E-Sports
 Roster: 1GRMZ, VilePickle, Wokani, aLxGG, CoLdZy-
 NARS Rank: 352 of 444
 
-Final Rating: 1073.0
+Final Rating: 1072.9
 Seeded Start: 1313.9
-H2H Adjustment: -240.9
+H2H Adjustment: -241.0
 
-Final Rating (1073.0) = Seeded Start (1313.9) + H2H Adjustment (-240.9)
+Final Rating (1072.9) = Seeded Start (1313.9) + H2H Adjustment (-241.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -37,7 +37,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-06 | D1NK Esports | L | 0-1 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.00 | 0.00 | -45.3 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
 | 2026-09-04 | UltimateDarklordWizardz | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -11.1 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
 | 2026-08-28 | High-Tech Performance | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.03 | 0.53 | +111.9 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
-| 2026-08-21 | Benadryl Abusers | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.05 | 0.48 | +125.9 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
+| 2026-08-21 | Benadryl Abusers | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.05 | 0.48 | +126.0 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
 | 2026-08-19 | Big Fish | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -156.1 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
 | 2026-08-14 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -42.6 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
 | 2026-08-12 | Anchors Anonymous | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -83.1 | CoLdZy-, SwiCH-, VilePickle, Wokani, aLxGG |

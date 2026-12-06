@@ -37,15 +37,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-15 | Muncle | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.85 | 1.05 | 1.00 | 0.90 | 0.06 | 0.00 | +28.0 | Cappa, POOPCOCK, R1C0, TUBPOOPER, itsreallyR3D |
 | 2026-10-09 | ODIN | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-07 | Biggie Cheese Fan Club | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -0.5 | Cappa, POOPCOCK, R1C0, TUBPOOPER, itsreallyR3D |
-| 2026-08-28 | monitor off | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -153.1 | R1C0, TUBPOOPER, itsreallyR3D, joebzz, meghoul |
-| 2026-08-26 | Muncle | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.04 | 0.52 | +57.9 | Cappa, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
+| 2026-08-28 | monitor off | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -153.2 | R1C0, TUBPOOPER, itsreallyR3D, joebzz, meghoul |
+| 2026-08-26 | Muncle | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.04 | 0.52 | +58.0 | Cappa, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
 | 2026-08-21 | Thrash | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.03 | 0.48 | +91.1 | Cappa, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
 | 2026-08-19 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.03 | 0.47 | +174.2 | Merle202, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
 | 2026-08-12 | We Play Naked | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -18.2 | Cappa, Chxrms_, R1C0, itsreallyR3D, meghoul |
 | 2026-08-05 | Knight Owls | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +278.9 | Cappa, Chxrms_, R1C0, itsreallyR3D, meghoul |
-| 2026-07-31 | EZ2025 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -115.9 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
+| 2026-07-31 | EZ2025 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -116.0 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
 | 2026-07-29 | Shaq Diesel | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -215.6 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
 | 2026-07-22 | Benadryl Abusers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -174.7 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
-| 2026-07-15 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -250.0 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
+| 2026-07-15 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -250.1 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

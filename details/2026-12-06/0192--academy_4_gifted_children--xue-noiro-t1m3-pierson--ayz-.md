@@ -4,14 +4,14 @@ Roster: xue, noiro, T1M3, pierson, -Ayz-
 NARS Rank: 192 of 444
 
 Final Rating: 1455.9
-Seeded Start: 1458.7
-H2H Adjustment: -2.8
+Seeded Start: 1458.6
+H2H Adjustment: -2.7
 
-Final Rating (1455.9) = Seeded Start (1458.7) + H2H Adjustment (-2.8)
+Final Rating (1455.9) = Seeded Start (1458.6) + H2H Adjustment (-2.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.256 x 1400 = 1458.7
+                = 1100 + 0.256 x 1400 = 1458.6
 
 seed_factor 0.256 = 0.25 x Tier Exposure (0.285) + 0.50 x Quality Wins (0.092) + 0.25 x Opponent Network (0.555)
 
@@ -37,20 +37,20 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | Elusive | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.26 | 0.00 | 0.00 | -129.1 | -Ayz-, kiss, noiro, pierson, xue |
 | 2026-10-14 | Olympus | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.25 | 0.00 | 0.00 | -60.1 | -Ayz-, kiss, noiro, pierson, xue |
 | 2026-09-15 | LAG Gaming | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.66 | 1.56 | 1.00 | 1.03 | 0.00 | 0.00 | -0.2 | -Ayz-, -TIME-, noiro, pierson, xue |
-| 2026-09-14 | F5 Esports | W |  | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.65 | 1.56 | 1.00 | 1.01 | 0.25 | 1.01 | +114.6 | -Ayz-, -TIME-, noiro, pierson, xue |
+| 2026-09-14 | F5 Esports | W |  | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.64 | 1.56 | 1.00 | 1.01 | 0.25 | 1.01 | +114.6 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-09-14 | F5 Esports | L | 1-2 | Playoff - CROSSFIRE Season 6 | B | faceit-tournament | 0.64 | 1.52 | 1.00 | 0.98 | 0.00 | 0.00 | -94.2 | -Ayz-, -TIME-, ajn, pierson, xue |
-| 2026-09-04 | Omen Esports | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.58 | 1.37 | 1.00 | 0.79 | 0.21 | 0.79 | +164.1 | -Ayz-, -TIME-, noiro, pierson, xue |
+| 2026-09-04 | Omen Esports | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.58 | 1.37 | 1.00 | 0.79 | 0.21 | 0.79 | +164.2 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-09-03 | Desi Boyz | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.57 | 1.55 | 1.00 | 0.88 | 0.00 | 0.00 | -0.6 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-09-02 | NineFly Esports | W | 2-1 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.77 | 0.08 | 0.77 | +123.1 | -Ayz-, -TIME-, noiro, pierson, xue |
-| 2026-09-01 | Tacos Tiramisu and Lies | L | 1-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.76 | 0.00 | 0.00 | -63.9 | -Ayz-, -TIME-, noiro, pierson, xue |
+| 2026-09-01 | Tacos Tiramisu and Lies | L | 1-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.76 | 0.00 | 0.00 | -64.0 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-27 | HeadShot Esports | W | W/O | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.52 | 1.46 | 1.00 | 0.76 | 0.07 | 0.76 | +4.6 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-25 | New Legends | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.51 | 1.46 | 1.00 | 0.74 | 0.00 | 0.00 | -93.7 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-24 | EMPIRE | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.73 | 0.00 | 0.00 | -38.6 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-21 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.09 | 0.71 | +9.7 | -Ayz-, -TIME-, noiro, pierson, xue |
-| 2026-08-20 | Over Your Head | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.70 | 0.00 | 0.00 | -136.1 | -Ayz-, -TIME-, noiro, pierson, xue |
+| 2026-08-20 | Over Your Head | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.70 | 0.00 | 0.00 | -136.2 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-20 | UltimateDarklordWizardz | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.69 | 0.15 | 0.69 | +78.6 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-19 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.07 | 0.69 | +5.3 | -Ayz-, -TIME-, noiro, pierson, xue |
-| 2026-08-12 | Diggers | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.00 | 0.00 | -252.7 | -Ayz-, -TIME-, noiro, pierson, xue |
+| 2026-08-12 | Diggers | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.47 | 1.00 | 0.62 | 0.00 | 0.00 | -252.8 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-11 | KODEX ESPORTS | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.46 | 1.00 | 0.61 | 0.10 | 0.61 | +219.9 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-07 | Marsborne | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.00 | 0.00 | -3.9 | -Ayz-, -TIME-, noiro, pierson, xue |
 | 2026-08-05 | Brahmas | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.12 | 0.56 | +278.0 | -Ayz-, -TIME-, noiro, pierson, xue |

@@ -36,11 +36,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-20 | firesale | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.88 | 1.48 | 1.00 | 1.30 | 0.13 | 1.30 | +177.7 | BaII, Latt, _-JAKEY-_, jacob-uwu, yreva |
 | 2026-10-14 | Shadow Wizard Money Gang | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.48 | 1.00 | 1.25 | 0.12 | 1.25 | +296.1 | BaII, Latt, _-JAKEY-_, jacob-uwu, yreva |
 | 2026-10-09 | regain | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-08-26 | Elation | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -70.8 | Latt, M0nstr, _-JAKEY-_, m4rley, yreva |
+| 2026-08-26 | Elation | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -70.9 | Latt, M0nstr, _-JAKEY-_, m4rley, yreva |
 | 2026-08-25 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.51 | 1.47 | 1.00 | 0.75 | 0.00 | 0.00 | -127.7 | Latt, M0nstr, PurnrplPanda, _-JAKEY-_, yreva |
 | 2026-08-19 | Endless Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -106.2 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
-| 2026-07-31 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.00 | 0.00 | -174.9 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
-| 2026-07-29 | Ex-Tricksters | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.02 | 0.49 | +124.2 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
+| 2026-07-31 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.00 | 0.00 | -175.0 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
+| 2026-07-29 | Ex-Tricksters | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.02 | 0.49 | +124.3 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
 | 2026-07-17 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.47 | 1.00 | 0.37 | 0.04 | 0.37 | +57.9 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

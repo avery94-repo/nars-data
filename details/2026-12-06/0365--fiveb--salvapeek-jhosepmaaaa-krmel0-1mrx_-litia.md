@@ -31,7 +31,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | crazy minecraft hangover | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.00 | 0.00 | -6.6 | 1MRXX, BoneS-CS2, JhosepmAAAA, KrMel0, Litiag4 |
 | 2026-10-28 | NATIONAL CS UNI | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -140.9 | 1MRXX, 1salva_, BoneS-CS2, JhosepmAAAA, Litiag4 |
 | 2026-10-28 | Alternate Earth | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -75.7 | 1MRXX, BoneS-CS2, JhosepmAAAA, KrMel0, Litiag4 |
-| 2026-10-21 | Team Deathgrip | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.06 | 0.94 | +55.4 | 1MRXX, 1salva_, 4MoB, JhosepmAAAA, Litiag4 |
+| 2026-10-21 | Team Deathgrip | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.06 | 0.94 | +55.5 | 1MRXX, 1salva_, 4MoB, JhosepmAAAA, Litiag4 |
 | 2026-10-16 | Thrash | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.06 | 0.90 | +35.6 | 1MRXX, 1salva_, 4MoB, JhosepmAAAA, riCkyNHSN |
 | 2026-10-14 | Veniversum | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -8.3 | 1MRXX, 1salva_, BoneS-CS2, JhosepmAAAA, Litiag4 |
 | 2026-10-09 | Fire Nation | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -7.6 | 1salva_, 4MoB, JhosepmAAAA, KrMel0, Litiag4 |

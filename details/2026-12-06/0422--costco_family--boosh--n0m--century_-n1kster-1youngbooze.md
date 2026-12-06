@@ -3,15 +3,15 @@ Team Name: Costco Family
 Roster: boosh, -N0M-, Century_, n1kster, 1YoungBoozer
 NARS Rank: 422 of 444
 
-Final Rating: 780.6
-Seeded Start: 1261.4
+Final Rating: 780.5
+Seeded Start: 1261.3
 H2H Adjustment: -480.8
 
-Final Rating (780.6) = Seeded Start (1261.4) + H2H Adjustment (-480.8)
+Final Rating (780.5) = Seeded Start (1261.3) + H2H Adjustment (-480.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.115 x 1400 = 1261.4
+                = 1100 + 0.115 x 1400 = 1261.3
 
 seed_factor 0.115 = 0.25 x Tier Exposure (0.093) + 0.50 x Quality Wins (0.025) + 0.25 x Opponent Network (0.319)
 
@@ -39,14 +39,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | We Play Naked | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -141.1 | -N0M-, 1YoungBoozer, Covie, boosh, n1kster |
 | 2026-09-02 | JPG | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.00 | 0.00 | -20.3 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-08-28 | FLying PiGs | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -104.8 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
-| 2026-08-26 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -129.3 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
+| 2026-08-26 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -129.4 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-08-19 | VeryBigDoogoos | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.01 | 0.47 | +63.2 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-08-14 | High-Tech Performance | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +144.7 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
-| 2026-08-12 | JPG | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -92.2 | -N0M-, 1YoungBoozer, Covie, boosh, n1kster |
+| 2026-08-12 | JPG | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -92.3 | -N0M-, 1YoungBoozer, Covie, boosh, n1kster |
 | 2026-08-07 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.06 | 0.39 | +137.5 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-08-05 | Big Kahuna Gaming | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.01 | 0.38 | +164.5 | -N0M-, 1YoungBoozer, Covie, boosh, n1kster |
-| 2026-07-31 | Mach 10 | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +216.3 | -N0M-, Century_, boosh, lemons_, n1kster |
-| 2026-07-29 | NoPrac | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -212.8 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
+| 2026-07-31 | Mach 10 | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +216.4 | -N0M-, Century_, boosh, lemons_, n1kster |
+| 2026-07-29 | NoPrac | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -212.9 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-07-24 | ABG Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -125.2 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-07-22 | Anchors Anonymous | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -277.3 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |
 | 2026-07-17 | katzwitgunz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +11.4 | -N0M-, 1YoungBoozer, Century_, boosh, n1kster |

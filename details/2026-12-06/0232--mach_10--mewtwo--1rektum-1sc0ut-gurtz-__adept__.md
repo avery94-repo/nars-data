@@ -25,8 +25,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-10-09 | Team Team Name | L | W/O | S59 NA Main B - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
-| 2026-09-06 | Team Auspex | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.00 | 0.00 | -24.4 | 1rektum, 1sc0ut, BlueKey-JMU, MEWTWO-, __Adept__, lizard_mwbd |
-| 2026-09-04 | Midwest Farmers | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.05 | 0.58 | +118.7 | 1rektum, Gurtz, MEWTWO-, __Adept__, lizard_mwbd |
+| 2026-09-06 | Team Auspex | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.00 | 0.00 | -24.5 | 1rektum, 1sc0ut, BlueKey-JMU, MEWTWO-, __Adept__, lizard_mwbd |
+| 2026-09-04 | Midwest Farmers | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.05 | 0.58 | +118.8 | 1rektum, Gurtz, MEWTWO-, __Adept__, lizard_mwbd |
 | 2026-09-02 | Anchors Anonymous | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.00 | 0.00 | -77.3 | 1sc0ut, Gurtz, MEWTWO-, __Adept__, lizard_mwbd |
 | 2026-08-28 | VeryBigDoogoos | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.01 | 0.53 | +65.1 | 1rektum, Gurtz, MEWTWO-, __Adept__, lizard_mwbd |
 | 2026-08-26 | After Hours | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.02 | 0.52 | +95.2 | 1rektum, 1sc0ut, BlueKey-JMU, Gurtz, __Adept__ |

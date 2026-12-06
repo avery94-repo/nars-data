@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -13.4 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |
 | 2026-10-28 | Armored Talent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -59.6 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |
 | 2026-10-22 | Lynnsanity | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -121.8 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |
-| 2026-10-09 | MakeYouSayLate | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.08 | 0.86 | +420.5 | SpaceBeard, bigpete-, chrisstiancs, flairrCS, taIIy |
+| 2026-10-09 | MakeYouSayLate | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.08 | 0.86 | +420.6 | SpaceBeard, bigpete-, chrisstiancs, flairrCS, taIIy |
 | 2026-10-07 | Temple of Swing | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.00 | 0.00 | -418.2 | SpaceBeard, bigpete-, chrisstiancs, flairrCS, taIIy |
 | 2026-09-02 | Saltcrew | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.00 | 0.00 | -79.8 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-08-28 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -17.0 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |

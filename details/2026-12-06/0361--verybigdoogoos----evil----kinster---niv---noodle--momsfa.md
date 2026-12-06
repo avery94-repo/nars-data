@@ -3,15 +3,15 @@ Team Name: VeryBigDoogoos
 Roster: --Evil---, kinster, --Niv--, Noodle-, momsfav
 NARS Rank: 361 of 444
 
-Final Rating: 1048.8
-Seeded Start: 1163.9
+Final Rating: 1048.7
+Seeded Start: 1163.8
 H2H Adjustment: -115.1
 
-Final Rating (1048.8) = Seeded Start (1163.9) + H2H Adjustment (-115.1)
+Final Rating (1048.7) = Seeded Start (1163.8) + H2H Adjustment (-115.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.046 x 1400 = 1163.9
+                = 1100 + 0.046 x 1400 = 1163.8
 
 seed_factor 0.046 = 0.25 x Tier Exposure (0.024) + 0.50 x Quality Wins (0.009) + 0.25 x Opponent Network (0.141)
 

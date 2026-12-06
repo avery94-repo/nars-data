@@ -30,15 +30,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | UltimateDarklordWizardz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -84.3 | Jamiee07, KyeGo02, Steezy_, TsportyA, hierro |
 | 2026-08-26 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -48.3 | KyeGo02, Ouija, Steezy_, TsportyA, hierro |
 | 2026-08-21 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -8.2 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
-| 2026-08-19 | HiveMind | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -159.3 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
-| 2026-08-14 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +143.5 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
+| 2026-08-19 | HiveMind | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -159.4 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
+| 2026-08-14 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +143.6 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
 | 2026-08-12 | DeathMark E-Sports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.04 | 0.42 | +83.1 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
 | 2026-08-07 | Midwest Farmers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -245.8 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
 | 2026-08-05 | VeryBigDoogoos | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.01 | 0.38 | +19.0 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
 | 2026-07-31 | Big Fish | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.03 | 0.34 | +100.1 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
 | 2026-07-29 | Team Auspex | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.02 | 0.33 | +244.4 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
 | 2026-07-24 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -141.2 | Jamiee07, KyeGo02, Steezy_, TsportyA, hierro |
-| 2026-07-22 | Costco Family | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +274.1 | Jamiee07, KyeGo02, M4NUP, Steezy_, hierro |
+| 2026-07-22 | Costco Family | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +274.2 | Jamiee07, KyeGo02, M4NUP, Steezy_, hierro |
 | 2026-07-17 | Big Kahuna Gaming | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.25 | +90.7 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

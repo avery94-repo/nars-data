@@ -3,11 +3,11 @@ Team Name: ODIN
 Roster: NukinTURTLe, seifidn, joonah, zcrown, DriftXII
 NARS Rank: 91 of 444
 
-Final Rating: 1695.9
+Final Rating: 1696.0
 Seeded Start: 1398.8
-H2H Adjustment: +297.1
+H2H Adjustment: +297.2
 
-Final Rating (1695.9) = Seeded Start (1398.8) + H2H Adjustment (+297.1)
+Final Rating (1696.0) = Seeded Start (1398.8) + H2H Adjustment (+297.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -30,7 +30,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-17 | Double Dink | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +34.5 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
 | 2026-11-11 | Climbers | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-06 | KIS | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -84.5 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
-| 2026-11-03 | crazy minecraft hangover | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.03 | 0.00 | 0.00 | -111.5 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
+| 2026-11-03 | crazy minecraft hangover | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.03 | 0.00 | 0.00 | -111.6 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
 | 2026-11-02 | Swole Patrol | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.97 | 1.05 | 1.00 | 1.02 | 0.00 | 0.00 | -10.1 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
 | 2026-10-28 | FarmVille | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-26 | fih hou | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.92 | 1.05 | 1.00 | 0.97 | 0.00 | 0.00 | -99.2 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | HIGHPOINT | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-09 | de_throne | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-07 | Mace Lindu Ruff Rebound | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.06 | 0.84 | +1.6 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
-| 2026-09-19 | Green Grove Retirement | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.68 | 1.06 | 1.00 | 0.72 | 0.00 | 0.00 | -85.9 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
+| 2026-09-19 | Green Grove Retirement | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.68 | 1.06 | 1.00 | 0.72 | 0.00 | 0.00 | -86.0 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
 | 2026-09-17 | For Fun Gamers | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.66 | 1.06 | 1.00 | 0.71 | 0.02 | 0.71 | +78.6 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
 | 2026-09-15 | Alternate Earth | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.65 | 1.06 | 1.00 | 0.69 | 0.09 | 0.69 | +56.4 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |
 | 2026-09-12 | APEX | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.63 | 1.06 | 1.00 | 0.67 | 0.05 | 0.67 | +130.2 | DriftXII, NukinTURTLe, joonah, seifidn, zcrown |

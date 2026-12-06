@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-05 | Endless Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -127.4 | 1Drowsy, Caz, frowzy, jurf, miniature |
 | 2026-07-24 | EMPIRE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.47 | 1.00 | 0.44 | 0.00 | 0.00 | -46.8 | 1Hero, Caz, frowzy, jmss, jurf |
 | 2026-07-22 | Ex-Tricksters | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.42 | 0.01 | 0.42 | +221.9 | 1Hero, Caz, frowzy, jmss, jurf |
-| 2026-07-18 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.26 | 1.47 | 1.00 | 0.38 | 0.00 | 0.00 | -78.9 | 1Hero, Caz, frowzy, jmss, jurf |
+| 2026-07-18 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.26 | 1.47 | 1.00 | 0.38 | 0.00 | 0.00 | -79.0 | 1Hero, Caz, frowzy, jmss, jurf |
 | 2026-07-15 | Marsborne | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.47 | 1.00 | 0.35 | 0.00 | 0.00 | -0.0 | 1Hero, Caz, frowzy, jmss, jurf |
 | 2026-06-15 | Fathom Gaming | L | 1-2 | S57 NA Main Central - Playoffs | B | faceit-league | 0.04 | 1.34 | 1.00 | 0.05 | 0.00 | 0.00 | -6.5 | 1Drowsy, Caz, frowzy, jmss, jurf |
 

@@ -3,11 +3,11 @@ Team Name: Vibe Check
 Roster: wonderhead, Chaztric, WhoFramedMe, reV-, peloton_pete
 NARS Rank: 148 of 444
 
-Final Rating: 1568.4
+Final Rating: 1568.5
 Seeded Start: 1213.0
-H2H Adjustment: +355.4
+H2H Adjustment: +355.5 (capped at +-300, raw +355.4)
 
-Final Rating (1568.4) = Seeded Start (1213.0) + H2H Adjustment (+355.4)
+Final Rating (1568.5) = Seeded Start (1213.0) + H2H Adjustment (+355.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

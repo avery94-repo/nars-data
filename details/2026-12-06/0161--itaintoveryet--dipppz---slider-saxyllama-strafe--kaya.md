@@ -31,22 +31,22 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | The Kerbins | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -89.7 | --Slider, -kaya, Psyychotik, SaxyLlama, Strafe |
 | 2026-11-13 | Team Nyx | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +11.1 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
 | 2026-11-06 | Team GREAT | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-11-04 | KIS | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +101.3 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
+| 2026-11-04 | KIS | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.13 | 1.04 | +101.4 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
 | 2026-10-28 | deez | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -119.3 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
 | 2026-10-27 | APEX | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-21 | ASCEND | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.18 | 0.94 | +61.4 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
-| 2026-10-20 | mokey mokey | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.88 | 1.05 | 1.00 | 0.93 | 0.11 | 0.93 | +270.7 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
+| 2026-10-20 | mokey mokey | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.88 | 1.05 | 1.00 | 0.93 | 0.11 | 0.93 | +270.8 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
 | 2026-10-14 | deluxe | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-09 | Transcended | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.10 | 0.85 | +369.9 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
 | 2026-10-07 | Swole Patrol | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -0.2 | --Slider, -kaya, Dipppz, Psyychotik, SaxyLlama |
 | 2026-09-17 | Goyim Gladiators | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.67 | 1.00 | 1.00 | 0.67 | 0.00 | 0.00 | -121.7 | --Slider, Dipppz, Psyychotik, Strafe, st0rm_- |
 | 2026-08-26 | MakeYouSayLate | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -92.6 | --Slider, Dipppz, Psyychotik, Strafe, st0rm_- |
-| 2026-08-19 | Cojomo Academy Roster | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -129.1 | --Slider, Dipppz, Psyychotik, Strafe, st0rm_- |
+| 2026-08-19 | Cojomo Academy Roster | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -129.2 | --Slider, Dipppz, Psyychotik, Strafe, st0rm_- |
 | 2026-08-14 | Mace Lindu Ruff Rebound | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.03 | 0.44 | +30.8 | --Slider, -kaya, Dipppz, Psyychotik, Strafe |
 | 2026-08-12 | AML | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.04 | 0.43 | +164.4 | --Slider, -kaya, Dipppz, Psyychotik, Strafe |
 | 2026-08-07 | Casipanther | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +148.5 | --Slider, -kaya, Dipppz, Psyychotik, Strafe |
 | 2026-08-05 | Team Deathgrip | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +180.7 | --Slider, -kaya, Dipppz, Psyychotik, Strafe |
-| 2026-07-31 | 37U Passion | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.00 | 0.00 | -312.2 | --Slider, -kaya, Psyychotik, Strafe, st0rm_- |
+| 2026-07-31 | 37U Passion | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.00 | 0.00 | -312.3 | --Slider, -kaya, Psyychotik, Strafe, st0rm_- |
 | 2026-07-24 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -3.9 | --Slider, -kaya, Psyychotik, Strafe, st0rm_- |
 | 2026-07-22 | 1001 Fragrance | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.29 | 0.00 | 0.00 | -142.4 | --Slider, -kaya, Psyychotik, Strafe, st0rm_- |
 | 2026-07-17 | The Vicious Kitties | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -238.1 | --Slider, -kaya, Psyychotik, Strafe, st0rm_- |

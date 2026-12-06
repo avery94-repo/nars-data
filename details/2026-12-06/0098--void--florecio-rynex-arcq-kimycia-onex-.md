@@ -30,14 +30,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-02 | Moniseum | W | 2-0 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.03 | 0.57 | +0.0 | ABLojKa, Rynex, florecio, kimycia, oneX- |
 | 2026-08-26 | Rejects | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.06 | 0.52 | +10.8 | ArcQ, Rynex, florecio, kimycia, oneX- |
 | 2026-08-21 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -180.5 | ABLojKa, ArcQ, florecio, kimycia, oneX- |
-| 2026-08-19 | Qup Mana | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +107.9 | ABLojKa, ArcQ, florecio, kimycia, oneX- |
+| 2026-08-19 | Qup Mana | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +108.0 | ABLojKa, ArcQ, florecio, kimycia, oneX- |
 | 2026-08-14 | Sound of Arthritis | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +172.8 | ABLojKa, ArcQ, florecio, kimycia, oneX- |
 | 2026-08-12 | MommySports | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.02 | 0.43 | +81.7 | ArcQ, Frezz, florecio, kimycia, oneX- |
-| 2026-08-11 | The Vicious Kitties | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -168.9 | -kuwaka, ArcQ, florecio, kimycia, oneX- |
+| 2026-08-11 | The Vicious Kitties | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -169.0 | -kuwaka, ArcQ, florecio, kimycia, oneX- |
 | 2026-08-05 | DUMBO | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.04 | 0.38 | +89.9 | ArcQ, Frezz, Rynex, florecio, oneX- |
 | 2026-07-31 | MadaNASCAR | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.05 | 0.35 | +131.3 | ArcQ, Rynex, florecio, kimycia, oneX- |
-| 2026-07-29 | Torii | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.05 | 0.33 | +176.6 | ArcQ, Rynex, florecio, kimycia, oneX- |
-| 2026-07-24 | AURA Esports | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.02 | 0.30 | +190.8 | ArcQ, Rynex, florecio, kimycia, oneX- |
+| 2026-07-29 | Torii | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.05 | 0.33 | +176.7 | ArcQ, Rynex, florecio, kimycia, oneX- |
+| 2026-07-24 | unction | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.02 | 0.30 | +190.8 | ArcQ, Rynex, florecio, kimycia, oneX- |
 | 2026-07-17 | on disability | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +29.7 | ArcQ, Rynex, florecio, kimycia, oneX- |
 | 2026-07-15 | Ubiquiti | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.01 | 0.24 | +196.3 | ArcQ, Rynex, florecio, kimycia, oneX- |
 

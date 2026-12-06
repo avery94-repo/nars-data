@@ -4,14 +4,14 @@ Roster: z0mb1e, seffuh, fArt, weine, cbass
 NARS Rank: 151 of 444
 
 Final Rating: 1564.8
-Seeded Start: 1701.0
-H2H Adjustment: -136.2
+Seeded Start: 1700.9
+H2H Adjustment: -136.1
 
-Final Rating (1564.8) = Seeded Start (1701.0) + H2H Adjustment (-136.2)
+Final Rating (1564.8) = Seeded Start (1700.9) + H2H Adjustment (-136.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.429 x 1400 = 1701.0
+                = 1100 + 0.429 x 1400 = 1700.9
 
 seed_factor 0.429 = 0.25 x Tier Exposure (0.271) + 0.50 x Quality Wins (0.329) + 0.25 x Opponent Network (0.788)
 
@@ -35,10 +35,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | KODEX ESPORTS | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.23 | 1.38 | +81.2 | Kranoli-, cbass, fArt, henry-, seffuh |
 | 2026-10-26 | Villainous | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.92 | 1.48 | 1.00 | 1.36 | 0.00 | 0.00 | -2.3 | Kranoli-, cbass, fArt, henry-, seffuh |
 | 2026-10-21 | Elation | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.00 | 0.00 | -67.0 | Kranoli-, cbass, fArt, henry-, seffuh |
-| 2026-10-16 | NXG Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.27 | 0.00 | 0.00 | -113.6 | Kranoli-, cbass, fArt, henry-, seffuh |
+| 2026-10-16 | NXG Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.26 | 0.00 | 0.00 | -113.6 | Kranoli-, cbass, fArt, henry-, seffuh |
 | 2026-10-14 | regain | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-07 | Wanted Goons | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.00 | 0.00 | -112.1 | Kranoli-, cbass, fArt, henry-, seffuh |
-| 2026-09-21 | F5 Esports | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.69 | 1.56 | 1.00 | 1.08 | 0.00 | 0.00 | -125.1 | cbass, fArt, seffuh, serv0, z0mb1e |
+| 2026-09-21 | F5 Esports | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.69 | 1.56 | 1.00 | 1.08 | 0.00 | 0.00 | -125.2 | cbass, fArt, seffuh, serv0, z0mb1e |
 | 2026-09-18 | Celestial Esports | W | 2-1 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.67 | 1.56 | 1.00 | 1.05 | 0.37 | 1.05 | +2.2 | cbass, fArt, seffuh, serv0, z0mb1e |
 | 2026-09-17 | Olympus | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.66 | 1.55 | 1.00 | 1.03 | 0.00 | 0.00 | -32.3 | cbass, fArt, seffuh, serv0, z0mb1e |
 | 2026-09-15 | Zomblers | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.65 | 1.55 | 1.00 | 1.01 | 0.71 | 1.01 | +31.8 | cbass, fArt, seffuh, serv0, z0mb1e |
@@ -50,14 +50,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.08 | 0.78 | +0.4 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-28 | my life be like | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.53 | 1.33 | 1.00 | 0.71 | 0.28 | 0.71 | +174.3 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-27 | Wolves | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.52 | 1.33 | 1.00 | 0.70 | 0.09 | 0.70 | +191.8 | cbass, fArt, seffuh, weine, z0mb1e |
-| 2026-08-25 | AURA Esports | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.51 | 1.33 | 1.00 | 0.68 | 0.00 | 0.00 | -137.5 | 0113ba2c, 5067f1e3, fArt, seffuh, z0mb1e |
+| 2026-08-25 | unction | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.51 | 1.33 | 1.00 | 0.68 | 0.00 | 0.00 | -137.5 | 0113ba2c, 5067f1e3, fArt, seffuh, z0mb1e |
 | 2026-08-21 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -85.3 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-20 | Club 333 | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.64 | 0.00 | 0.00 | -0.9 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-19 | Slimy Boogermen | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.00 | 0.00 | -115.2 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-14 | Squeegee | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.05 | 0.64 | +1.5 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-10 | Desi Boyz | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.41 | 1.33 | 1.00 | 0.55 | 0.00 | 0.00 | -33.2 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-08-07 | North Forge | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.47 | 1.00 | 0.57 | 0.00 | 0.00 | -173.6 | cbass, fArt, seffuh, weine, z0mb1e |
-| 2026-07-31 | FlyQuest RED | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.25 | 0.51 | +132.9 | cbass, fArt, seffuh, weine, z0mb1e |
+| 2026-07-31 | FlyQuest RED | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.25 | 0.51 | +133.0 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-07-29 | New Legends | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.28 | 0.49 | +0.8 | cbass, fArt, seffuh, weine, z0mb1e |
 | 2026-07-26 | Wuff Widas | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.02 | 0.35 | +4.8 | Emokie, FromBehind, fArt, seffuh, z0mb1e |
 | 2026-07-25 | Team LoaDed | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.31 | 1.14 | 1.00 | 0.35 | 0.01 | 0.35 | +1.2 | Emokie, FromBehind, fArt, seffuh, z0mb1e |

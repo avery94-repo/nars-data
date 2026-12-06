@@ -11,9 +11,9 @@ Final Rating (1269.9) = Seeded Start (1229.5) + H2H Adjustment (+40.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.093 x 1400 = 1229.5
+                = 1100 + 0.092 x 1400 = 1229.5
 
-seed_factor 0.093 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.026) + 0.25 x Opponent Network (0.246)
+seed_factor 0.092 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.026) + 0.25 x Opponent Network (0.246)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | RH Help Desk | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.10 | 0.84 | +90.1 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
 | 2026-09-17 | Fire Nation | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.66 | 1.04 | 1.00 | 0.69 | 0.00 | 0.00 | -84.5 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
 | 2026-09-15 | WhiteBoyWinter | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.65 | 1.04 | 1.00 | 0.68 | 0.08 | 0.68 | +136.2 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
-| 2026-09-08 | makeSHIFT | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.60 | 1.04 | 1.00 | 0.63 | 0.00 | 0.00 | -68.8 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
+| 2026-09-08 | makeSHIFT | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.60 | 1.04 | 1.00 | 0.63 | 0.00 | 0.00 | -68.9 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
 | 2026-09-04 | mokey mokey | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.60 | 0.07 | 0.60 | +194.5 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
 | 2026-09-03 | Team Phys | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.57 | 1.04 | 1.00 | 0.59 | 0.02 | 0.59 | +151.2 | BARRAGE, hammerhog, hammerhouse, hammerwammer, zxchcs |
 

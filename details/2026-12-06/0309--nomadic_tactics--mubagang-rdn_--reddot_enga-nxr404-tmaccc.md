@@ -3,11 +3,11 @@ Team Name: Nomadic Tactics
 Roster: MuBaGanG, rdN_-, Reddot_ENGA, nxr404, tMACCCCC
 NARS Rank: 309 of 444
 
-Final Rating: 1172.5
+Final Rating: 1172.4
 Seeded Start: 1184.8
-H2H Adjustment: -12.3
+H2H Adjustment: -12.4
 
-Final Rating (1172.5) = Seeded Start (1184.8) + H2H Adjustment (-12.3)
+Final Rating (1172.4) = Seeded Start (1184.8) + H2H Adjustment (-12.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-07 | penazoid | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.60 | 1.09 | 1.00 | 0.65 | 0.00 | 0.00 | -89.0 | 1000in1, Archer1223, Reddot_ENGA, nxr404, rdN_-, tMACCCCC |
 | 2026-08-28 | WhalersOnDaMoon | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -75.6 | 1000in1, Reddot_ENGA, nxr404, rdN_-, tMACCCCC |
 | 2026-08-26 | STFDYSAB | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.00 | 0.00 | -127.6 | Archer1223, Reddot_ENGA, nxr404, rdN_-, tMACCCCC |
-| 2026-08-21 | YHTR | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.09 | 0.52 | +135.5 | Reddot_ENGA, ck1337-, nxr404, rdN_-, tMACCCCC |
+| 2026-08-21 | YHTR | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.09 | 0.52 | +135.6 | Reddot_ENGA, ck1337-, nxr404, rdN_-, tMACCCCC |
 | 2026-08-19 | Sassy Sunshines | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -179.9 | Reddot_ENGA, argy, ck1337-, nxr404, rdN_- |
 | 2026-08-14 | ALL IN | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.01 | 0.47 | +103.9 | Reddot_ENGA, argy, nxr404, rdN_-, tMACCCCC |
 | 2026-08-12 | Conscious Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.00 | 0.00 | -102.4 | 1000in1, Reddot_ENGA, ck1337-, rdN_-, tMACCCCC |

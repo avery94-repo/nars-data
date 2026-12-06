@@ -25,9 +25,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-25 | Phantom Sense | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.51 | 1.47 | 1.00 | 0.75 | 0.00 | 0.00 | -1.9 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
-| 2026-08-21 | counterstrike Team | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.14 | 0.71 | +216.2 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
-| 2026-08-20 | GRIT | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.00 | 0.00 | -211.2 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
-| 2026-08-18 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.68 | 0.07 | 0.68 | +145.1 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
+| 2026-08-21 | counterstrike Team | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.14 | 0.71 | +216.3 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
+| 2026-08-20 | GRIT | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.70 | 0.00 | 0.00 | -211.3 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
+| 2026-08-18 | 027fam | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.68 | 0.07 | 0.68 | +145.2 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
 | 2026-08-14 | NXG Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.00 | 0.00 | -107.5 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
 | 2026-08-05 | Addice | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.00 | 0.00 | -150.1 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |
 | 2026-07-31 | SOLA GAMING | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.02 | 0.51 | +161.3 | Enzo, Momiji_RtN, RavensBOSS, Treehen, getmeout |

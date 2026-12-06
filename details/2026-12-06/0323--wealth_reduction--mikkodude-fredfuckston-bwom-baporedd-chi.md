@@ -4,14 +4,14 @@ Roster: MikkoDude, fredfuckston, bwom, baporedd, ChiefTiger
 NARS Rank: 323 of 444
 
 Final Rating: 1129.2
-Seeded Start: 1169.0
-H2H Adjustment: -39.8
+Seeded Start: 1168.9
+H2H Adjustment: -39.7
 
-Final Rating (1129.2) = Seeded Start (1169.0) + H2H Adjustment (-39.8)
+Final Rating (1129.2) = Seeded Start (1168.9) + H2H Adjustment (-39.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.049 x 1400 = 1169.0
+                = 1100 + 0.049 x 1400 = 1168.9
 
 seed_factor 0.049 = 0.25 x Tier Exposure (0.025) + 0.50 x Quality Wins (0.008) + 0.25 x Opponent Network (0.155)
 
@@ -24,10 +24,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-28 | Texas Orange | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.07 | 0.58 | +121.5 | ChiefTiger, MikkoDude, baporedd, bwom, fredfuckston |
-| 2026-08-26 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -138.5 | ChiefTiger, Ka-o, POOFYz, baporedd, bwom |
+| 2026-08-28 | Texas Orange | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.07 | 0.58 | +121.6 | ChiefTiger, MikkoDude, baporedd, bwom, fredfuckston |
+| 2026-08-26 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -138.6 | ChiefTiger, Ka-o, POOFYz, baporedd, bwom |
 | 2026-08-21 | Solar Gravity | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.01 | 0.53 | +136.6 | ChiefTiger, Ka-o, MikkoDude, baporedd, fredfuckston |
-| 2026-08-19 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -132.0 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
+| 2026-08-19 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -132.1 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
 | 2026-08-14 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.01 | 0.48 | +113.3 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
 | 2026-08-12 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -13.2 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
 | 2026-08-05 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -116.2 | ChiefTiger, alexpappas, baporedd, bwom, fredfuckston |

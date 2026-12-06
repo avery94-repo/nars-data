@@ -31,7 +31,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-08 | Brick by Brick | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.60 | 1.01 | 1.00 | 0.61 | 0.00 | 0.00 | -91.7 | devN, mcDEAZY, pure1y, wishywashy, woahCS |
 | 2026-09-06 | PPWesports | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.59 | 1.01 | 1.00 | 0.59 | 0.04 | 0.59 | +123.5 | JMD1, devN, mcDEAZY, wishywashy, woahCS |
 | 2026-09-04 | OPOZIT | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.58 | 0.00 | 0.00 | -159.5 | JMD1, devN, mcDEAZY, starshockey6, wishywashy |
-| 2026-09-02 | Bottom Fraggers Anonymous | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.57 | 0.04 | 0.57 | +214.5 | JMD1, devN, mcDEAZY, wishywashy, woahCS |
+| 2026-09-02 | Bottom Fraggers Anonymous | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.57 | 0.04 | 0.57 | +214.6 | JMD1, devN, mcDEAZY, wishywashy, woahCS |
 | 2026-06-12 | DeathMark E-Sports | L | 1-2 | S57 NA Open9-10 Central - Playoffs B | C | faceit-league | 0.02 | 1.00 | 1.00 | 0.02 | 0.00 | 0.00 | -118.5 | JMD1, devN, starshockey6, win, wishywashy |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

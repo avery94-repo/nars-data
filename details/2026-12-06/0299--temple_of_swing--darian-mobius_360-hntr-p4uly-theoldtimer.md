@@ -35,12 +35,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -116.9 | MobiuS_360, NauwZ, P4uLy, n0cturne, theoldtimer |
 | 2026-10-27 | THE GUILD | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.93 | 1.06 | 1.00 | 0.99 | 0.07 | 0.99 | +100.1 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-10-16 | Entertainment Cheese | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.16 | 0.91 | +123.5 | MobiuS_360, NauwZ, P4uLy, n0cturne, theoldtimer |
-| 2026-10-14 | DingTone | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.06 | 0.89 | +184.0 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
+| 2026-10-14 | DingTone | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.06 | 0.89 | +184.1 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-10-09 | BucketJonsBoys | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -6.3 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-10-07 | Resurgence | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.08 | 0.84 | +422.7 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-08-28 | Absent Minded | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -65.8 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-21 | Cadillac F1 eSports Team | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -120.8 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
-| 2026-08-19 | Aers Money Crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -107.8 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
+| 2026-08-19 | Aers Money Crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -107.9 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-14 | Top One Percent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -60.1 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-12 | Binky | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.00 | 0.00 | -110.2 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-07 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.00 | 0.00 | -10.3 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |

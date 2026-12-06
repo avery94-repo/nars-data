@@ -4,14 +4,14 @@ Roster: hohozao, notej, -GH057ayame-, steeez, J_T
 NARS Rank: 165 of 444
 
 Final Rating: 1535.7
-Seeded Start: 1432.1
-H2H Adjustment: +103.6
+Seeded Start: 1432.0
+H2H Adjustment: +103.7
 
-Final Rating (1535.7) = Seeded Start (1432.1) + H2H Adjustment (+103.6)
+Final Rating (1535.7) = Seeded Start (1432.0) + H2H Adjustment (+103.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.237 x 1400 = 1432.1
+                = 1100 + 0.237 x 1400 = 1432.0
 
 seed_factor 0.237 = 0.25 x Tier Exposure (0.206) + 0.50 x Quality Wins (0.078) + 0.25 x Opponent Network (0.586)
 
@@ -46,11 +46,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-26 | The Burger People | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -66.8 | -GH057ayame-, J_T, hohozao, notej, steeez |
 | 2026-08-21 | juked | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.03 | 0.53 | +140.9 | -GH057ayame-, J_T, hohozao, notej, steeez |
 | 2026-08-19 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -4.3 | -GH057ayame-, J_T, hohozao, notej, steeez |
-| 2026-08-17 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.46 | 1.10 | 1.00 | 0.50 | 0.00 | 0.00 | -201.5 | -GH057ayame-, gTurrbo, hohozao, notej, steeez |
+| 2026-08-17 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.46 | 1.10 | 1.00 | 0.50 | 0.00 | 0.00 | -201.6 | -GH057ayame-, gTurrbo, hohozao, notej, steeez |
 | 2026-08-12 | Full White | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.02 | 0.00 | +246.7 | -GH057ayame-, J_T, hohozao, notej, steeez |
 | 2026-08-09 | Wuff Widas | L | W/O | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.40 | 1.29 | 1.00 | 0.52 | 0.00 | 0.00 | -141.3 | -GH057ayame-, gTurrbo, hohozao, notej, steeez |
 | 2026-08-05 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -105.0 | -GH057ayame-, gTurrbo, hohozao, notej, steeez |
-| 2026-07-31 | Skyline | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -91.1 | -GH057ayame-, gTurrbo, hohozao, notej, steeez |
+| 2026-07-31 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -91.1 | -GH057ayame-, gTurrbo, hohozao, notej, steeez |
 | 2026-07-29 | Kairo | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -121.8 | -GH057ayame-, gTurrbo, notej, shige, steeez |
 | 2026-07-23 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.29 | 1.10 | 1.00 | 0.32 | 0.01 | 0.32 | +251.2 | -GH057ayame-, gTurrbo, notej, shige, steeez |
 

@@ -3,11 +3,11 @@ Team Name: Aers Money Crew
 Roster: phwn, -eckz, Aerexon, FR0STBITE_, ChrisXCross
 NARS Rank: 348 of 444
 
-Final Rating: 1081.2
+Final Rating: 1081.1
 Seeded Start: 1324.8
-H2H Adjustment: -243.6
+H2H Adjustment: -243.7
 
-Final Rating (1081.2) = Seeded Start (1324.8) + H2H Adjustment (-243.6)
+Final Rating (1081.1) = Seeded Start (1324.8) + H2H Adjustment (-243.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -36,10 +36,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | Sassy Sunshines | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -7.4 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, Franky4k- |
 | 2026-10-14 | DeathMark E-Sports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.00 | 0.00 | -107.5 | -eckz, Aerexon, ChrisXCross, Franky4k-, phwn |
 | 2026-10-09 | offBalance | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -3.8 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
-| 2026-09-06 | Shaboing Boing Bandits | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.00 | 0.00 | -60.7 | Aerexon, BiggyJ, ChrisXCross, FR0STBITE_, phwn |
+| 2026-09-06 | Shaboing Boing Bandits | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.00 | 0.00 | -60.8 | Aerexon, BiggyJ, ChrisXCross, FR0STBITE_, phwn |
 | 2026-09-02 | Saviors United | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.00 | 0.00 | -42.5 | Aerexon, BiggyJ, ChrisXCross, FR0STBITE_, phwn |
 | 2026-08-28 | HammerHeads | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.01 | 0.58 | +111.9 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
-| 2026-08-26 | Top One Percent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.07 | 0.56 | +139.1 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
+| 2026-08-26 | Top One Percent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.07 | 0.56 | +139.2 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
 | 2026-08-21 | Yogaball Frags | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -88.5 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
 | 2026-08-19 | Temple of Swing | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.06 | 0.51 | +107.9 | Aerexon, BiggyJ, ChrisXCross, FR0STBITE_, phwn |
 | 2026-08-14 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.03 | 0.47 | +53.2 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |

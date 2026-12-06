@@ -34,19 +34,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | Macs Snacks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -145.2 | LemonCitrus, ReesePuf, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-10-28 | Chopped | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -127.7 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-10-21 | RunTheDamnBall | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.09 | 0.94 | +204.9 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
-| 2026-10-16 | Texas Orange | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -196.1 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
+| 2026-10-16 | Texas Orange | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -196.2 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-10-07 | No Future Lifes Over | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.00 | 0.00 | -0.1 | LemonCitrus, ReesePuf, aavsen, cs_AsSaSs1n, pg0 |
 | 2026-09-07 | Mach 5 | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.60 | 1.00 | 1.00 | 0.60 | 0.00 | 0.00 | -17.4 | LemonCitrus, ReesePuf, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-09-04 | katzwitgunz | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.03 | 0.58 | +149.7 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-09-02 | Tacos Tiramisu and Lies | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.00 | 0.00 | -0.3 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-08-28 | Knight Owls | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.04 | 0.53 | +48.3 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-08-26 | The Sweepers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -55.7 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
-| 2026-08-21 | DeathMark E-Sports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -124.3 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
+| 2026-08-21 | DeathMark E-Sports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -124.4 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-08-19 | DadDick Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -96.7 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-08-14 | Aetheris | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +139.5 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-08-12 | ABG Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -32.3 | Jurof, ReesePuf, aavsen, cs_AsSaSs1n, pg0 |
-| 2026-08-07 | Atlantis eSports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -273.7 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
-| 2026-08-05 | Strafe | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.05 | 0.38 | +123.0 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
+| 2026-08-07 | Atlantis eSports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -273.8 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
+| 2026-08-05 | Strafe | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.05 | 0.38 | +123.1 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-07-31 | Flow Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.05 | 0.34 | +42.5 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-07-24 | monitor off | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.02 | 0.30 | +11.6 | LemonCitrus, aavsen, andresazm, cs_AsSaSs1n, pg0 |
 | 2026-07-22 | de_throne | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +172.5 | LemonCitrus, ReesePuf, aavsen, cs_AsSaSs1n, pg0 |

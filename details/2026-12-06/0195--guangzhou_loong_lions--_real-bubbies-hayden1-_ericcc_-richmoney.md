@@ -39,9 +39,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | deez | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -128.1 | Maccce, _Ericcc_, _real, bubbIes, spencer--- |
 | 2026-10-14 | Cream Team | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.11 | 0.89 | +153.0 | Maccce, _Ericcc_, _real, bubbIes, spencer--- |
 | 2026-10-09 | MEET THE WALL - DEAD | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-07 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.06 | 0.84 | +153.8 | Maccce, _Ericcc_, _real, bubbIes, spencer--- |
+| 2026-10-07 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.06 | 0.84 | +153.9 | Maccce, _Ericcc_, _real, bubbIes, spencer--- |
 | 2026-09-10 | COGNITIVE | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -149.3 | Enzy_, _Ericcc_, _real, bubbIes, spencer--- |
-| 2026-09-08 | LUMA | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.67 | 0.06 | 0.67 | +164.6 | Enzy_, _Ericcc_, _real, bubbIes, spencer--- |
+| 2026-09-08 | LUMA | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.67 | 0.06 | 0.67 | +164.7 | Enzy_, _Ericcc_, _real, bubbIes, spencer--- |
 | 2026-09-04 | UncsStillGotIt | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.58 | 1.10 | 1.00 | 0.64 | 0.00 | 0.00 | -214.6 | Enzy_, _Ericcc_, _real, bubbIes, spencer--- |
 | 2026-09-02 | SSP | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.62 | 0.02 | 0.62 | +69.6 | Enzy_, _Ericcc_, _real, bubbIes, spencer--- |
 

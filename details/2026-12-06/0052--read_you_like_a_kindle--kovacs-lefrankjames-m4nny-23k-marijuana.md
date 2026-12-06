@@ -5,7 +5,7 @@ NARS Rank: 52 of 444
 
 Final Rating: 1855.7
 Seeded Start: 1477.6
-H2H Adjustment: +378.1 (capped at +-300, raw +378.0)
+H2H Adjustment: +378.1
 
 Final Rating (1855.7) = Seeded Start (1477.6) + H2H Adjustment (+378.1)
 
@@ -25,8 +25,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-03 | Asoka | W | 2-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.23 | 0.00 | +47.5 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
-| 2026-12-01 | Kinetic | L | 0-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.00 | 0.00 | -69.4 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
-| 2026-11-29 | TheMotherLovers | W | 2-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.16 | 1.09 | +8.5 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
+| 2026-12-01 | Kinetic | L | 0-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.00 | 0.00 | -69.5 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
+| 2026-11-29 | TheMotherLovers | W | 2-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.09 | 1.00 | 1.09 | 0.16 | 1.09 | +8.4 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
 | 2026-11-23 | bye | W | W/O | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-20 | WhalersOnDaMoon | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.16 | 1.06 | +58.5 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
 | 2026-11-18 | Firstwave | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -43.0 | BEAASSSSTTT, Kovacs, lefrankjames, m4nny, zxchcs |
@@ -53,7 +53,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -170.9 | 23k, Kovacs, lefrankjames, m4nny, notta |
 | 2026-08-07 | juked | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.02 | 0.43 | +158.5 | Kovacs, Marijuana, gray_hat, lefrankjames, m4nny |
 | 2026-08-05 | Akatsuki | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -15.8 | 23k, Marijuana, lefrankjames, m4nny, notta |
-| 2026-07-31 | Sedated | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -346.8 | 23k, Marijuana, lefrankjames, m4nny, notta |
+| 2026-07-31 | Sedated | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -346.9 | 23k, Marijuana, lefrankjames, m4nny, notta |
 | 2026-07-29 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.03 | 0.36 | +15.7 | 23k, Marijuana, lefrankjames, m4nny, notta |
 | 2026-07-24 | Les Ptis Jus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.02 | 0.33 | +226.6 | 23k, Marijuana, lefrankjames, m4nny, notta |
 

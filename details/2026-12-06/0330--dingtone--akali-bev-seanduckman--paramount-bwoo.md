@@ -1,7 +1,7 @@
 ### Roster Details
 Team Name: DingTone
 Roster: akali, bev, seanduckman, -paramount, BwOo
-NARS Rank: 331 of 444
+NARS Rank: 330 of 444
 
 Final Rating: 1113.5
 Seeded Start: 1325.2
@@ -41,7 +41,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Exnitas | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -85.7 | -paramount, BwOo, bev, bryaNNN_, seanduckman |
 | 2026-08-19 | Binky | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -164.4 | -paramount, BwOo, akali, bev, seanduckman |
 | 2026-08-14 | Emerald Isle | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.01 | 0.47 | +11.3 | -paramount, akali, bev, bryaNNN_, seanduckman |
-| 2026-08-12 | GOOZPEEK | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.05 | 0.46 | +179.6 | -paramount, akali, bev, bryaNNN_, seanduckman |
+| 2026-08-12 | GOOZPEEK | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.05 | 0.46 | +179.7 | -paramount, akali, bev, bryaNNN_, seanduckman |
 | 2026-08-07 | 91AshLiu | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.00 | 0.00 | -11.5 | -paramount, BwOo, akali, bev, seanduckman |
 | 2026-08-05 | The Skins | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.00 | 0.00 | -122.0 | -paramount, BwOo, akali, bev, seanduckman |
 | 2026-07-31 | Pugging4Pumpkin | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.00 | 0.00 | -217.9 | -paramount, BwOo, akali, bev, seanduckman |

@@ -4,14 +4,14 @@ Roster: DRUMMIE, stalker, rabbi_mike, ATTKR, kaz
 NARS Rank: 313 of 444
 
 Final Rating: 1154.6
-Seeded Start: 1219.5
-H2H Adjustment: -64.9
+Seeded Start: 1219.6
+H2H Adjustment: -65.0
 
-Final Rating (1154.6) = Seeded Start (1219.5) + H2H Adjustment (-64.9)
+Final Rating (1154.6) = Seeded Start (1219.6) + H2H Adjustment (-65.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.085 x 1400 = 1219.5
+                = 1100 + 0.085 x 1400 = 1219.6
 
 seed_factor 0.085 = 0.25 x Tier Exposure (0.068) + 0.50 x Quality Wins (0.015) + 0.25 x Opponent Network (0.244)
 
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-03 | STAGE-IV | W | 2-1 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.07 | 1.04 | +147.6 | ATTKR, DRUMMIE, G0LOB, Klein--, rabbi_mike |
-| 2026-12-01 | WHOLDERS | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +213.5 | ATTKR, DRUMMIE, G0LOB, Klein--, rabbi_mike |
+| 2026-12-01 | WHOLDERS | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +213.6 | ATTKR, DRUMMIE, G0LOB, Klein--, rabbi_mike |
 | 2026-11-29 | Known Alcoholics | W | 2-1 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +409.8 | ATTKR, DRUMMIE, Klein--, rabbi_mike, stalker |
 | 2026-08-21 | After Peak | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -212.8 | ATTKR, DRUMMIE, G0LOB, rabbi_mike, stalker |
 | 2026-08-19 | SNOWPLOWERS | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -128.9 | ATTKR, DRUMMIE, Klein--, rabbi_mike, stalker |

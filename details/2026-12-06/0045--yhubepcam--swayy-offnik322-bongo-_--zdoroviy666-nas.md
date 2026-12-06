@@ -5,15 +5,15 @@ NARS Rank: 45 of 444
 
 Final Rating: 1883.7
 Seeded Start: 1307.9
-H2H Adjustment: +575.8 (capped at +-300, raw +575.7)
+H2H Adjustment: +575.8
 
 Final Rating (1883.7) = Seeded Start (1307.9) + H2H Adjustment (+575.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.149 x 1400 = 1307.9
+                = 1100 + 0.148 x 1400 = 1307.9
 
-seed_factor 0.149 = 0.25 x Tier Exposure (0.085) + 0.50 x Quality Wins (0.032) + 0.25 x Opponent Network (0.445)
+seed_factor 0.148 = 0.25 x Tier Exposure (0.085) + 0.50 x Quality Wins (0.032) + 0.25 x Opponent Network (0.445)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

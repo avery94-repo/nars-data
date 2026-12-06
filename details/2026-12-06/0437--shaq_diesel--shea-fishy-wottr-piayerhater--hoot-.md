@@ -13,7 +13,7 @@ Final Rating (669.7) = Seeded Start (1131.3) + H2H Adjustment (-461.6)
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.022 x 1400 = 1131.3
 
-seed_factor 0.022 = 0.25 x Tier Exposure (0.023) + 0.50 x Quality Wins (0.004) + 0.25 x Opponent Network (0.059)
+seed_factor 0.022 = 0.25 x Tier Exposure (0.023) + 0.50 x Quality Wins (0.004) + 0.25 x Opponent Network (0.058)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-28 | It Doesnt Matter | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -20.7 | -HooT-, Conzor, Fishy, PIayerhater, shea |
+| 2026-08-28 | It Doesnt Matter | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -20.8 | -HooT-, Conzor, Fishy, PIayerhater, shea |
 | 2026-08-26 | Thrash | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.04 | 0.52 | +161.9 | Fishy, PhilLesh-, Wottr, mook, shea |
 | 2026-08-19 | Mach 10 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -1.8 | -HooT-, PhilLesh-, Wottr, mook, shea |
 | 2026-08-14 | Remnant | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -10.0 | -HooT-, Fishy, Wottr, mook, shea |
@@ -36,6 +36,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-24 | Muncle | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -35.7 | -HooT-, PIayerhater, Wottr, mook, shea |
 | 2026-07-22 | DeathMark E-Sports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -3.8 | -HooT-, PIayerhater, PhilLesh-, Wottr, shea |
 | 2026-07-17 | FLying PiGs | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -239.4 | Conzor, Fishy, PIayerhater, PhilLesh-, shea |
-| 2026-07-15 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -75.3 | -HooT-, Conzor, PIayerhater, Wottr, shea |
+| 2026-07-15 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -75.4 | -HooT-, Conzor, PIayerhater, Wottr, shea |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

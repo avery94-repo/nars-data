@@ -36,13 +36,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | 55TH ST | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +55.9 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
 | 2026-10-27 | AML | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.93 | 1.05 | 1.00 | 0.98 | 0.08 | 0.98 | +0.3 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
 | 2026-10-21 | Afterimage | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.11 | 0.94 | +143.0 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
-| 2026-10-16 | Will of Dih | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.07 | 0.90 | +15.7 | -TrayLor, Br4nd0n, ChiefLee333, Trunks999, snesta4 |
+| 2026-10-16 | Will of Dih | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.07 | 0.90 | +15.8 | -TrayLor, Br4nd0n, ChiefLee333, Trunks999, snesta4 |
 | 2026-10-09 | O Fire | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -175.3 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
 | 2026-10-07 | crazy minecraft hangover | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-18 | makeSHIFT | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.67 | 1.04 | 1.00 | 0.70 | 0.00 | 0.00 | -67.2 | -TrayLor, ChiefLee333, KrissypeekxD, cowssss, snesta4 |
 | 2026-09-17 | Vlandian knights | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.66 | 1.04 | 1.00 | 0.69 | 0.12 | 0.69 | +80.3 | -TrayLor, ChiefLee333, KrissypeekxD, cowssss, snesta4 |
 | 2026-09-10 | Koi Pond | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.62 | 1.04 | 1.00 | 0.64 | 0.06 | 0.64 | +52.8 | ChiefLee333, Jacek-, KrissypeekxD, cowssss, snesta4 |
-| 2026-09-05 | makeSHIFT | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.61 | 0.00 | 0.00 | -97.3 | -TrayLor, ChiefLee333, Jacek-, KrissypeekxD, cowssss, snesta4 |
+| 2026-09-05 | makeSHIFT | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.61 | 0.00 | 0.00 | -97.4 | -TrayLor, ChiefLee333, Jacek-, KrissypeekxD, cowssss, snesta4 |
 | 2026-09-04 | Brick Squad | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.60 | 0.02 | 0.60 | +7.9 | -TrayLor, ChiefLee333, KrissypeekxD, cowssss, snesta4 |
 | 2026-09-02 | Adria eSports | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.56 | 1.04 | 1.00 | 0.59 | 0.07 | 0.59 | +194.4 | ChiefLee333, KrissypeekxD, Tatimus, cowssss, snesta4 |
 

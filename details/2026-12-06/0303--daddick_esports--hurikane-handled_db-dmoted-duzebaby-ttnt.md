@@ -39,15 +39,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | DingTone | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.06 | 0.91 | +16.0 | 1breid, DUZEBABY, HandleD_db, TTNTiNY, hurikaNe |
 | 2026-10-14 | Firstwave | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.00 | 0.00 | -103.8 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-10-09 | Chopped | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.13 | 0.86 | +203.2 | 1breid, DUZEBABY, HandleD_db, TTNTiNY, hurikaNe |
-| 2026-10-07 | HUMA | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.06 | 0.84 | +7.3 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
+| 2026-10-07 | HUMA | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.06 | 0.84 | +7.2 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-09-06 | Aetheris | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.59 | 1.00 | 1.00 | 0.59 | 0.00 | 0.00 | -93.2 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, sha-kel |
 | 2026-09-04 | ABG Esports | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -47.2 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, scoutz |
 | 2026-09-02 | D1NK Esports | W | 2-1 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.05 | 0.56 | +155.7 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, scoutz |
-| 2026-08-28 | Strafe | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -136.4 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
+| 2026-08-28 | Strafe | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -136.5 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-08-26 | High-Tech Performance | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.03 | 0.52 | +143.1 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
-| 2026-08-21 | The Sweepers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -173.0 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
+| 2026-08-21 | The Sweepers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -173.1 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-08-19 | Benadryl Abusers | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.04 | 0.47 | +95.3 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
-| 2026-08-14 | NoPrac | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +157.0 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, scoutz |
+| 2026-08-14 | NoPrac | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +157.1 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, scoutz |
 | 2026-08-12 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -27.5 | DUZEBABY, TTNTiNY, ak-nY, dMoted, hurikaNe |
 | 2026-08-07 | Costco Family | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -140.4 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, scoutz |
 | 2026-08-05 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.04 | 0.38 | +27.6 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, scoutz |
@@ -57,6 +57,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-22 | Big Kahuna Gaming | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.28 | +53.5 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, scoutz |
 | 2026-07-15 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -358.7 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-06-12 | T Shirt Material | W | 2-1 | S57 NA Open9-10 Central - Playoffs B | C | faceit-league | 0.02 | 1.00 | 1.00 | 0.02 | 0.00 | 0.02 | +49.0 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
-| 2026-06-10 | PSDN White | W | 2-1 | S57 NA Open9-10 Central - Playoffs B | C | faceit-league | 0.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +101.8 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
+| 2026-06-10 | PSDN White | W | 2-1 | S57 NA Open9-10 Central - Playoffs B | C | faceit-league | 0.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +101.9 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

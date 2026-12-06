@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | house | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.12 | 0.99 | +34.5 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
 | 2026-10-21 | Alternate Earth | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.00 | 0.00 | -66.3 | Dlotz, DrippyPete, Et, GrimYeti, SuperDank |
 | 2026-10-16 | ASCEND | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -96.1 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
-| 2026-10-14 | Guangzhou Loong Lions | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -157.0 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
+| 2026-10-14 | Guangzhou Loong Lions | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -157.1 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
 | 2026-10-09 | Muncle | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +0.8 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
 | 2026-10-07 | GoopT | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.06 | 0.84 | +18.3 | Dlotz, DrippyPete, Et, GrimYeti, SirBalloon |
 | 2026-09-10 | UncsStillGotIt | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -28.7 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |

@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-11-29 | Diggers | L | 1-2 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.54 | 1.00 | 1.54 | 0.00 | 0.00 | -36.2 | Go0dby3, JTrops, STIKER, Titans-_-, ogura |
+| 2026-11-29 | Diggers | L | 1-2 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.54 | 1.00 | 1.54 | 0.00 | 0.00 | -36.3 | Go0dby3, JTrops, STIKER, Titans-_-, ogura |
 | 2026-11-25 | LAG Gaming | L | 0-2 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.54 | 1.00 | 1.54 | 0.00 | 0.00 | -0.5 | Go0dby3, JTrops, STIKER, Titans-_-, ogura |
 | 2026-11-20 | Feistein | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.00 | 0.00 | -19.5 | Blxckie, Go0dby3, STIKER, Titans-_-, ogura |
 | 2026-11-11 | counterstrike Team | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.29 | 1.48 | +19.2 | Go0dby3, JTrops, STIKER, Titans-_-, ogura |
@@ -38,12 +38,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-03 | SportsBetExpert | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.57 | 1.55 | 1.00 | 0.88 | 0.00 | 0.00 | -0.1 | -_AJ, Blxckie, Go0dby3, STIKER, ogura |
 | 2026-08-28 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.08 | 0.78 | +131.1 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
 | 2026-08-26 | Holy Squid Empire | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -131.3 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
-| 2026-08-21 | DETONATE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -45.2 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
+| 2026-08-21 | DETONATE | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.47 | 1.00 | 0.71 | 0.00 | 0.00 | -45.3 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
 | 2026-08-19 | House Platypus ESC | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.47 | 1.00 | 0.69 | 0.07 | 0.69 | +105.3 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
 | 2026-08-14 | Celestial Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.64 | 0.23 | 0.64 | +106.1 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
 | 2026-08-05 | Squeegee | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.47 | 1.00 | 0.56 | 0.04 | 0.56 | +123.9 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |
 | 2026-07-31 | Diggers | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.47 | 1.00 | 0.51 | 0.00 | 0.00 | -272.1 | Blxckie, STIKER, VoltageJM, ogura, snufaffu |
-| 2026-07-29 | NXG Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.07 | 0.49 | +262.4 | Go0dby3, STIKER, VoltageJM, ogura, snufaffu |
+| 2026-07-29 | NXG Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.47 | 1.00 | 0.49 | 0.07 | 0.49 | +262.5 | Go0dby3, STIKER, VoltageJM, ogura, snufaffu |
 | 2026-07-22 | Chicken Coop | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.47 | 1.00 | 0.42 | 0.00 | 0.00 | -0.7 | Blxckie, Go0dby3, STIKER, ogura, snufaffu |
 | 2026-07-17 | Villainous | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.47 | 1.00 | 0.37 | 0.00 | 0.00 | -1.3 | Blxckie, Go0dby3, STIKER, ogura, snufaffu |
 | 2026-07-15 | Fathom Gaming | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.47 | 1.00 | 0.35 | 0.00 | 0.00 | -45.3 | Blxckie, Go0dby3, STIKER, VoltageJM, ogura |

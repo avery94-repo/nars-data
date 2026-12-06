@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | Climbers | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -123.6 | Arabescato, CHLENIXexe, T1meless-, janiim, resQ |
 | 2026-10-22 | Swole Patrol | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.05 | 1.00 | 0.95 | 0.00 | 0.00 | -13.8 | Arabescato, CHLENIXexe, T1meless-, janiim, resQ |
 | 2026-10-21 | Vibe Check | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-14 | innerFire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.06 | 0.89 | +27.3 | Arabescato, CHLENIXexe, T1meless-, executexd, resQ |
+| 2026-10-14 | innerFire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.06 | 0.89 | +27.2 | Arabescato, CHLENIXexe, T1meless-, executexd, resQ |
 | 2026-10-09 | Solbound | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +0.1 | Arabescato, CHLENIXexe, T1meless-, executexd, resQ |
 | 2026-10-07 | DMA | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.06 | 0.84 | +139.3 | Arabescato, T1meless-, executexd, janiim, resQ |
 | 2026-09-15 | Fourth Quarter | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.65 | 1.01 | 1.00 | 0.66 | 0.00 | 0.00 | -135.0 | Arabescato, CHLENIXexe, T1meless-, qvxzxr, resQ |

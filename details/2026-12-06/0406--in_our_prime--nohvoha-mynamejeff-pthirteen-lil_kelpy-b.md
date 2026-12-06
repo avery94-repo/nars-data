@@ -24,17 +24,17 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-28 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.01 | 0.58 | +154.6 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Schlomper |
+| 2026-08-28 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.01 | 0.58 | +154.7 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Schlomper |
 | 2026-08-26 | HUMA | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.04 | 0.57 | +173.5 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Schlomper |
 | 2026-08-21 | SNOWPLOWERS | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -35.7 | Lil_Kelpy, MyNameJeff, NohVoha, PThirteen, Schlomper |
 | 2026-08-19 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -3.5 | BigBardo, Lil_Kelpy, MyNameJeff, NohVoha, PThirteen |
 | 2026-08-14 | Old Dads Banging | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -94.9 | BigBardo, Lil_Kelpy, MyNameJeff, NohVoha, PThirteen |
 | 2026-08-12 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -96.7 | Lil_Kelpy, MyNameJeff, NohVoha, PThirteen, Schlomper |
-| 2026-08-07 | Kurrupted Mindz | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -185.0 | BigBardo, MyNameJeff, PThirteen, Peleobia, Schlomper |
+| 2026-08-07 | Kurrupted Mindz | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -185.1 | BigBardo, MyNameJeff, PThirteen, Peleobia, Schlomper |
 | 2026-08-05 | Solace | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -119.4 | BigBardo, Lil_Kelpy, MyNameJeff, PThirteen, Peleobia |
-| 2026-07-31 | The Homies | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.07 | 0.38 | +203.2 | BigBardo, Lil_Kelpy, MyNameJeff, NohVoha, PThirteen |
+| 2026-07-31 | The Homies | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.07 | 0.38 | +203.3 | BigBardo, Lil_Kelpy, MyNameJeff, NohVoha, PThirteen |
 | 2026-07-24 | mas paspas | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -8.1 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Peleobia |
-| 2026-07-22 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -39.1 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Peleobia |
+| 2026-07-22 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -39.2 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Peleobia |
 | 2026-07-17 | BONK | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -27.7 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Schlomper |
 | 2026-07-15 | butt | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -198.8 | BigBardo, Lil_Kelpy, NohVoha, PThirteen, Schlomper |
 

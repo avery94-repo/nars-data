@@ -3,11 +3,11 @@ Team Name: Old Dads Banging
 Roster: Extremogato, beanNess, The5Head, B0nkBro, meola
 NARS Rank: 444 of 444
 
-Final Rating: 457.9
+Final Rating: 457.8
 Seeded Start: 1144.0
-H2H Adjustment: -686.1
+H2H Adjustment: -686.2
 
-Final Rating (457.9) = Seeded Start (1144.0) + H2H Adjustment (-686.1)
+Final Rating (457.8) = Seeded Start (1144.0) + H2H Adjustment (-686.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,14 +25,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-28 | Sleepers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -66.7 | B0nkBro, Extremogato, The5Head, beanNess, meola |
-| 2026-08-26 | Spin da block | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -128.8 | B0nkBro, Extremogato, The5Head, beanNess, meola |
+| 2026-08-26 | Spin da block | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -128.9 | B0nkBro, Extremogato, The5Head, beanNess, meola |
 | 2026-08-21 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -43.0 | B0nkBro, Extremogato, The5Head, beanNess, meola |
-| 2026-08-19 | Grandpa Berets | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -188.3 | B0nkBro, Extremogato, The5Head, beanNess, meola |
+| 2026-08-19 | Grandpa Berets | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -188.4 | B0nkBro, Extremogato, The5Head, beanNess, meola |
 | 2026-08-14 | In Our Prime | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.01 | 0.48 | +95.8 | B0nkBro, Extremogato, The5Head, beanNess, meola |
 | 2026-08-12 | SNOWPLOWERS | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -252.1 | B0nkBro, Extremogato, The5Head, Vitalityy_, meola |
 | 2026-08-07 | The Homies | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.08 | 0.43 | +163.8 | B0nkBro, The5Head, Vitalityy_, beanNess, meola |
 | 2026-08-05 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -9.6 | B0nkBro, The5Head, Vitalityy_, beanNess, meola |
-| 2026-07-31 | Gregs New Cut | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -159.5 | B0nkBro, The5Head, Vitalityy_, beanNess, meola |
+| 2026-07-31 | Gregs New Cut | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -159.6 | B0nkBro, The5Head, Vitalityy_, beanNess, meola |
 | 2026-07-29 | mas paspas | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -1.2 | B0nkBro, The5Head, Vitalityy_, beanNess, meola |
 | 2026-07-24 | REPORT MASSIVE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -181.8 | B0nkBro, The5Head, Vitalityy_, beanNess, meola |
 | 2026-07-22 | HUMA | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +159.5 | B0nkBro, Extremogato, b-enj-i, beanNess, meola |

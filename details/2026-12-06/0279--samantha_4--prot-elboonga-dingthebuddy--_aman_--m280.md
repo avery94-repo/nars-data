@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Remnant | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.10 | 0.84 | +4.4 | -_aman_-, DingTheBuddy, Prot, WALTUH, m2803 |
 | 2026-09-15 | Gloobers | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.65 | 1.10 | 1.00 | 0.72 | 0.00 | 0.00 | -216.3 | -_aman_-, DingTheBuddy, ElBoonga, Prot, m2803 |
 | 2026-09-12 | UncsStillGotIt | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.63 | 1.10 | 1.00 | 0.70 | 0.09 | 0.70 | +65.3 | -_aman_-, DingTheBuddy, Prot, WALTUH, m2803 |
-| 2026-09-10 | muntos minions | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.05 | 0.68 | +106.5 | -_aman_-, DingTheBuddy, Prot, WALTUH, m2803 |
+| 2026-09-10 | muntos minions | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.05 | 0.68 | +106.6 | -_aman_-, DingTheBuddy, Prot, WALTUH, m2803 |
 | 2026-09-08 | No pain No aim | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.67 | 0.02 | 0.67 | +121.9 | -_aman_-, DingTheBuddy, ElBoonga, Prot, m2803 |
 | 2026-09-06 | Purple Reign | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.59 | 1.10 | 1.00 | 0.65 | 0.05 | 0.65 | +185.2 | DingTheBuddy, ElBoonga, Prot, WALTUH, m2803 |
 | 2026-09-02 | Heavens Gate | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.62 | 0.00 | 0.00 | -282.4 | -_aman_-, DingTheBuddy, ElBoonga, Prot, m2803 |

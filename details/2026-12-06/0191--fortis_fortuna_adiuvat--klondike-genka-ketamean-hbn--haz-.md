@@ -35,20 +35,20 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-04 | teamington | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -55.3 | -Haz-, DMinish, Klondike, fambino, genka |
 | 2026-10-30 | Crimson Vortex | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.21 | 1.01 | +98.6 | -Haz-, Klondike, Stubs, genka, ketamean |
 | 2026-10-28 | Kinetic | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -149.0 | -Haz-, DMinish, Klondike, genka, ketamean |
-| 2026-10-21 | Down To Frag | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.14 | 0.94 | +232.2 | -Haz-, DMinish, Klondike, genka, ketamean |
+| 2026-10-21 | Down To Frag | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.14 | 0.94 | +232.3 | -Haz-, DMinish, Klondike, genka, ketamean |
 | 2026-10-19 | FLOW STATE | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.88 | 1.06 | 1.00 | 0.93 | 0.00 | 0.00 | -77.8 | -Haz-, DMinish, Klondike, genka, ketamean |
 | 2026-10-09 | puggin4seb | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.06 | 0.00 | +5.1 | -Haz-, DMinish, Klondike, genka, ketamean |
-| 2026-10-07 | Strafe | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.11 | 0.84 | +131.3 | -Haz-, DMinish, Klondike, genka, ketamean |
+| 2026-10-07 | Strafe | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.11 | 0.84 | +131.4 | -Haz-, DMinish, Klondike, genka, ketamean |
 | 2026-09-04 | FLOW STATE | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.67 | 0.00 | 0.00 | -4.8 | -Haz-, DMinish, HBN, Klondike, genka, ketamean |
 | 2026-09-02 | MINDTRIP | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.09 | 0.65 | +148.4 | -Haz-, DMinish, Klondike, genka, ketamean |
 | 2026-08-28 | enigma | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -76.2 | -Haz-, DMinish, Deepako, Klondike, genka |
-| 2026-08-25 | Solace | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.51 | 1.10 | 1.00 | 0.56 | 0.00 | 0.00 | -145.7 | -Haz-, HBN, Klondike, fambino, genka |
+| 2026-08-25 | Solace | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.51 | 1.10 | 1.00 | 0.56 | 0.00 | 0.00 | -145.8 | -Haz-, HBN, Klondike, fambino, genka |
 | 2026-08-21 | Salsas Mazzin Crew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.03 | 0.53 | +182.8 | -Haz-, DMinish, HBN, Klondike, fambino |
 | 2026-08-19 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -47.1 | -Haz-, HBN, Klondike, fambino, genka |
 | 2026-08-13 | Les Ptis Jus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -147.4 | -Haz-, HBN, Klondike, genka, ketamean |
-| 2026-08-12 | TenToesDown | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.04 | 0.47 | +82.8 | -Haz-, HBN, Klondike, genka, ketamean |
+| 2026-08-12 | TenToesDown | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.04 | 0.47 | +82.9 | -Haz-, HBN, Klondike, genka, ketamean |
 | 2026-08-07 | puggin4seb | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.03 | 0.43 | +34.9 | -Haz-, HBN, Klondike, genka, ketamean |
-| 2026-08-05 | Full White | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.02 | 0.42 | +160.7 | -Haz-, Klondike, fambino, genka, ketamean |
+| 2026-08-05 | Full White | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.02 | 0.42 | +160.8 | -Haz-, Klondike, fambino, genka, ketamean |
 | 2026-07-31 | Braindead | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -157.7 | -Haz-, Klondike, fambino, genka, ketamean |
 | 2026-07-29 | Solar Gravity | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.01 | 0.36 | +9.8 | -Haz-, Deepako, Klondike, genka, ketamean |
 | 2026-07-24 | noname | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -128.7 | -Haz-, Klondike, fambino, genka, ketamean |

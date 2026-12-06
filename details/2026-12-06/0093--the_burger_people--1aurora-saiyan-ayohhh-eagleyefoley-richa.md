@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-16 | GeneticDiff | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.66 | 1.16 | 1.00 | 0.76 | 0.11 | 0.76 | +94.7 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
 | 2026-09-08 | my life be like | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.60 | 1.16 | 1.00 | 0.70 | 0.00 | 0.00 | -48.6 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
 | 2026-09-06 | PASSION | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.59 | 1.16 | 1.00 | 0.68 | 0.07 | 0.68 | +103.9 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
-| 2026-09-05 | butt | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.68 | 0.04 | 0.68 | +143.8 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
+| 2026-09-05 | butt | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.16 | 1.00 | 0.68 | 0.04 | 0.68 | +143.9 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
 | 2026-09-02 | Meepins | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.04 | 0.65 | +50.7 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
 | 2026-08-28 | juked | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -173.0 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |
 | 2026-08-26 | enigma | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.12 | 0.57 | +66.2 | 1aurora, Ayohhh, EagleyeFoley, RichardR8, Saiyan |

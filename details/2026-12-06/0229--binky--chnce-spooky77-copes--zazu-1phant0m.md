@@ -36,19 +36,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | Asoka | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -63.4 | 1phant0m, Amo24, Copes-, chnce, spooky77 |
 | 2026-10-14 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.09 | 0.89 | +92.4 | 1phant0m, Amo24, Copes-, chnce, spooky77 |
 | 2026-10-09 | Read You Like a Kindle | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -76.5 | 1phant0m, chnce, ilmari1, pete7895, spooky77 |
-| 2026-10-07 | Dude Picks | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.13 | 0.84 | +342.5 | 1phant0m, Amo24, Copes-, chnce, spooky77 |
+| 2026-10-07 | Dude Picks | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.84 | 0.13 | 0.84 | +342.6 | 1phant0m, Amo24, Copes-, chnce, spooky77 |
 | 2026-09-06 | 5Frag Gaming | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.00 | 0.00 | -13.1 | 1phant0m, cass, chnce, eLane, spooky77 |
 | 2026-09-02 | DESPAIR | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.00 | 0.00 | -6.6 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
 | 2026-08-28 | Entertainment Cheese | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -120.6 | 1phant0m, Copes-, chnce, eLane, spooky77 |
 | 2026-08-26 | Kaos | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.52 | 1.08 | 1.00 | 0.56 | 0.07 | 0.56 | +107.2 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
-| 2026-08-21 | Backshot Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -123.7 | 1phant0m, Zazu, chnce, eLane, spooky77 |
+| 2026-08-21 | Backshot Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -123.8 | 1phant0m, Zazu, chnce, eLane, spooky77 |
 | 2026-08-19 | DingTone | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.04 | 0.51 | +161.3 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
 | 2026-08-14 | WhalersOnDaMoon | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -73.6 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
 | 2026-08-12 | Temple of Swing | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.05 | 0.46 | +107.7 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
 | 2026-08-07 | strawberry poptarts | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.00 | 0.00 | -83.9 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
-| 2026-08-05 | FUELED BY HATE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.00 | 0.00 | -167.1 | Copes-, Zazu, cass, chnce, spooky77 |
+| 2026-08-05 | FUELED BY HATE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.00 | 0.00 | -167.2 | Copes-, Zazu, cass, chnce, spooky77 |
 | 2026-07-31 | penazoid | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.00 | 0.00 | -98.4 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
-| 2026-07-29 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.07 | 0.36 | +136.7 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
+| 2026-07-29 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.07 | 0.36 | +136.8 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
 | 2026-07-24 | DOFUS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.00 | 0.00 | -13.6 | 1phant0m, Copes-, Zazu, chnce, spooky77 |
 | 2026-07-22 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.00 | 0.00 | -339.9 | Copes-, Zazu, blegh, chnce, spooky77 |
 | 2026-07-16 | Top One Percent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.03 | 0.26 | +21.3 | 1phant0m, Copes-, Zazu, chnce, spooky77 |

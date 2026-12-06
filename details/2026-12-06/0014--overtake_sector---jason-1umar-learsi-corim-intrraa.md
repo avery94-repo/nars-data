@@ -37,14 +37,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | Villainous | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 1.38 | 1.38 | +45.8 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-10-21 | EXODIA | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.77 | 1.31 | +0.6 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-10-21 | DETONATE | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.00 | 0.00 | -121.6 | -jason, 1umar, corim, intrraa, learsi |
-| 2026-10-16 | NineFlyeSports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.27 | 0.17 | 1.27 | +1.8 | -jason, ayy, corim, intrraa, learsi |
+| 2026-10-16 | NineFlyeSports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.86 | 1.48 | 1.00 | 1.26 | 0.17 | 1.26 | +1.8 | -jason, ayy, corim, intrraa, learsi |
 | 2026-10-15 | Chicken Coop | W | 2-1 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.85 | 1.58 | 1.00 | 1.35 | 1.05 | 0.00 | +2.9 | core 3/5 |
 | 2026-10-14 | Zomblers | W | 2-0 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.85 | 1.58 | 1.00 | 1.34 | 0.95 | 1.34 | +13.8 | core 3/5 |
 | 2026-10-12 | regain | W | 2-1 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.83 | 1.58 | 1.00 | 1.32 | 1.02 | 0.00 | +41.3 | core 3/5 |
 | 2026-10-12 | Iowa Stormboar | W | 2-0 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.83 | 1.58 | 1.00 | 1.32 | 0.81 | 1.32 | +16.3 | core 3/5 |
 | 2026-10-11 | Chicken Coop | L | 0-2 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.83 | 1.58 | 1.00 | 1.31 | 0.00 | 0.00 | -61.4 | core 3/5 |
 | 2026-10-08 | Reign Above | W | 2-0 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.81 | 1.58 | 1.00 | 1.28 | 0.88 | 0.00 | +65.5 | core 3/5 |
-| 2026-10-08 | FarmVille | W | 1-0 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.81 | 1.58 | 1.00 | 1.28 | 1.28 | 0.00 | +32.3 | core 3/5 |
+| 2026-10-08 | FarmVille | W | 1-0 | ESL Challenger League Season 52 North America Cup 3 | B | hltv | 0.81 | 1.58 | 1.00 | 1.28 | 1.28 | 0.00 | +32.4 | core 3/5 |
 | 2026-10-07 | Without a Roof | L | 1-2 | CROSSFIRE Season 6 | B | hltv | 0.80 | 1.60 | 1.00 | 1.28 | 0.00 | 0.00 | -16.3 | core 3/5 |
 | 2026-10-07 | Axial | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.57 | 1.18 | +1.6 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-10-02 | Marsborne | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.76 | 1.56 | 1.00 | 1.20 | 0.00 | 0.00 | -15.5 | -jason, c3e1b3cd, corim, intrraa, learsi |
@@ -68,7 +68,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-10 | Aspyre | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.62 | 1.37 | 1.00 | 0.84 | 0.06 | 0.84 | +0.2 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-09-09 | babaG | L | 1-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.84 | 0.00 | 0.00 | -175.9 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-09-09 | Iowa Stormboar | L | 1-2 | VRS-tracked 2026-09 | A | vrs | 0.61 | 1.60 | 1.00 | 0.98 | 0.00 | 0.00 | -84.9 | core 3/5 |
-| 2026-09-07 | Skyline | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.60 | 1.37 | 1.00 | 0.82 | 0.31 | 0.82 | +0.1 | -jason, 1umar, corim, intrraa, learsi |
+| 2026-09-07 | AURA Esports | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.60 | 1.37 | 1.00 | 0.82 | 0.31 | 0.82 | +0.1 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-09-06 | Villainous | W | 2-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.60 | 1.60 | 1.00 | 0.95 | 0.95 | 0.00 | +0.6 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-09-06 | DETONATE | W | 2-1 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.60 | 1.60 | 1.00 | 0.95 | 0.95 | 0.95 | +42.9 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-09-06 | Desi Boyz | W | W/O | NSTLGA League S2 \| RD3 1-1 Games | B | faceit-tournament | 0.59 | 1.57 | 1.00 | 0.93 | 0.71 | 0.00 | +57.3 | -jason, 1umar, corim, intrraa, learsi |
@@ -79,13 +79,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-05 | Axial | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.93 | 0.45 | 0.00 | +0.3 | core 3/5 |
 | 2026-09-04 | Villainous | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.92 | 0.92 | 0.00 | +4.3 | core 3/5 |
 | 2026-09-03 | DETONATE | W | 2-0 | NSTLGA League S2 \| Stage 1 Ruby Tiebreakers \| Group A | B | faceit-tournament | 0.57 | 1.58 | 1.00 | 0.91 | 0.91 | 0.00 | +54.9 | -jason, 1umar, corim, intrraa, learsi |
-| 2026-09-03 | Iowa Stormboar | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.57 | 1.60 | 1.00 | 0.91 | 0.00 | 0.00 | -149.7 | core 3/5 |
-| 2026-09-02 | DETONATE | W | 2-0 | NSTLGA League S2 \| Stage 1 Ruby Tiebreakers \| Group A | B | faceit-tournament | 0.57 | 1.58 | 1.00 | 0.89 | 0.89 | 0.00 | +10.1 | -jason, 1umar, c3e1b3cd, corim, intrraa |
+| 2026-09-03 | Iowa Stormboar | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.57 | 1.60 | 1.00 | 0.91 | 0.00 | 0.00 | -149.8 | core 3/5 |
+| 2026-09-02 | DETONATE | W | 2-0 | NSTLGA League S2 \| Stage 1 Ruby Tiebreakers \| Group A | B | faceit-tournament | 0.56 | 1.58 | 1.00 | 0.89 | 0.89 | 0.00 | +10.1 | -jason, 1umar, c3e1b3cd, corim, intrraa |
 | 2026-09-02 | New Legends | W | 2-1 | NSTLGA League S2 \| Stage 1 Ruby Tiebreakers \| Group A | B | faceit-tournament | 0.56 | 1.58 | 1.00 | 0.89 | 0.51 | 0.89 | +0.1 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-08-31 | Marsborne | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.55 | 1.60 | 1.00 | 0.88 | 0.00 | 0.00 | -65.8 | core 3/5 |
 | 2026-08-30 | Olympus | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.54 | 1.47 | 1.00 | 0.80 | 0.44 | 0.80 | +66.4 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-08-30 | Chicken Coop | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.87 | 0.67 | 0.87 | +111.7 | core 3/5 |
-| 2026-08-29 | EMPIRE | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.86 | 0.67 | 0.86 | +208.6 | core 3/5 |
+| 2026-08-29 | EMPIRE | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.86 | 0.67 | 0.86 | +208.7 | core 3/5 |
 | 2026-08-28 | Voca | L | 1-2 | VRS-tracked 2026-08 | A | vrs | 0.53 | 1.60 | 1.00 | 0.85 | 0.00 | 0.00 | -1.0 | core 3/5 |
 | 2026-08-27 | Conscious Gaming | L | W/O | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.52 | 1.46 | 1.00 | 0.76 | 0.00 | 0.00 | -145.6 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-08-26 | Marsborne | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.00 | 0.00 | -8.9 | -jason, 1umar, corim, intrraa, learsi |
@@ -95,7 +95,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-24 | LAG Gaming | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.50 | 1.47 | 1.00 | 0.74 | 0.00 | 0.00 | -90.9 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-08-23 | FlockMunchers | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.50 | 1.46 | 1.00 | 0.72 | 0.08 | 0.72 | +0.0 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-08-20 | North Forge | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.70 | 0.19 | 0.70 | +0.0 | -jason, 1umar, corim, intrraa, learsi |
-| 2026-08-20 | Without a Roof | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.69 | 0.66 | 0.69 | +139.9 | -jason, 1umar, corim, intrraa, learsi |
+| 2026-08-20 | Without a Roof | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.48 | 1.46 | 1.00 | 0.69 | 0.66 | 0.69 | +140.0 | -jason, 1umar, corim, intrraa, learsi |
 | 2026-08-17 | SportsBetExpert | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.47 | 1.00 | 0.67 | 0.00 | 0.00 | -124.4 | -jason, 1umar, intrraa, learsi, sacrificeee |
 | 2026-08-15 | regain | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.47 | 1.00 | 0.65 | 0.50 | 0.65 | +176.7 | -jason, 1umar, intrraa, learsi, sacrificeee |
 | 2026-08-13 | Holly Molly | W | 1-0 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.46 | 1.00 | 0.63 | 0.18 | 0.63 | +0.4 | -jason, 1umar, intrraa, learsi, sacrificeee |
@@ -107,7 +107,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-07 | raisedbypixels | W | 2-0 | VRS-tracked 2026-07 | A | vrs | 0.18 | 1.60 | 1.00 | 0.29 | 0.01 | 0.29 | +18.0 | core 3/5 |
 | 2026-07-03 | Club 333 | L | 1-2 | VRS-tracked 2026-07 | A | vrs | 0.16 | 1.60 | 1.00 | 0.25 | 0.00 | 0.00 | -156.0 | core 3/5 |
 | 2026-06-30 | Wanted Goons | W | 2-1 | VRS-tracked 2026-06 | A | vrs | 0.14 | 1.58 | 1.00 | 0.22 | 0.21 | 0.00 | +252.4 | core 3/5 |
-| 2026-06-20 | Chicken Coop | L | 1-2 | VRS-tracked 2026-06 | A | vrs | 0.07 | 1.58 | 1.00 | 0.11 | 0.00 | 0.00 | -189.9 | core 3/5 |
+| 2026-06-20 | Chicken Coop | L | 1-2 | VRS-tracked 2026-06 | A | vrs | 0.07 | 1.58 | 1.00 | 0.11 | 0.00 | 0.00 | -190.0 | core 3/5 |
 | 2026-06-19 | Brahmas | W | 2-0 | VRS-tracked 2026-06 | A | vrs | 0.06 | 1.58 | 1.00 | 0.10 | 0.02 | 0.00 | +34.5 | core 3/5 |
 | 2026-06-13 | Iowa Stormboar | L | 1-2 | VRS-tracked 2026-06 | A | vrs | 0.02 | 1.58 | 1.00 | 0.04 | 0.00 | 0.00 | -244.5 | core 3/5 |
 | 2026-06-12 | Marsborne | L | 0-2 | VRS-tracked 2026-06 | A | vrs | 0.02 | 1.58 | 1.00 | 0.03 | 0.00 | 0.00 | -238.5 | core 3/5 |

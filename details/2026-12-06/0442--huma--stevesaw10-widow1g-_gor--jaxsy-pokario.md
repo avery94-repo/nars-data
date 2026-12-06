@@ -3,11 +3,11 @@ Team Name: HUMA
 Roster: SteveSaw10, WIDOW1g, _GOR-, JaXsy, Pokario
 NARS Rank: 442 of 444
 
-Final Rating: 626.6
+Final Rating: 626.5
 Seeded Start: 1187.9
-H2H Adjustment: -561.3
+H2H Adjustment: -561.4 (capped at +-300, raw -561.3)
 
-Final Rating (626.6) = Seeded Start (1187.9) + H2H Adjustment (-561.3)
+Final Rating (626.5) = Seeded Start (1187.9) + H2H Adjustment (-561.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

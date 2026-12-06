@@ -3,15 +3,15 @@ Team Name: THE GUILD
 Roster: PeePeePooPoo, Kats, _Hiki_, yourlimiter, suityan
 NARS Rank: 336 of 444
 
-Final Rating: 1107.2
-Seeded Start: 1274.7
+Final Rating: 1107.1
+Seeded Start: 1274.6
 H2H Adjustment: -167.5
 
-Final Rating (1107.2) = Seeded Start (1274.7) + H2H Adjustment (-167.5)
+Final Rating (1107.1) = Seeded Start (1274.6) + H2H Adjustment (-167.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.125 x 1400 = 1274.7
+                = 1100 + 0.125 x 1400 = 1274.6
 
 seed_factor 0.125 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.031) + 0.25 x Opponent Network (0.367)
 
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | 1NT | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -46.4 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |
 | 2026-11-13 | DadDick Esports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -77.9 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |
 | 2026-11-06 | Midwest Farmers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -96.6 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |
-| 2026-11-04 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.10 | 1.04 | +126.6 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |
+| 2026-11-04 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.10 | 1.04 | +126.7 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |
 | 2026-10-30 | Shadow Wizard Money Gang | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -15.3 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |
 | 2026-10-29 | Torii | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -5.2 | BushDid4-20, J3llyz, Kats, suityan, yourlimiter |
 | 2026-10-28 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.07 | 0.99 | +5.2 | BushDid4-20, J3llyz, Kats, PeePeePooPoo, yourlimiter |

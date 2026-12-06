@@ -37,19 +37,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-08 | DESPAIR | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.60 | 1.09 | 1.00 | 0.66 | 0.00 | 0.00 | -61.0 | TOY-, brinbran, h0NEYz, pr-, thraz |
 | 2026-09-06 | Aers Money Crew | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.59 | 1.09 | 1.00 | 0.64 | 0.06 | 0.64 | +60.8 | NOTNICK-, TOY-, You-A-QT, brinbran, pr- |
 | 2026-09-04 | Viral Pro | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.58 | 1.09 | 1.00 | 0.63 | 0.00 | 0.00 | -0.5 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
-| 2026-09-02 | Skyline | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.23 | 0.61 | +111.2 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
+| 2026-09-02 | AURA Esports | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.23 | 0.61 | +111.2 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-08-28 | Sassy Sunshines | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.53 | 1.08 | 1.00 | 0.58 | 0.00 | 0.00 | -101.3 | Donut, TOY-, You-A-QT, h0NEYz, pr- |
 | 2026-08-21 | DESPAIR | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.08 | 1.00 | 0.52 | 0.00 | 0.00 | -135.8 | Donut, TOY-, You-A-QT, h0NEYz, squirb |
 | 2026-08-19 | Viral Pro | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.08 | 1.00 | 0.51 | 0.00 | 0.00 | -24.7 | Donut, TOY-, You-A-QT, brinbran, h0NEYz |
-| 2026-08-14 | OnlyFans | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -253.7 | Donut, TOY-, You-A-QT, brinbran, h0NEYz |
+| 2026-08-14 | OnlyFans | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.08 | 1.00 | 0.47 | 0.00 | 0.00 | -253.8 | Donut, TOY-, You-A-QT, brinbran, h0NEYz |
 | 2026-08-12 | ALL IN | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.08 | 1.00 | 0.46 | 0.01 | 0.46 | +17.2 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
-| 2026-08-07 | Skyline | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.16 | 0.00 | +202.2 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
+| 2026-08-07 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.08 | 1.00 | 0.42 | 0.16 | 0.00 | +202.2 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-08-05 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.08 | 1.00 | 0.41 | 0.00 | 0.00 | -272.6 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-07-31 | Saviors United | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.08 | 1.00 | 0.37 | 0.02 | 0.37 | +125.1 | TOY-, You-A-QT, brinbran, h0NEYz, pr-, thraz |
 | 2026-07-29 | F1lthy Puggers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.08 | 1.00 | 0.36 | 0.02 | 0.36 | +156.7 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-07-24 | YHTR | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.08 | 1.00 | 0.32 | 0.06 | 0.32 | +230.9 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-07-22 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.08 | 1.00 | 0.31 | 0.00 | 0.00 | -220.0 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-07-17 | Diamond Mental | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.08 | 1.00 | 0.27 | 0.01 | 0.27 | +41.3 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
-| 2026-07-15 | Evil Space Wizards | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.01 | 0.26 | +137.1 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
+| 2026-07-15 | Evil Space Wizards | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.08 | 1.00 | 0.26 | 0.01 | 0.26 | +137.2 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

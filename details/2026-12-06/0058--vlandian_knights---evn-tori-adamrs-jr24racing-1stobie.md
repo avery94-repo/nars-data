@@ -41,13 +41,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-17 | drunk cigs dont count | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.66 | 1.04 | 1.00 | 0.69 | 0.00 | 0.00 | -77.1 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 | 2026-09-15 | crazy minecraft hangover | W | 2-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.65 | 1.04 | 1.00 | 0.68 | 0.08 | 0.68 | +15.7 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 | 2026-09-09 | DETONATE | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.61 | 1.37 | 1.00 | 0.84 | 0.00 | 0.00 | -1.7 | -evN, 1stobie, AdamRS, Tori, jr24racing |
-| 2026-09-08 | The Kerbins | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.60 | 1.04 | 1.00 | 0.63 | 0.00 | 0.00 | -233.5 | -evN, 1stobie, AdamRS, Tori, jr24racing |
+| 2026-09-08 | The Kerbins | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.60 | 1.04 | 1.00 | 0.63 | 0.00 | 0.00 | -233.6 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 | 2026-09-05 | Cortex Jellies | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.61 | 0.07 | 0.61 | +8.0 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 | 2026-09-04 | pnks pretty princesses | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.60 | 0.02 | 0.60 | +1.3 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 | 2026-09-02 | 5_gamers_wrong_game | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.56 | 1.04 | 1.00 | 0.59 | 0.02 | 0.59 | +0.3 | -evN, 1stobie, AdamRS, Tori, jr24racing |
-| 2026-09-01 | Conscious Gaming | W | 2-1 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.76 | 0.09 | 0.76 | +245.3 | -evN, 1stobie, AdamRS, Tori, jr24racing |
-| 2026-08-02 | Tacos Tiramisu and Lies | W | 2-1 | SoFlo Slam 2 | C | faceit-tournament | 0.36 | 1.19 | 1.00 | 0.43 | 0.06 | 0.43 | +178.1 | -evN, 1stobie, AdamRS, Tori, jr24racing |
-| 2026-08-01 | NuTorious | L | 0-2 | SoFlo Slam 2 | C | faceit-tournament | 0.36 | 1.19 | 1.00 | 0.42 | 0.00 | 0.00 | -89.4 | -evN, 1stobie, AdamRS, Tori, jr24racing |
+| 2026-09-01 | Conscious Gaming | W | 2-1 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.76 | 0.09 | 0.76 | +245.4 | -evN, 1stobie, AdamRS, Tori, jr24racing |
+| 2026-08-02 | Tacos Tiramisu and Lies | W | 2-1 | SoFlo Slam 2 | C | faceit-tournament | 0.36 | 1.19 | 1.00 | 0.43 | 0.06 | 0.43 | +178.2 | -evN, 1stobie, AdamRS, Tori, jr24racing |
+| 2026-08-01 | NuTorious | L | 0-2 | SoFlo Slam 2 | C | faceit-tournament | 0.36 | 1.19 | 1.00 | 0.42 | 0.00 | 0.00 | -89.5 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 | 2026-08-01 | Team Astryx | W | 2-0 | SoFlo Slam 2 | C | faceit-tournament | 0.36 | 1.19 | 1.00 | 0.42 | 0.02 | 0.42 | +196.2 | -evN, 1stobie, AdamRS, Tori, jr24racing |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

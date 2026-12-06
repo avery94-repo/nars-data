@@ -3,11 +3,11 @@ Team Name: FourStrokeGang
 Roster: fatazoid, ratballgary, Sucklover87, JOHNR, rrexof
 NARS Rank: 401 of 444
 
-Final Rating: 936.1
+Final Rating: 936.0
 Seeded Start: 1220.0
-H2H Adjustment: -283.9
+H2H Adjustment: -284.0
 
-Final Rating (936.1) = Seeded Start (1220.0) + H2H Adjustment (-283.9)
+Final Rating (936.0) = Seeded Start (1220.0) + H2H Adjustment (-284.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -36,8 +36,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-16 | OPOZIT | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-08 | Transcended | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.85 | 0.00 | 0.00 | -2.1 | Beercules, CS2Blue, Culture, Panik__cs, el-maestro- |
 | 2026-10-07 | Swole Patrol | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.00 | 0.00 | -0.1 | Beercules, CS2Blue, Culture, Panik__cs, el-maestro- |
-| 2026-08-26 | GOMI dot CLUB | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +95.3 | CS2Blue, Panik__cs, el-maestro-, ratballgary, rrexof |
-| 2026-08-21 | Team Deathgrip | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -162.2 | Culture, Panik__cs, el-maestro-, ratballgary, rrexof |
+| 2026-08-26 | GOMI dot CLUB | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +95.4 | CS2Blue, Panik__cs, el-maestro-, ratballgary, rrexof |
+| 2026-08-21 | Team Deathgrip | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -162.3 | Culture, Panik__cs, el-maestro-, ratballgary, rrexof |
 | 2026-08-19 | 37U Passion | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.01 | 0.47 | +79.8 | Culture, Panik__cs, el-maestro-, ratballgary, rrexof |
 | 2026-08-14 | Team TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.05 | 0.44 | +261.1 | Beercules, CS2Blue, el-maestro-, ratballgary, rrexof |
 | 2026-08-12 | GoopT | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -34.7 | Beercules, CS2Blue, el-maestro-, ratballgary, rrexof |

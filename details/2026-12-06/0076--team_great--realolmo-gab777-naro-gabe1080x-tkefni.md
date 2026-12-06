@@ -32,7 +32,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | Bad Jawn | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.09 | 0.99 | +71.4 | Gab777, RealOlmO, Yonji, gabe1080x, vonix |
 | 2026-10-16 | O Fire | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -194.1 | -jayy-, Gab777, RealOlmO, gabe1080x, vonix |
 | 2026-10-14 | Fire Nation | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.11 | 0.89 | +187.9 | Gab777, RealOlmO, Yonji, gabe1080x, vonix |
-| 2026-10-09 | innerFire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +60.4 | Gab777, RealOlmO, Yonji, gabe1080x, vonix |
+| 2026-10-09 | innerFire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +60.3 | Gab777, RealOlmO, Yonji, gabe1080x, vonix |
 | 2026-10-09 | Kodaks Lettuce | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.05 | 1.00 | 0.85 | 0.06 | 0.85 | +117.5 | Gab777, RealOlmO, Yonji, gabe1080x, vonix |
 | 2026-09-15 | PBP | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.65 | 1.06 | 1.00 | 0.69 | 0.00 | 0.00 | -139.6 | Gab777, NaRo, RealOlmO, TKEFNI, gabe1080x |
 | 2026-09-08 | babaG | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.60 | 1.06 | 1.00 | 0.64 | 0.00 | 0.00 | -21.3 | Gab777, NaRo, RealOlmO, TKEFNI, gabe1080x |

@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-16 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.46 | 1.00 | 1.00 | 0.46 | 0.00 | 0.00 | -31.1 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
 | 2026-08-14 | RunTheDamnBall | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.04 | 0.44 | +38.4 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
 | 2026-08-12 | DUMBO | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -116.6 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
-| 2026-08-07 | Sound of Arthritis | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -111.0 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
+| 2026-08-07 | Sound of Arthritis | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -111.1 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
 | 2026-07-31 | TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.01 | 0.35 | +225.7 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
 | 2026-07-29 | MadaNASCAR | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -122.3 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |
 | 2026-07-24 | Qup Mana | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.01 | 0.30 | +323.3 | ClutchBunny, Drawde, capital2876, hibiquack, tyler_ |

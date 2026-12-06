@@ -3,11 +3,11 @@ Team Name: No Future Lifes Over
 Roster: Polkan, THADCATSLE, fdoud, Taysak, Katashi01
 NARS Rank: 179 of 444
 
-Final Rating: 1502.1
+Final Rating: 1502.0
 Seeded Start: 1441.3
-H2H Adjustment: +60.8
+H2H Adjustment: +60.7
 
-Final Rating (1502.1) = Seeded Start (1441.3) + H2H Adjustment (+60.8)
+Final Rating (1502.0) = Seeded Start (1441.3) + H2H Adjustment (+60.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-06 | VOID ALUNE | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -54.7 | 23k, Polkan, Taysak, The_Zucc, fdoud |
 | 2026-10-30 | Binky | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.10 | 1.01 | +64.9 | 23k, Katashi01, Polkan, Taysak, The_Zucc |
 | 2026-10-28 | Midwest Farmers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.09 | 0.99 | +15.7 | 23k, Polkan, Taysak, The_Zucc, fdoud |
-| 2026-10-27 | 5Frag Gaming | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.93 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -109.4 | 23k, Polkan, Taysak, The_Zucc, fdoud |
+| 2026-10-27 | 5Frag Gaming | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.93 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -109.5 | 23k, Polkan, Taysak, The_Zucc, fdoud |
 | 2026-10-21 | Kings Gambit | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.00 | 0.00 | -193.5 | 23k, Polkan, THADCATSLE, Taysak, fdoud |
 | 2026-10-16 | GeneticDiff | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -232.8 | 23k, Polkan, THADCATSLE, Taysak, fdoud |
 | 2026-10-09 | Epochal Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.11 | 0.86 | +0.0 | Polkan, THADCATSLE, Taysak, The_Zucc, fdoud |

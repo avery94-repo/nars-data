@@ -31,11 +31,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | Remnant | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.12 | 1.05 | +92.1 | DavyG, JCIV, Killerbean66, YRV, noostie |
 | 2026-11-13 | MONARCH | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -83.1 | -dP, DavyG, JCIV, Killerbean66, YRV |
 | 2026-11-11 | Team Deathgrip | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.07 | 1.05 | +8.8 | DavyG, JCIV, Killerbean66, YRV, noostie |
-| 2026-11-06 | Transcended | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +89.1 | DavyG, JCIV, Killerbean66, YRV, noostie |
+| 2026-11-06 | Transcended | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.13 | 1.05 | +89.2 | DavyG, JCIV, Killerbean66, YRV, noostie |
 | 2026-11-05 | Afterimage | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -57.5 | DavyG, JCIV, Killerbean66, YRV, noostie |
 | 2026-11-04 | The ESEA Clout Tokens | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -108.0 | -dP, DavyG, JCIV, YRV, noostie |
 | 2026-10-30 | CN Chill Boyz | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-28 | ASCEND | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -123.0 | DavyG, JCIV, Killerbean66, YRV, noostie |
+| 2026-10-28 | ASCEND | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -123.1 | DavyG, JCIV, Killerbean66, YRV, noostie |
 | 2026-10-21 | 55TH ST | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-16 | PBP | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-14 | barry pickers | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -127.6 | DavyG, JCIV, Killerbean66, YRV, noostie |

@@ -3,11 +3,11 @@ Team Name: Will of Dih
 Roster: LYSOLL17, Jianrui, renbeece, Meyer34, rockCS
 NARS Rank: 404 of 444
 
-Final Rating: 895.9
+Final Rating: 895.8
 Seeded Start: 1210.4
-H2H Adjustment: -314.5
+H2H Adjustment: -314.6
 
-Final Rating (895.9) = Seeded Start (1210.4) + H2H Adjustment (-314.5)
+Final Rating (895.8) = Seeded Start (1210.4) + H2H Adjustment (-314.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,12 +27,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-20 | EZ2025 | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.07 | 1.05 | +63.1 | Jianrui, Meyer34, ligmah, renbeece, rockCS |
 | 2026-11-19 | Dead Pixel | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -118.6 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
 | 2026-11-13 | Thrash | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
-| 2026-11-11 | OnThaGear | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -72.3 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
+| 2026-11-11 | OnThaGear | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -72.4 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
 | 2026-11-05 | DMA | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
-| 2026-11-04 | TELETUBEASTS | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
+| 2026-11-04 | TELETUBEASTS | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-04 | Samantha 4 | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -22.8 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
 | 2026-10-30 | ClanAgain | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.00 | 0.00 | -32.8 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
-| 2026-10-28 | The ESEA Clout Tokens | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -94.0 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
+| 2026-10-28 | The ESEA Clout Tokens | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.00 | 0.00 | -94.1 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
 | 2026-10-21 | Brobies | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.05 | 1.00 | 0.94 | 0.06 | 0.94 | +128.3 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
 | 2026-10-16 | drunk cigs dont count | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.86 | 1.05 | 1.00 | 0.90 | 0.00 | 0.00 | -14.9 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |
 | 2026-10-14 | Swole Patrol | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.05 | 1.00 | 0.89 | 0.00 | 0.00 | -0.2 | Jianrui, LYSOLL17, Meyer34, renbeece, rockCS |

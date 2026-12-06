@@ -30,7 +30,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-13 | Eightball | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -81.2 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
 | 2026-11-11 | innerFire | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.07 | 1.05 | +54.7 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
 | 2026-11-06 | After Peak | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.12 | 1.05 | +179.4 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
-| 2026-11-04 | Grandpa Berets | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -150.8 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
+| 2026-11-04 | Grandpa Berets | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.00 | 0.00 | -150.9 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
 | 2026-10-30 | Mace Lindu Ruff Rebound | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.05 | 1.00 | 1.00 | 0.07 | 1.00 | +103.6 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
 | 2026-10-29 | Sodium | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 1.00 | 0.00 | 0.00 | -122.8 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |
 | 2026-10-28 | MONARCH | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.05 | 1.00 | 0.99 | 0.07 | 0.99 | +146.8 | Chrjs0, HalterN, Jtearz, SWEARNGJONNY, yob |

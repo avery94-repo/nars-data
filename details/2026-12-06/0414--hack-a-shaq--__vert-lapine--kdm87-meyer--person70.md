@@ -3,11 +3,11 @@ Team Name: Hack-A-Shaq
 Roster: __Vert, LaPine-, kdm87, Meyer-, Person70
 NARS Rank: 414 of 444
 
-Final Rating: 832.8
+Final Rating: 832.7
 Seeded Start: 1162.7
-H2H Adjustment: -329.9
+H2H Adjustment: -330.0
 
-Final Rating (832.8) = Seeded Start (1162.7) + H2H Adjustment (-329.9)
+Final Rating (832.7) = Seeded Start (1162.7) + H2H Adjustment (-330.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,9 +27,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -43.0 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
 | 2026-08-26 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -111.0 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
 | 2026-08-21 | Kurrupted Mindz | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -156.0 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
-| 2026-08-19 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -128.7 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
+| 2026-08-19 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -128.8 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
 | 2026-08-14 | BONK | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -120.0 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
-| 2026-08-12 | No Leaders Please | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +272.5 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
+| 2026-08-12 | No Leaders Please | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +272.6 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
 | 2026-08-07 | Salsas Mazzin Crew | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -209.3 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
 | 2026-08-05 | Pro Lapse | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.01 | 0.42 | +92.5 | LaPine-, Meyer-, Person70, __Vert, kdm87 |
 | 2026-07-31 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.01 | 0.38 | +236.8 | LaPine-, Meyer-, Person70, __Vert, kdm87 |

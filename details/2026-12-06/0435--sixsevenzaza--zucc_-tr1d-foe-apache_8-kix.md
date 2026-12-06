@@ -5,7 +5,7 @@ NARS Rank: 435 of 444
 
 Final Rating: 703.2
 Seeded Start: 1124.0
-H2H Adjustment: -420.8 (capped at +-300, raw -420.7)
+H2H Adjustment: -420.8
 
 Final Rating (703.2) = Seeded Start (1124.0) + H2H Adjustment (-420.8)
 
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | Strafe | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -9.0 | HoodieMello, Qacha, Tr1d, foe, kix |
 | 2026-08-12 | NoPrac | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -7.3 | Apache_8, Tr1d, Zucc_, foe, kix |
 | 2026-08-07 | Shaq Diesel | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +107.5 | Apache_8, Tr1d, Zucc_, foe, kix |
-| 2026-08-05 | Muncle | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -145.5 | HoodieMello, Tr1d, Zucc_, foe, kix |
+| 2026-08-05 | Muncle | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -145.6 | HoodieMello, Tr1d, Zucc_, foe, kix |
 | 2026-07-31 | Big Kahuna Gaming | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -133.4 | HoodieMello, Tr1d, Zucc_, foe, kix |
 | 2026-07-29 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -21.4 | HoodieMello, Tr1d, Zucc_, foe, kix |
 | 2026-07-24 | Aetheris | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -122.4 | Chuwxe, Tr1d, Zucc_, foe, kix |

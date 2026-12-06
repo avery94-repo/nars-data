@@ -30,9 +30,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Les Ptis Jus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -11.0 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
 | 2026-08-19 | Salsas Mazzin Crew | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -17.4 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
 | 2026-08-16 | teamington | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.45 | 1.10 | 1.00 | 0.50 | 0.00 | 0.00 | -118.4 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
-| 2026-08-12 | enigma | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -237.7 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
-| 2026-08-07 | Resurgence | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.04 | 0.43 | +228.9 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
-| 2026-08-06 | Akatsuki | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.01 | 0.42 | +278.5 | -XSV-, FIREWOULF, FilthYDose, Vexximitty, humaN- |
+| 2026-08-12 | enigma | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -237.8 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
+| 2026-08-07 | Resurgence | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.04 | 0.43 | +229.0 | -XSV-, FIREWOULF, FilthYDose, Nathanx, humaN- |
+| 2026-08-06 | Akatsuki | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.01 | 0.42 | +278.6 | -XSV-, FIREWOULF, FilthYDose, Vexximitty, humaN- |
 | 2026-08-05 | Fortis Fortuna Adiuvat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -164.9 | -XSV-, FIREWOULF, FilthYDose, Vexximitty, humaN- |
 | 2026-07-29 | Bird Lickers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -323.8 | -XSV-, FIREWOULF, FilthYDose, Vexximitty, humaN- |
 | 2026-07-24 | UnitedStatesArmy Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.02 | 0.33 | +25.5 | -XSV-, FIREWOULF, FilthYDose, Vexximitty, humaN- |

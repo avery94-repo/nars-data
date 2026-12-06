@@ -13,7 +13,7 @@ Final Rating (1044.6) = Seeded Start (1292.6) + H2H Adjustment (-248.0)
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.138 x 1400 = 1292.6
 
-seed_factor 0.138 = 0.25 x Tier Exposure (0.075) + 0.50 x Quality Wins (0.027) + 0.25 x Opponent Network (0.423)
+seed_factor 0.138 = 0.25 x Tier Exposure (0.075) + 0.50 x Quality Wins (0.027) + 0.25 x Opponent Network (0.422)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-11-20 | de_throne | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -75.3 | Payru, SlikNinjaZ, Teo_-, being, duck0110 |
 | 2026-11-18 | muntos minions | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.08 | 1.05 | +135.3 | DestructoDog, SlikNinjaZ, Teo_-, being, duck0110 |
-| 2026-11-13 | DMA | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -110.1 | Payru, SlikNinjaZ, Teo_-, being, duck0110 |
+| 2026-11-13 | DMA | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.00 | 0.00 | -110.2 | Payru, SlikNinjaZ, Teo_-, being, duck0110 |
 | 2026-11-11 | Knight Owls | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.05 | 1.00 | 1.05 | 0.07 | 1.05 | +6.9 | Payru, SlikNinjaZ, Teo_-, being, duck0110 |
 | 2026-11-05 | monitor off | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.05 | 1.00 | 1.04 | 0.07 | 1.04 | +88.9 | Payru, SlikNinjaZ, Teo_-, being, duck0110 |
 | 2026-11-04 | EZ2025 | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.05 | 1.00 | 1.04 | 0.07 | 1.04 | +11.2 | Payru, SlikNinjaZ, Teo_-, being, duck0110 |

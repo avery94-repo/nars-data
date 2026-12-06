@@ -4,14 +4,14 @@ Roster: dieloooon, BeetlePiimp, RamxRanch, SuperButt, cawfee
 NARS Rank: 199 of 444
 
 Final Rating: 1442.9
-Seeded Start: 1215.5
-H2H Adjustment: +227.4
+Seeded Start: 1215.4
+H2H Adjustment: +227.5
 
-Final Rating (1442.9) = Seeded Start (1215.5) + H2H Adjustment (+227.4)
+Final Rating (1442.9) = Seeded Start (1215.4) + H2H Adjustment (+227.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.082 x 1400 = 1215.5
+                = 1100 + 0.082 x 1400 = 1215.4
 
 seed_factor 0.082 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.009) + 0.25 x Opponent Network (0.239)
 

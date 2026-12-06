@@ -4,14 +4,14 @@ Roster: BuellcR, merkn, 1Ellis, k2-, PLx2
 NARS Rank: 143 of 444
 
 Final Rating: 1578.5
-Seeded Start: 1409.7
-H2H Adjustment: +168.8
+Seeded Start: 1409.6
+H2H Adjustment: +168.9
 
-Final Rating (1578.5) = Seeded Start (1409.7) + H2H Adjustment (+168.8)
+Final Rating (1578.5) = Seeded Start (1409.6) + H2H Adjustment (+168.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.221 x 1400 = 1409.7
+                = 1100 + 0.221 x 1400 = 1409.6
 
 seed_factor 0.221 = 0.25 x Tier Exposure (0.140) + 0.50 x Quality Wins (0.114) + 0.25 x Opponent Network (0.517)
 

@@ -3,11 +3,11 @@ Team Name: Swole Patrol
 Roster: JASONR, fenom, Pol0, freakazoid, Cooper
 NARS Rank: 10 of 444
 
-Final Rating: 2298.4
+Final Rating: 2298.5
 Seeded Start: 1684.4
-H2H Adjustment: +614.0 (capped at +-300, raw +614.1)
+H2H Adjustment: +614.1
 
-Final Rating (2298.4) = Seeded Start (1684.4) + H2H Adjustment (+614.0)
+Final Rating (2298.5) = Seeded Start (1684.4) + H2H Adjustment (+614.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -44,7 +44,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | ItAintOverYet | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.10 | 0.84 | +0.1 | Cooper, JASONR, Pol0, Trucklover86, freakazoid |
 | 2026-10-07 | FourStrokeGang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.05 | 1.00 | 0.84 | 0.06 | 0.84 | +0.2 | Cooper, JASONR, Pol0, Trucklover86, freakazoid |
 | 2026-09-20 | Green Grove Retirement | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.68 | 1.06 | 1.00 | 0.73 | 0.09 | 0.73 | +72.2 | Cooper, JASONR, TTVRezSnowcs, ayjin, fenom |
-| 2026-09-12 | babaG | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.63 | 1.06 | 1.00 | 0.67 | 0.00 | 0.00 | -42.6 | Cooper, JASONR, Pol0, ayjin, fenom, freakazoid |
+| 2026-09-12 | babaG | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.63 | 1.06 | 1.00 | 0.67 | 0.00 | 0.00 | -42.7 | Cooper, JASONR, Pol0, ayjin, fenom, freakazoid |
 | 2026-09-10 | Green Grove Retirement | W | 2-1 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.62 | 1.06 | 1.00 | 0.66 | 0.08 | 0.00 | +65.2 | Cooper, JASONR, Pol0, ayjin, freakazoid |
 | 2026-09-08 | For Fun Gamers | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.60 | 1.06 | 1.00 | 0.64 | 0.02 | 0.64 | +49.8 | Cooper, JASONR, Pol0, ayjin, freakazoid |
 | 2026-09-06 | 55TH ST | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.59 | 1.06 | 1.00 | 0.63 | 0.05 | 0.63 | +44.3 | JASONR, Pol0, ayjin, fenom, freakazoid |
@@ -52,8 +52,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-29 | Knox Esports | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.54 | 1.33 | 1.00 | 0.71 | 0.04 | 0.71 | +0.8 | JASONR, Pol0, ayjin, d06b03e4, fenom |
 | 2026-08-27 | Fathom Gaming | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.52 | 1.33 | 1.00 | 0.70 | 0.26 | 0.70 | +202.5 | JASONR, Pol0, ayjin, fenom, freakazoid |
 | 2026-08-24 | Beyond Limits | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.50 | 1.33 | 1.00 | 0.67 | 0.00 | 0.00 | -24.6 | JASONR, Pol0, ayjin, fenom, freakazoid |
-| 2026-08-20 | SquadUp | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.63 | 0.09 | 0.63 | +182.3 | JASONR, Pol0, ayjin, fenom, freakazoid |
-| 2026-08-17 | Shimmer | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.33 | 1.00 | 0.61 | 0.00 | 0.00 | -110.5 | Cooper, JASONR, Pol0, fenom, freakazoid |
+| 2026-08-20 | SquadUp | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.33 | 1.00 | 0.63 | 0.09 | 0.63 | +182.4 | JASONR, Pol0, ayjin, fenom, freakazoid |
+| 2026-08-17 | Shimmer | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.33 | 1.00 | 0.61 | 0.00 | 0.00 | -110.6 | Cooper, JASONR, Pol0, fenom, freakazoid |
 | 2026-08-13 | Firstwave | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.33 | 1.00 | 0.57 | 0.10 | 0.57 | +247.8 | Cooper, JASONR, Pol0, fenom, freakazoid |
 | 2026-07-14 | The Clubhouse | L |  | Counter Strike 2 at 2026 Esports Nations Cup: United States of America | C | faceit-tournament | 0.24 | 1.37 | 1.00 | 0.32 | 0.00 | 0.00 | -406.7 | Cooper, JASONR, Pol0, fenom, freakazoid |
 

@@ -13,7 +13,7 @@ Final Rating (1173.3) = Seeded Start (1160.3) + H2H Adjustment (+13.0)
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.043 x 1400 = 1160.3
 
-seed_factor 0.043 = 0.25 x Tier Exposure (0.064) + 0.50 x Quality Wins (0.003) + 0.25 x Opponent Network (0.102)
+seed_factor 0.043 = 0.25 x Tier Exposure (0.064) + 0.50 x Quality Wins (0.003) + 0.25 x Opponent Network (0.101)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

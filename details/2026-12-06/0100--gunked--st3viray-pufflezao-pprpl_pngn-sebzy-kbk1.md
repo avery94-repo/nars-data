@@ -3,11 +3,11 @@ Team Name: gunked
 Roster: st3viray, Pufflezao, pprpl_pngn, sebzy, kbk1337
 NARS Rank: 100 of 444
 
-Final Rating: 1674.1
+Final Rating: 1674.2
 Seeded Start: 1237.8
-H2H Adjustment: +436.3
+H2H Adjustment: +436.4 (capped at +-300, raw +436.3)
 
-Final Rating (1674.1) = Seeded Start (1237.8) + H2H Adjustment (+436.3)
+Final Rating (1674.2) = Seeded Start (1237.8) + H2H Adjustment (+436.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -29,8 +29,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-23 | bye | W | W/O | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-16 | Over 30 | L | 1-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.66 | 1.00 | 1.00 | 0.66 | 0.00 | 0.00 | -119.2 | Pufflezao, kbk1337, pprpl_pngn, sebzy, st3viray |
 | 2026-09-11 | Beam Tinky | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.62 | 1.00 | 1.00 | 0.62 | 0.02 | 0.62 | +112.8 | Pufflezao, Rubix, kbk1337, sebzy, st3viray |
-| 2026-09-09 | BD Lamron | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.02 | 0.61 | +128.7 | Pufflezao, Rubix, kbk1337, sebzy, st3viray |
+| 2026-09-09 | BD Lamron | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.02 | 0.61 | +128.8 | Pufflezao, Rubix, kbk1337, sebzy, st3viray |
 | 2026-09-04 | The Old Folks | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.01 | 0.58 | +138.9 | Pufflezao, Rubix, kbk1337, pprpl_pngn, sebzy, st3viray |
-| 2026-09-02 | Escalate | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.57 | 1.00 | 1.00 | 0.57 | 0.01 | 0.57 | +143.7 | Pufflezao, kbk1337, pprpl_pngn, sebzy, st3viray |
+| 2026-09-02 | Escalate | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.01 | 0.56 | +143.8 | Pufflezao, kbk1337, pprpl_pngn, sebzy, st3viray |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

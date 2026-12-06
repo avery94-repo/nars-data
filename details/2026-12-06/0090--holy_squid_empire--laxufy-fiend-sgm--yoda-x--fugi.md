@@ -35,8 +35,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-10 | Xiaoma Gaming | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.48 | 1.00 | 1.48 | 0.00 | 0.00 | -43.2 | CdrClemens, FUGI, SGM-, bjor, breadstick |
 | 2026-10-29 | KODEX ESPORTS | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.39 | 0.00 | 0.00 | -95.0 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
 | 2026-10-28 | GRIT | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.48 | 1.00 | 1.38 | 0.13 | 1.38 | +62.1 | CdrClemens, FUGI, SGM-, bjor, yodA-X- |
-| 2026-10-22 | firesale | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.90 | 1.48 | 1.00 | 1.32 | 0.13 | 1.32 | +89.0 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
-| 2026-10-21 | Skyline | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.00 | 0.00 | -87.0 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
+| 2026-10-22 | firesale | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.90 | 1.48 | 1.00 | 1.32 | 0.13 | 1.32 | +89.1 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
+| 2026-10-21 | AURA Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.48 | 1.00 | 1.31 | 0.00 | 0.00 | -87.0 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
 | 2026-10-14 | Aspyre | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-08 | Pug Palace | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.19 | 0.00 | 0.00 | -192.4 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
 | 2026-10-07 | my life be like | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.48 | 1.00 | 1.18 | 0.00 | 0.00 | -90.2 | CdrClemens, FUGI, Greatness-, breadstick, yodA-X- |
@@ -47,7 +47,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Beyond Limits | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.53 | 1.47 | 1.00 | 0.78 | 0.00 | 0.00 | -35.8 | FUGI, Greatness-, SGM-, breadstick, yodA-X- |
 | 2026-08-26 | Endless Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.52 | 1.47 | 1.00 | 0.76 | 0.15 | 0.76 | +135.9 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
 | 2026-08-13 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.47 | 1.00 | 0.63 | 0.08 | 0.63 | +55.1 | CdrClemens, FUGI, SGM-, breadstick, yodA-X- |
-| 2026-07-17 | Diggers | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.47 | 1.00 | 0.37 | 0.06 | 0.37 | +310.6 | CdrClemens, FIEND, FUGI, SGM-, breadstick |
+| 2026-07-17 | Diggers | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.47 | 1.00 | 0.37 | 0.06 | 0.37 | +310.7 | CdrClemens, FIEND, FUGI, SGM-, breadstick |
 | 2026-06-10 | Omen Esports | L | 0-2 | S57 NA Advanced Central - Playoffs | A | faceit-league | 0.00 | 1.53 | 1.00 | 0.01 | 0.00 | 0.00 | -171.1 | FIEND, FUGI, Laxufy, SGM-, yodA-X- |
 
 _Snapshot 2026-12-06 | NARS v2 | CC BY-SA 4.0_

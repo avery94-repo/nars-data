@@ -5,7 +5,7 @@ NARS Rank: 2 of 444
 
 Final Rating: 2862.4
 Seeded Start: 2026.4
-H2H Adjustment: +836.0
+H2H Adjustment: +836.0 (capped at +-300, raw +836.1)
 
 Final Rating (2862.4) = Seeded Start (2026.4) + H2H Adjustment (+836.0)
 
@@ -38,7 +38,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-26 | Voca | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.72 | 1.60 | 1.00 | 1.16 | 0.91 | 0.00 | +37.8 | core 3/5 |
 | 2026-09-25 | BESTIA | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.72 | 1.60 | 1.00 | 1.15 | 1.71 | 0.00 | +9.0 | core 3/5 |
 | 2026-09-25 | DENDELE | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.72 | 1.60 | 1.00 | 1.15 | 0.00 | 0.00 | -65.9 | core 3/5 |
-| 2026-09-19 | 3DMAX | L | 1-2 | VRS-tracked 2026-09 | A | vrs | 0.68 | 1.60 | 1.00 | 1.08 | 0.00 | 0.00 | -56.1 | core 3/5 |
+| 2026-09-19 | 3DMAX | L | 1-2 | VRS-tracked 2026-09 | A | vrs | 0.68 | 1.60 | 1.00 | 1.08 | 0.00 | 0.00 | -56.2 | core 3/5 |
 | 2026-09-17 | B8 | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.66 | 1.60 | 1.00 | 1.06 | 0.00 | 0.00 | -72.7 | core 3/5 |
 | 2026-09-17 | GAMERLEGION | W |  | VRS-tracked 2026-09 | A | vrs | 0.66 | 1.60 | 1.00 | 1.06 | 1.59 | 0.00 | +75.7 | core 3/5 |
 | 2026-09-17 | LUMINOSITY | L |  | VRS-tracked 2026-09 | A | vrs | 0.66 | 1.60 | 1.00 | 1.06 | 0.00 | 0.00 | -58.8 | core 3/5 |
@@ -51,10 +51,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-11 | 6666 | W |  | VRS-tracked 2026-09 | A | vrs | 0.62 | 1.60 | 1.00 | 1.00 | 1.15 | 0.00 | +5.4 | core 3/5 |
 | 2026-08-30 | Aurora | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.54 | 1.60 | 1.00 | 0.87 | 0.00 | 0.00 | -74.8 | core 3/5 |
 | 2026-08-28 | FURIA | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.53 | 1.60 | 1.00 | 0.85 | 0.00 | 0.00 | -76.9 | core 3/5 |
-| 2026-08-26 | NATUS VINCERE | W |  | VRS-tracked 2026-08 | A | vrs | 0.52 | 1.60 | 1.00 | 0.83 | 1.24 | 0.00 | +414.8 | core 3/5 |
+| 2026-08-26 | NATUS VINCERE | W |  | VRS-tracked 2026-08 | A | vrs | 0.52 | 1.60 | 1.00 | 0.83 | 1.24 | 0.00 | +414.9 | core 3/5 |
 | 2026-08-13 | Aurora | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.43 | 1.60 | 1.00 | 0.69 | 0.00 | 0.00 | -28.4 | core 3/5 |
 | 2026-08-12 | G2 | L | 0-1 | VRS-tracked 2026-08 | A | vrs | 0.42 | 1.60 | 1.00 | 0.68 | 0.00 | 0.00 | -16.7 | core 3/5 |
-| 2026-07-21 | Ninjas in Pyjamas | L |  | VRS-tracked 2026-07 | A | vrs | 0.28 | 1.60 | 1.00 | 0.44 | 0.00 | 0.00 | -93.6 | core 3/5 |
+| 2026-07-21 | Ninjas in Pyjamas | L |  | VRS-tracked 2026-07 | A | vrs | 0.28 | 1.60 | 1.00 | 0.44 | 0.00 | 0.00 | -93.7 | core 3/5 |
 | 2026-07-11 | Voca | W | 2-0 | VRS-tracked 2026-07 | A | vrs | 0.21 | 1.60 | 1.00 | 0.34 | 0.26 | 0.34 | +231.3 | core 3/5 |
 | 2026-07-10 | LAG Gaming | W |  | VRS-tracked 2026-07 | A | vrs | 0.20 | 1.60 | 1.00 | 0.33 | 0.33 | 0.33 | +183.5 | core 3/5 |
 | 2026-07-09 | WINNERS | W | 2-0 | VRS-tracked 2026-07 | A | vrs | 0.20 | 1.60 | 1.00 | 0.32 | 0.24 | 0.00 | +340.6 | core 3/5 |

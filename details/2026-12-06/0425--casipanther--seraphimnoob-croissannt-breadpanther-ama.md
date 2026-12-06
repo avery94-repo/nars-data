@@ -3,11 +3,11 @@ Team Name: Casipanther
 Roster: Seraphimnoob, Croissannt, BreadPanther, Amat3rasucfa, PureWhite
 NARS Rank: 425 of 444
 
-Final Rating: 765.2
+Final Rating: 765.1
 Seeded Start: 1139.1
-H2H Adjustment: -373.9
+H2H Adjustment: -374.0 (capped at +-300, raw -373.9)
 
-Final Rating (765.2) = Seeded Start (1139.1) + H2H Adjustment (-373.9)
+Final Rating (765.1) = Seeded Start (1139.1) + H2H Adjustment (-374.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -33,8 +33,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Ubiquiti | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -141.2 | Amat3rasucfa, BreadPanther, Croissannt, PureWhite, Seraphimnoob |
 | 2026-08-14 | GoopT | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -48.1 | Amat3rasucfa, BreadPanther, PureWhite, SleepyNooby, _OIOI_ |
 | 2026-08-12 | Epochal Esports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -14.4 | Amat3rasucfa, BreadPanther, Croissannt, SleepyNooby, ZhuA1 |
-| 2026-08-07 | ItAintOverYet | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -144.5 | BreadPanther, Croissannt, PureWhite, ZhuA1, _OIOI_ |
-| 2026-08-05 | FourStrokeGang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +174.8 | BreadPanther, Croissannt, PureWhite, SleepyNooby, ZhuA1 |
+| 2026-08-07 | ItAintOverYet | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -144.6 | BreadPanther, Croissannt, PureWhite, ZhuA1, _OIOI_ |
+| 2026-08-05 | FourStrokeGang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +174.9 | BreadPanther, Croissannt, PureWhite, SleepyNooby, ZhuA1 |
 | 2026-07-31 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.00 | 0.00 | -53.0 | BreadPanther, Croissannt, PureWhite, SleepyNooby, ZhuA1 |
 | 2026-07-29 | 929 Arrival Gang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -43.4 | Amat3rasucfa, BreadPanther, Croissannt, PureWhite, ZhuA1 |
 | 2026-07-24 | Team Deathgrip | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -348.3 | Amat3rasucfa, BreadPanther, PureWhite, SleepyNooby, ZhuA1 |
