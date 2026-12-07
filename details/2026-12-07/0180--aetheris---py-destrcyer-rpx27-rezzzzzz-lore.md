@@ -1,0 +1,44 @@
+### Roster Details
+Team Name: Aetheris
+Roster: -py, Destrcyer, Rpx27, Rezzzzzz, lore
+NARS Rank: 180 of 453
+
+Final Rating: 1503.7
+Seeded Start: 1245.4
+H2H Adjustment: +258.3
+
+Final Rating (1503.7) = Seeded Start (1245.4) + H2H Adjustment (+258.3)
+
+#### Seeded Start
+Starting rating = 1100 + seed_factor x 1400
+                = 1100 + 0.104 x 1400 = 1245.4
+
+seed_factor 0.104 = 0.25 x Tier Exposure (0.049) + 0.50 x Quality Wins (0.029) + 0.25 x Opponent Network (0.307)
+
+- Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
+- Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
+- Opponent Network: distinct opponents beaten, age x event weighted
+
+#### Matches (16 qualifying)
+Per-match values are raw inputs before best-10 filtering and normalization. H2H +/- is the Glicko-2 rating change from that match (age-weighted only).
+
+| Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
+| :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
+| 2026-09-10 | JPG | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.00 | 0.00 | -75.0 | -py, Dane-_, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-09-08 | Team Auspex | W | 2-1 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.60 | 1.00 | 1.00 | 0.60 | 0.03 | 0.60 | +196.2 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-09-06 | DadDick Esports | W | 2-1 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.08 | 0.58 | +95.3 | -py, Dane-_, Destrcyer, HollowRin, Rezzzzzz, Rpx27 |
+| 2026-09-04 | It Doesnt Matter | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.57 | 1.00 | 1.00 | 0.57 | 0.05 | 0.57 | +31.8 | -py, Destrcyer, HollowRin, Rezzzzzz, Rpx27, lore |
+| 2026-08-28 | Flow Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.07 | 0.52 | +141.1 | -py, Destrcyer, HollowRin, Rezzzzzz, Rpx27 |
+| 2026-08-26 | monitor off | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.51 | 1.00 | 1.00 | 0.51 | 0.03 | 0.51 | +12.2 | -py, Destrcyer, Heylol, Rezzzzzz, Rpx27 |
+| 2026-08-21 | It Doesnt Matter | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.04 | 0.00 | +137.9 | -py, Destrcyer, HollowRin, Rezzzzzz, Rpx27 |
+| 2026-08-19 | NoPrac | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.46 | 1.00 | 1.00 | 0.46 | 0.00 | 0.00 | -36.1 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-08-14 | Benadryl Abusers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.43 | 1.00 | 1.00 | 0.43 | 0.00 | 0.00 | -142.1 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-08-12 | Knight Owls | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.03 | 0.42 | +1.1 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-08-07 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +19.6 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-07-31 | DadDick Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -323.5 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-07-28 | Thrash | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.32 | 1.00 | 1.00 | 0.32 | 0.02 | 0.32 | +28.1 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-07-24 | SixSevenZaZa | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.29 | 1.00 | 1.00 | 0.29 | 0.01 | 0.29 | +131.0 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-07-17 | Strafe | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.03 | 0.24 | +234.3 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+| 2026-07-15 | Big Fish | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.23 | 1.00 | 1.00 | 0.23 | 0.00 | 0.00 | -193.5 | -py, Destrcyer, Rezzzzzz, Rpx27, lore |
+
+_Snapshot 2026-12-07 | NARS v2 | CC BY-SA 4.0_
