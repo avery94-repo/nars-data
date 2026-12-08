@@ -1,5 +1,16 @@
 [
  {
+  "match_id": "hltv:2401009",
+  "date": "2026-12-08",
+  "competition": "ESL Challenger League Season 52 North America Cup 4",
+  "team_a": "Marsborne",
+  "team_b": "Without a Roof",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401005",
   "date": "2026-12-07",
   "competition": "ESL Challenger League Season 52 North America Cup 4",
@@ -62740,116 +62751,6 @@
   "team_b": "NuTorious",
   "winner": "a",
   "score": "",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "1-0b15bad5-7bcb-4683-816f-7fc1619c6b52",
-  "date": "2026-06-11",
-  "competition": "S57 NA Open9-10 Central - Playoffs A",
-  "team_a": "Festina Lente",
-  "team_b": "GG",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "C",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-2e50fc9b-123e-4687-b1bd-5ca5cf29ec55",
-  "date": "2026-06-11",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "EMPIRE",
-  "team_b": "Olympus",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-3d964c72-5405-4f7e-b51d-946f7fffb80e",
-  "date": "2026-06-11",
-  "competition": "S57 NA Open9-10 Central - Playoffs A",
-  "team_a": "dice",
-  "team_b": "BONK",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "C",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-9fcd9f93-a505-447f-9c95-caa0200eae44",
-  "date": "2026-06-11",
-  "competition": "S57 NA Intermediate Central - Playoffs A",
-  "team_a": "TenToesDown",
-  "team_b": "Nomadic Tactics",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-a92973ae-2234-405a-92bc-4c41cf062a4e",
-  "date": "2026-06-11",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "NuTorious",
-  "team_b": "unreal nightmare",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-bc04dac1-dc37-459d-9067-1d03682c48ce",
-  "date": "2026-06-11",
-  "competition": "S57 NA Intermediate Central - Playoffs A",
-  "team_a": "Absent Minded",
-  "team_b": "YHTR",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "vrs-2026-10-05-festina lente-2026-06-11-club 333-W",
-  "date": "2026-06-11",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Festina Lente",
-  "team_b": "Club 333",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-iowa stormboar-2026-06-11-detonate-L",
-  "date": "2026-06-11",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Iowa Stormboar",
-  "team_b": "DETONATE",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-marsborne-2026-06-11-nutorious-W",
-  "date": "2026-06-11",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Marsborne",
-  "team_b": "NuTorious",
-  "winner": "a",
-  "score": "",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-overtake sector-2026-06-11-wanted goons-W",
-  "date": "2026-06-11",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Overtake Sector",
-  "team_b": "Wanted Goons",
-  "winner": "a",
-  "score": "2-1",
   "tier": "A",
   "source": "vrs"
  }
