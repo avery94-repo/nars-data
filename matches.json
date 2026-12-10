@@ -1,5 +1,16 @@
 [
  {
+  "match_id": "hltv:2401012",
+  "date": "2026-12-10",
+  "competition": "ESL Challenger League Season 52 North America Cup 4",
+  "team_a": "Voca",
+  "team_b": "Marsborne",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401010",
   "date": "2026-12-09",
   "competition": "ESL Challenger League Season 52 North America Cup 4",
@@ -9,6 +20,182 @@
   "score": "1-2",
   "tier": "B",
   "source": "hltv"
+ },
+ {
+  "match_id": "1-1679e54f-c082-4201-abd0-bf73a756763b",
+  "date": "2026-12-08",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "Down To Frag",
+  "team_b": "DESPAIR",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-1949bd5b-0944-4ac3-addd-8d4e35c74886",
+  "date": "2026-12-08",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "mokey mokey",
+  "team_b": "The ESEA Clout Tokens",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-22560601-7d43-4c4f-869f-092caf5e0e66",
+  "date": "2026-12-08",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "WhiteBoyWinter",
+  "team_b": "Afterimage",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-37417c99-9ffe-4206-bb03-4ebf49a8cb4a",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "Clutch or Kirk",
+  "team_b": "Sofa Pineapple",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-3e84db25-9872-4330-8fde-3dc4fb87313c",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open9-10 East B - Playoffs",
+  "team_a": "F5 Esports",
+  "team_b": "NuTorious",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-5e57ab16-d157-412f-a379-24961d8ff6a3",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "Gambling and Young",
+  "team_b": "Lake of Ontario",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-6cb75e07-7d03-4ed2-932e-b695cc1420ec",
+  "date": "2026-12-08",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "teamington",
+  "team_b": "Spin da block",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-6fc224bb-7173-49c4-aa8d-21efeb54a114",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "BK-TAP",
+  "team_b": "Adrenaline Rush",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-7fd11a06-a077-4da5-8654-571a102e0055",
+  "date": "2026-12-08",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "fih hou",
+  "team_b": "Cream Team",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-a9dbd460-9cca-4e2a-b7c8-2632ea8e56c4",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "Midwest Maniacs",
+  "team_b": "Retirement Home",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-ba02b9fe-fbdf-4b1b-9e89-22058ee5b90f",
+  "date": "2026-12-08",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "WhalersOnDaMoon",
+  "team_b": "5Frag Gaming",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-c7864fef-8ef5-4cfe-bd9a-c551019c17f0",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "info getters",
+  "team_b": "Skywalk Esports",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-c8ff363f-0262-424b-9fc7-63e6ae2290d9",
+  "date": "2026-12-08",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "Lynnsanity",
+  "team_b": "enigma",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-cb50a8e7-6be8-4bb1-8717-ba5012869028",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "Allstr",
+  "team_b": "CGS",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-d02ca211-0689-4364-a4e8-8e585b948e8f",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "LotionDrnkrs23",
+  "team_b": "No Name Bandits",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-f041eda7-7fe3-4b87-8543-e1c1a8f4a4c8",
+  "date": "2026-12-08",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "La Pat Patrouille",
+  "team_b": "Zenith NA",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
  },
  {
   "match_id": "hltv:2401009",
@@ -62685,83 +62872,6 @@
   "team_b": "Iowa Stormboar",
   "winner": "a",
   "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "1-84ca6e96-6b7a-434d-ab08-3a7c71180652",
-  "date": "2026-06-13",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "LAG Gaming",
-  "team_b": "Olympus",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-9c8bbc9d-2009-4357-b3d7-7ac6d67a3464",
-  "date": "2026-06-13",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Wanted Goons",
-  "team_b": "NuTorious",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "vrs-2026-10-05-detonate-2026-06-13-wanted goons-W",
-  "date": "2026-06-13",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "DETONATE",
-  "team_b": "Wanted Goons",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-iowa stormboar-2026-06-13-detonate-W",
-  "date": "2026-06-13",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Iowa Stormboar",
-  "team_b": "DETONATE",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-iowa stormboar-2026-06-13-overtake sector-W",
-  "date": "2026-06-13",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Iowa Stormboar",
-  "team_b": "Overtake Sector",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-marsborne-2026-06-13-festina lente-W",
-  "date": "2026-06-13",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Marsborne",
-  "team_b": "Festina Lente",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-wanted goons-2026-06-13-olympus-L",
-  "date": "2026-06-13",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Wanted Goons",
-  "team_b": "Olympus",
-  "winner": "b",
-  "score": "0-2",
   "tier": "A",
   "source": "vrs"
  }
