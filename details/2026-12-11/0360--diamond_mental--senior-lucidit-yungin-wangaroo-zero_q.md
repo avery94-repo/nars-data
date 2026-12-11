@@ -1,0 +1,44 @@
+### Roster Details
+Team Name: Diamond Mental
+Roster: senior, LucidiT, Yungin, Wangaroo, ZerO_Q
+NARS Rank: 360 of 489
+
+Final Rating: 1128.0
+Seeded Start: 1195.5
+H2H Adjustment: -67.5
+
+Final Rating (1128.0) = Seeded Start (1195.5) + H2H Adjustment (-67.5)
+
+#### Seeded Start
+Starting rating = 1100 + seed_factor x 1400
+                = 1100 + 0.068 x 1400 = 1195.5
+
+seed_factor 0.068 = 0.25 x Tier Exposure (0.051) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.198)
+
+- Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
+- Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
+- Opponent Network: distinct opponents beaten, age x event weighted
+
+#### Matches (16 qualifying)
+Per-match values are raw inputs before best-10 filtering and normalization. H2H +/- is the Glicko-2 rating change from that match (age-weighted only).
+
+| Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
+| :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
+| 2026-09-06 | Over Your Head | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.09 | 1.00 | 0.61 | 0.00 | 0.00 | -2.5 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-09-02 | The Skins | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.53 | 1.09 | 1.00 | 0.58 | 0.00 | 0.00 | -67.8 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-08-28 | DESPAIR | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.50 | 1.09 | 1.00 | 0.54 | 0.00 | 0.00 | -12.3 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-08-26 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.09 | 1.00 | 0.53 | 0.00 | 0.00 | -98.4 | LucidiT, Wangaroo, ZerO_Q, adrjac, senior |
+| 2026-08-21 | Entertainment Cheese | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.45 | 1.09 | 1.00 | 0.49 | 0.09 | 0.49 | +94.3 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-08-19 | NADIYA | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.09 | 1.00 | 0.47 | 0.01 | 0.47 | +97.2 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-08-14 | Friendly Fire | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.40 | 1.09 | 1.00 | 0.44 | 0.01 | 0.44 | +103.2 | LucidiT, Wangaroo, Yungin, adrjac, senior |
+| 2026-08-12 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.42 | 0.01 | 0.42 | +42.9 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-08-07 | Aers Money Crew | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.36 | 1.09 | 1.00 | 0.39 | 0.04 | 0.39 | +31.5 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-08-05 | 5Frag Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.37 | 0.00 | 0.00 | -209.1 | Wangaroo, Yungin, ZerO_Q, adrjac, senior |
+| 2026-07-31 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.31 | 1.09 | 1.00 | 0.34 | 0.01 | 0.34 | +147.4 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-07-29 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.00 | 0.00 | -15.2 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-07-24 | Top One Percent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.26 | 1.09 | 1.00 | 0.29 | 0.00 | 0.00 | -234.8 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+| 2026-07-22 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.01 | 0.27 | +150.8 | LucidiT, Wangaroo, ZerO_Q, adrjac, senior |
+| 2026-07-17 | Shaboing Boing Bandits | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.22 | 1.09 | 1.00 | 0.24 | 0.00 | 0.00 | -39.9 | LucidiT, Wangaroo, Yungin, adrjac, senior |
+| 2026-07-15 | Viral Pro | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.00 | 0.00 | -54.8 | LucidiT, Wangaroo, Yungin, ZerO_Q, senior |
+
+_Snapshot 2026-12-11 | NARS v2 | CC BY-SA 4.0_

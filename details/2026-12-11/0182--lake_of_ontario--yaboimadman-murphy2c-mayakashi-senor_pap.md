@@ -1,17 +1,17 @@
 ### Roster Details
 Team Name: Lake of Ontario
 Roster: YaBoiMadman, Murphy2C, Mayakashi, Senor_papas, SexHaver13
-NARS Rank: 182 of 484
+NARS Rank: 182 of 489
 
-Final Rating: 1521.9
-Seeded Start: 1223.6
-H2H Adjustment: +298.3
+Final Rating: 1524.0
+Seeded Start: 1223.7
+H2H Adjustment: +300.3 (capped at +-300, raw +300.2)
 
-Final Rating (1521.9) = Seeded Start (1223.6) + H2H Adjustment (+298.3)
+Final Rating (1524.0) = Seeded Start (1223.7) + H2H Adjustment (+300.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.088 x 1400 = 1223.6
+                = 1100 + 0.088 x 1400 = 1223.7
 
 seed_factor 0.088 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.281)
 
@@ -24,10 +24,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-12-08 | Gambling and Young | L | 0-2 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -92.6 | Mayakashi, Murphy2C, Senor_papas, SexHaver13, YaBoiMadman, _Tweekz_ |
+| 2026-12-08 | Gambling and Young | L | 0-2 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -90.6 | Mayakashi, Murphy2C, Senor_papas, SexHaver13, YaBoiMadman, _Tweekz_ |
 | 2026-12-05 | UNTITLED | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.04 | 1.00 | +114.8 | Mayakashi, Senor_papas, SexHaver13, YaBoiMadman, _Tweekz_ |
 | 2026-12-03 | cest ou unknown | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.04 | 1.00 | +104.5 | Domcaii, Mayakashi, Senor_papas, YaBoiMadman, _Tweekz_ |
 | 2026-12-01 | She Took The Kids | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.04 | 1.00 | +116.7 | Mayakashi, Senor_papas, SexHaver13, YaBoiMadman, _Tweekz_ |
-| 2026-11-29 | Penguinis | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +55.0 | Mayakashi, Senor_papas, SexHaver13, YaBoiMadman, _Tweekz_ |
+| 2026-11-29 | Penguinis | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +54.9 | Mayakashi, Senor_papas, SexHaver13, YaBoiMadman, _Tweekz_ |
 
 _Snapshot 2026-12-11 | NARS v2 | CC BY-SA 4.0_
