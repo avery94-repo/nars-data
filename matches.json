@@ -1,5 +1,27 @@
 [
  {
+  "match_id": "hltv:2401013",
+  "date": "2026-12-11",
+  "competition": "ESL Challenger League Season 52 North America Cup 4",
+  "team_a": "LAG Gaming",
+  "team_b": "Voca",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401160",
+  "date": "2026-12-11",
+  "competition": "CROSSFIRE Season 7",
+  "team_a": "Marsborne",
+  "team_b": "DETONATE",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401012",
   "date": "2026-12-10",
   "competition": "ESL Challenger League Season 52 North America Cup 4",
@@ -9,6 +31,138 @@
   "score": "2-0",
   "tier": "B",
   "source": "hltv"
+ },
+ {
+  "match_id": "1-07bebe86-2789-45d3-b204-4b1fcd76e392",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "keep talking",
+  "team_b": "Alcyone reborn",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-18d039d7-3648-4afa-8d49-c21c4a6b52ec",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "Salmon Kings",
+  "team_b": "Bunzsteezy Island",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-4308680c-a747-46f3-8538-8785eb55c5d7",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East A - Playoffs",
+  "team_a": "LES VIEUX GARCONS",
+  "team_b": "Junior Varsity Esports",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-6d65c80f-0aa7-404e-a552-2e4fdc9798a9",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East B - Playoffs",
+  "team_a": "Regain Academy",
+  "team_b": "put a shirt on",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-7971fbf0-fb6a-45aa-a6ba-f248d19013e7",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East A - Playoffs",
+  "team_a": "The Goopinators",
+  "team_b": "Bobibob",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-7d71b937-fc2c-4d2b-8705-4fcbab1b8256",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "White Noise",
+  "team_b": "Squeegee",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-82cf694e-3ac6-4e4a-9083-461b17a230c1",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East A - Playoffs",
+  "team_a": "DankerMemerson",
+  "team_b": "Alagon",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-9b4a58fe-7f67-46f1-826a-1f097ee34b71",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "2THRiLL",
+  "team_b": "undisputed",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-aeabf21f-870e-404e-8041-3832d19de43d",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East B - Playoffs",
+  "team_a": "AMG",
+  "team_b": "Gentlemen",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-c6e481e6-9ba2-4588-921c-dbab73d6afcf",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East B - Playoffs",
+  "team_a": "Paradox",
+  "team_b": "Sultans of Swing",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-ce689fc5-59ec-4cae-ad86-1a40f6db0f24",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East B - Playoffs",
+  "team_a": "HiveMind",
+  "team_b": "GoofyGooberGaming",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-fa1a84cc-8946-4364-bd52-708535d34279",
+  "date": "2026-12-09",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "CNCS Last Hope",
+  "team_b": "Not My IGL2",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
  },
  {
   "match_id": "hltv:2401010",
@@ -1712,6 +1866,17 @@
   "team_b": "Courage",
   "winner": "b",
   "score": "1-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-216fec42-cecc-4ba2-b9ce-996bdab4c106",
+  "date": "2026-12-03",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "Made In America",
+  "team_b": "Bunzsteezy Island",
+  "winner": "a",
+  "score": "2-0",
   "tier": "C",
   "source": "faceit-league"
  },
@@ -3828,6 +3993,17 @@
   "source": "faceit-league"
  },
  {
+  "match_id": "1-cacb7828-c51e-4308-ae00-6115a3e522e8",
+  "date": "2026-12-01",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "For Nothing",
+  "team_b": "Bunzsteezy Island",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
   "match_id": "1-caea16e2-c08b-4c6d-b8b4-2b42b2b33936",
   "date": "2026-12-01",
   "competition": "S59 NA Open1-8 Central - Playoffs",
@@ -5342,6 +5518,17 @@
   "team_b": "Angel Investors",
   "winner": "b",
   "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-69cb0c29-eaef-4631-bf06-715b503fa8c4",
+  "date": "2026-11-29",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "Bunzsteezy Island",
+  "team_b": "No Dweebs Allowed",
+  "winner": "a",
+  "score": "1-0",
   "tier": "C",
   "source": "faceit-league"
  },
@@ -62819,60 +63006,5 @@
   "score": "2-1",
   "tier": "C",
   "source": "faceit-league"
- },
- {
-  "match_id": "1-b4fea701-7921-4573-b515-549a3102be56",
-  "date": "2026-06-14",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Wanted Goons",
-  "team_b": "Olympus",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-c14d32ef-db11-4e40-ae9c-aa5efd0a026e",
-  "date": "2026-06-14",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Xiaoma Gaming",
-  "team_b": "Omen Esports",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "vrs-2026-10-05-club 333-2026-06-14-olympus-W",
-  "date": "2026-06-14",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Club 333",
-  "team_b": "Olympus",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-iowa stormboar-2026-06-14-festina lente-W",
-  "date": "2026-06-14",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Iowa Stormboar",
-  "team_b": "Festina Lente",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-marsborne-2026-06-14-iowa stormboar-W",
-  "date": "2026-06-14",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Marsborne",
-  "team_b": "Iowa Stormboar",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
  }
 ]
