@@ -1,5 +1,27 @@
 [
  {
+  "match_id": "hltv:2401076",
+  "date": "2026-12-12",
+  "competition": "ESEA Advanced Season 59 North America",
+  "team_a": "Olympus",
+  "team_b": "New Legends",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401075",
+  "date": "2026-12-12",
+  "competition": "ESEA Advanced Season 59 North America",
+  "team_a": "Overtake Sector",
+  "team_b": "NuTorious",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401013",
   "date": "2026-12-11",
   "competition": "ESL Challenger League Season 52 North America Cup 4",
@@ -63127,49 +63149,5 @@
   "score": "2-0",
   "tier": "A",
   "source": "vrs"
- },
- {
-  "match_id": "1-1e9d4ad1-0d97-4dad-80c1-7f758ecaa664",
-  "date": "2026-06-15",
-  "competition": "S57 NA Main Central - Playoffs",
-  "team_a": "DETONATE",
-  "team_b": "027fam",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-29892f21-f89c-4265-963e-ad56a0f57a8d",
-  "date": "2026-06-15",
-  "competition": "S57 NA Main Central - Playoffs",
-  "team_a": "Fathom Gaming",
-  "team_b": "Squeegee",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "B",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-82ddbd53-15fe-4c05-9c2d-94ff7ab96021",
-  "date": "2026-06-15",
-  "competition": "S57 NA Advanced Central - Playoffs",
-  "team_a": "Club 333",
-  "team_b": "Olympus",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "faceit-league"
- },
- {
-  "match_id": "1-cf18f861-acfa-4ab1-8bd3-9e793dd9b754",
-  "date": "2026-06-15",
-  "competition": "S57 NA Open1-8 Central - Playoffs",
-  "team_a": "Conduit eSports",
-  "team_b": "69",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "C",
-  "source": "faceit-league"
  }
 ]
