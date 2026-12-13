@@ -3,15 +3,15 @@ Team Name: THE GUILD
 Roster: PeePeePooPoo, Kats, _Hiki_, yourlimiter, suityan
 NARS Rank: 387 of 494
 
-Final Rating: 1087.1
-Seeded Start: 1266.6
-H2H Adjustment: -179.5
+Final Rating: 1086.9
+Seeded Start: 1266.5
+H2H Adjustment: -179.6
 
-Final Rating (1087.1) = Seeded Start (1266.6) + H2H Adjustment (-179.5)
+Final Rating (1086.9) = Seeded Start (1266.5) + H2H Adjustment (-179.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.119 x 1400 = 1266.6
+                = 1100 + 0.119 x 1400 = 1266.5
 
 seed_factor 0.119 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.028) + 0.25 x Opponent Network (0.348)
 
@@ -41,9 +41,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | In Our Prime | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +2.7 | Kats, PeePeePooPoo, To4sT, suityan, yourlimiter |
 | 2026-08-14 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.05 | 0.43 | +182.9 | Kats, PeePeePooPoo, To4sT, suityan, yourlimiter |
 | 2026-08-12 | Schadenfreude | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -211.5 | Daybe, Kats, PeePeePooPoo, suityan, yourlimiter |
-| 2026-07-31 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -15.8 | Kats, To4sT, _Hiki_, suityan, yourlimiter |
+| 2026-07-31 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -15.7 | Kats, To4sT, _Hiki_, suityan, yourlimiter |
 | 2026-07-29 | Les Ptis Jus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -242.4 | Kats, To4sT, _Hiki_, suityan, yourlimiter |
-| 2026-07-24 | Wolves | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -156.8 | Kats, To4sT, _Hiki_, suityan, yourlimiter |
+| 2026-07-24 | Wolves | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -156.9 | Kats, To4sT, _Hiki_, suityan, yourlimiter |
 | 2026-07-22 | DKR Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -10.4 | Kats, NotRyce, _Hiki_, suityan, yourlimiter |
 | 2026-07-18 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.21 | 1.10 | 1.00 | 0.23 | 0.02 | 0.23 | +300.6 | Kats, NotRyce, _Hiki_, suityan, yourlimiter |
 

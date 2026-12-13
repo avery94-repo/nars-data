@@ -3,17 +3,17 @@ Team Name: Strafe
 Roster: Slays, Balyy, TsportyA, Alvah, DoomCS2
 NARS Rank: 390 of 494
 
-Final Rating: 1081.8
-Seeded Start: 1315.2
+Final Rating: 1081.6
+Seeded Start: 1315.0
 H2H Adjustment: -233.4
 
-Final Rating (1081.8) = Seeded Start (1315.2) + H2H Adjustment (-233.4)
+Final Rating (1081.6) = Seeded Start (1315.0) + H2H Adjustment (-233.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.154 x 1400 = 1315.2
+                = 1100 + 0.154 x 1400 = 1315.0
 
-seed_factor 0.154 = 0.25 x Tier Exposure (0.129) + 0.50 x Quality Wins (0.047) + 0.25 x Opponent Network (0.392)
+seed_factor 0.154 = 0.25 x Tier Exposure (0.128) + 0.50 x Quality Wins (0.047) + 0.25 x Opponent Network (0.392)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -38,13 +38,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Fortis Fortuna Adiuvat | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -130.7 | CoStanzz, DoomCS2, Raindeamor, Slays, slichard |
 | 2026-09-04 | FLying PiGs | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -86.7 | Alvah, Balyy, DoomCS2, Slays, slichard |
 | 2026-09-02 | Sharp | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -0.7 | Alvah, Balyy, DoomCS2, Slays, slichard |
-| 2026-08-28 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.07 | 0.48 | +158.4 | Balyy, DoomCS2, Slays, slichard, yapry |
+| 2026-08-28 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.07 | 0.48 | +158.5 | Balyy, DoomCS2, Slays, slichard, yapry |
 | 2026-08-28 | Big Fish | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -145.0 | Balyy, DoomCS2, Slays, slichard, yapry |
 | 2026-08-19 | SixSevenZaZa | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.01 | 0.42 | +7.9 | Balyy, DoomCS2, Slays, slichard, yapry |
 | 2026-08-13 | Atlantis eSports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.01 | 0.38 | +235.0 | Balyy, DoomCS2, Slays, slichard, yapry |
 | 2026-08-08 | VOID ALUNE | L | 0-1 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.36 | 1.29 | 1.00 | 0.46 | 0.00 | 0.00 | -5.4 | Balyy, DoomCS2, Slays, slichard, yapry |
 | 2026-08-05 | Benadryl Abusers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -125.0 | Alvah, Balyy, DoomCS2, Slays, slichard |
-| 2026-07-31 | The Sweepers | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.02 | 0.30 | +339.3 | Balyy, DoomCS2, Slays, slichard, yapry |
+| 2026-07-31 | The Sweepers | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.02 | 0.30 | +339.4 | Balyy, DoomCS2, Slays, slichard, yapry |
 | 2026-07-25 | Wuff Widas | L | W/O | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.00 | 0.00 | -25.0 | Alvah, Balyy, DoomCS2, Slays, tHrasHpZ |
 | 2026-07-22 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -0.5 | Alvah, Balyy, DoomCS2, Slays, tHrasHpZ |
 | 2026-07-17 | Aetheris | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -202.0 | Alvah, Balyy, DoomCS2, Slays, tHrasHpZ |

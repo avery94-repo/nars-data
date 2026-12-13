@@ -3,17 +3,17 @@ Team Name: Junior Varsity Esports
 Roster: nepzei, traitorjoe1, Fash, TheFope, Obi-CS2
 NARS Rank: 274 of 494
 
-Final Rating: 1359.2
-Seeded Start: 1275.3
+Final Rating: 1359.1
+Seeded Start: 1275.2
 H2H Adjustment: +83.9
 
-Final Rating (1359.2) = Seeded Start (1275.3) + H2H Adjustment (+83.9)
+Final Rating (1359.1) = Seeded Start (1275.2) + H2H Adjustment (+83.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.125 x 1400 = 1275.3
+                = 1100 + 0.125 x 1400 = 1275.2
 
-seed_factor 0.125 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.393)
+seed_factor 0.125 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.393)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

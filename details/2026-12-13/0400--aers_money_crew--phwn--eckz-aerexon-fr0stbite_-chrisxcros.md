@@ -3,17 +3,17 @@ Team Name: Aers Money Crew
 Roster: phwn, -eckz, Aerexon, FR0STBITE_, ChrisXCross
 NARS Rank: 400 of 494
 
-Final Rating: 1062.6
-Seeded Start: 1317.7
-H2H Adjustment: -255.1
+Final Rating: 1062.4
+Seeded Start: 1317.6
+H2H Adjustment: -255.2
 
-Final Rating (1062.6) = Seeded Start (1317.7) + H2H Adjustment (-255.1)
+Final Rating (1062.4) = Seeded Start (1317.6) + H2H Adjustment (-255.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.156 x 1400 = 1317.7
+                = 1100 + 0.155 x 1400 = 1317.6
 
-seed_factor 0.156 = 0.25 x Tier Exposure (0.099) + 0.50 x Quality Wins (0.041) + 0.25 x Opponent Network (0.441)
+seed_factor 0.155 = 0.25 x Tier Exposure (0.099) + 0.50 x Quality Wins (0.041) + 0.25 x Opponent Network (0.441)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -48,7 +48,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-05 | Backshot Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.00 | 0.00 | -24.9 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
 | 2026-07-31 | FUELED BY HATE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.00 | 0.00 | -2.7 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
 | 2026-07-29 | NADIYA | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.00 | 0.00 | -226.4 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
-| 2026-07-17 | 91AshLiu | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.00 | 0.00 | -280.6 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
-| 2026-07-15 | Entertainment Cheese | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.00 | -174.3 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
+| 2026-07-17 | 91AshLiu | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.00 | 0.00 | -280.5 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
+| 2026-07-15 | Entertainment Cheese | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.00 | -174.4 | -eckz, Aerexon, ChrisXCross, FR0STBITE_, phwn |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

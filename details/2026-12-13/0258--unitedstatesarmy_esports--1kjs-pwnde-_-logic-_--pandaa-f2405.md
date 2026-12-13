@@ -3,15 +3,15 @@ Team Name: UnitedStatesArmy Esports
 Roster: 1KJS, PWNDe, _-LOGIC-_, -Pandaa, f2405
 NARS Rank: 258 of 494
 
-Final Rating: 1393.5
-Seeded Start: 1198.1
-H2H Adjustment: +195.4
+Final Rating: 1393.3
+Seeded Start: 1198.0
+H2H Adjustment: +195.3
 
-Final Rating (1393.5) = Seeded Start (1198.1) + H2H Adjustment (+195.4)
+Final Rating (1393.3) = Seeded Start (1198.0) + H2H Adjustment (+195.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.070 x 1400 = 1198.1
+                = 1100 + 0.070 x 1400 = 1198.0
 
 seed_factor 0.070 = 0.25 x Tier Exposure (0.054) + 0.50 x Quality Wins (0.021) + 0.25 x Opponent Network (0.184)
 
@@ -33,12 +33,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | butt | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -153.7 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, nova-A- |
 | 2026-08-12 | Les Ptis Jus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.02 | 0.42 | +97.7 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
 | 2026-08-10 | Grandpa Berets | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.36 | 1.10 | 1.00 | 0.40 | 0.05 | 0.40 | +0.5 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
-| 2026-08-07 | Meepins | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.02 | 0.38 | +41.9 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
-| 2026-08-05 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.04 | 0.36 | +110.9 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-07 | Meepins | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.02 | 0.38 | +42.0 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-05 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.04 | 0.36 | +110.8 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
 | 2026-07-29 | Hack-A-Shaq | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +233.5 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
 | 2026-07-24 | Full White | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -35.3 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
 | 2026-07-22 | Wolves | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -137.8 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
-| 2026-07-17 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -210.7 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
-| 2026-07-15 | Sleepers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.03 | 0.21 | +296.6 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-17 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -210.8 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-15 | Sleepers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.03 | 0.21 | +296.5 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -3,15 +3,15 @@ Team Name: dogwater
 Roster: HI_IM_TOM, Sykess, JesseP_, Tailz, Cyynn
 NARS Rank: 473 of 494
 
-Final Rating: 744.0
-Seeded Start: 1252.4
-H2H Adjustment: -508.4
+Final Rating: 743.8
+Seeded Start: 1252.3
+H2H Adjustment: -508.5
 
-Final Rating (744.0) = Seeded Start (1252.4) + H2H Adjustment (-508.4)
+Final Rating (743.8) = Seeded Start (1252.3) + H2H Adjustment (-508.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.109 x 1400 = 1252.4
+                = 1100 + 0.109 x 1400 = 1252.3
 
 seed_factor 0.109 = 0.25 x Tier Exposure (0.093) + 0.50 x Quality Wins (0.022) + 0.25 x Opponent Network (0.299)
 

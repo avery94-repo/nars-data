@@ -3,15 +3,15 @@ Team Name: Pug Palace
 Roster: Xkingsly, S5J, EthanolOG, Mega, aegis
 NARS Rank: 86 of 494
 
-Final Rating: 1747.2
-Seeded Start: 1424.9
-H2H Adjustment: +322.3
+Final Rating: 1746.9
+Seeded Start: 1424.5
+H2H Adjustment: +322.4 (capped at +-300, raw +322.5)
 
-Final Rating (1747.2) = Seeded Start (1424.9) + H2H Adjustment (+322.3)
+Final Rating (1746.9) = Seeded Start (1424.5) + H2H Adjustment (+322.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.232 x 1400 = 1424.9
+                = 1100 + 0.232 x 1400 = 1424.5
 
 seed_factor 0.232 = 0.25 x Tier Exposure (0.166) + 0.50 x Quality Wins (0.150) + 0.25 x Opponent Network (0.462)
 
@@ -42,14 +42,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-08 | Holy Squid Empire | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.76 | 1.47 | 1.00 | 1.11 | 0.23 | 1.11 | +247.9 | EthanolOG, Mega, Pewster, S5J, Xkingsly |
 | 2026-08-25 | New Legends | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.46 | 1.00 | 0.68 | 0.00 | 0.00 | -4.4 | EthanolOG, Mega, S5J, Xkingsly, aegis |
 | 2026-08-14 | Holly Molly | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.46 | 1.00 | 0.57 | 0.00 | 0.00 | -102.7 | EthanolOG, Mega, S5J, Xkingsly, aegis |
-| 2026-08-14 | 027fam | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.46 | 1.00 | 0.57 | 0.00 | 0.00 | -140.7 | EthanolOG, Mega, S5J, Xkingsly, aegis |
+| 2026-08-14 | 027fam | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.46 | 1.00 | 0.57 | 0.00 | 0.00 | -140.8 | EthanolOG, Mega, S5J, Xkingsly, aegis |
 | 2026-08-12 | Addice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.46 | 1.00 | 0.55 | 0.14 | 0.55 | +182.8 | EthanolOG, Mega, S5J, Xkingsly, aegis |
 | 2026-08-05 | Aspyre | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.46 | 1.00 | 0.48 | 0.00 | 0.00 | -52.5 | EthanolOG, Mega, S5J, Xkingsly, aegis |
-| 2026-07-31 | Room Temp IQs | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.46 | 1.00 | 0.43 | 0.00 | 0.00 | -406.7 | EthanolOG, Mega, S5J, Xkingsly, aegis |
-| 2026-07-29 | NineFly Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.04 | 0.42 | +40.5 | EthanolOG, Mega, S5J, Xkingsly, aegis |
-| 2026-07-24 | dice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.46 | 1.00 | 0.37 | 0.04 | 0.37 | +417.3 | EthanolOG, Mega, S5J, Xkingsly, aegis |
-| 2026-07-22 | NXG Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.46 | 1.00 | 0.35 | 0.00 | 0.00 | -199.3 | EthanolOG, Mega, S5J, Xkingsly, aegis |
+| 2026-07-31 | Room Temp IQs | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.46 | 1.00 | 0.43 | 0.00 | 0.00 | -406.6 | EthanolOG, Mega, S5J, Xkingsly, aegis |
+| 2026-07-29 | NineFly Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.04 | 0.42 | +40.6 | EthanolOG, Mega, S5J, Xkingsly, aegis |
+| 2026-07-24 | dice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.46 | 1.00 | 0.37 | 0.04 | 0.37 | +417.4 | EthanolOG, Mega, S5J, Xkingsly, aegis |
+| 2026-07-22 | NXG Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.46 | 1.00 | 0.35 | 0.00 | 0.00 | -199.1 | EthanolOG, Mega, S5J, Xkingsly, aegis |
 | 2026-07-22 | unreal nightmare | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.46 | 1.00 | 0.35 | 0.00 | 0.00 | -1.6 | EthanolOG, Mega, S5J, Xkingsly, aegis |
-| 2026-07-21 | FlyQuest RED | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.23 | 1.46 | 1.00 | 0.34 | 0.00 | 0.00 | -48.9 | EthanolOG, Mega, S5J, Xkingsly, aegis |
+| 2026-07-21 | FlyQuest RED | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.23 | 1.46 | 1.00 | 0.34 | 0.00 | 0.00 | -49.1 | EthanolOG, Mega, S5J, Xkingsly, aegis |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

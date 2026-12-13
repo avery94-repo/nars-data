@@ -3,17 +3,17 @@ Team Name: PogSquad
 Roster: Gloofs, Fiphfil, CT-9978, EllyM-, PoggyPoggy1
 NARS Rank: 363 of 494
 
-Final Rating: 1137.5
-Seeded Start: 1344.4
+Final Rating: 1137.3
+Seeded Start: 1344.2
 H2H Adjustment: -206.9
 
-Final Rating (1137.5) = Seeded Start (1344.4) + H2H Adjustment (-206.9)
+Final Rating (1137.3) = Seeded Start (1344.2) + H2H Adjustment (-206.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.175 x 1400 = 1344.4
+                = 1100 + 0.174 x 1400 = 1344.2
 
-seed_factor 0.175 = 0.25 x Tier Exposure (0.076) + 0.50 x Quality Wins (0.047) + 0.25 x Opponent Network (0.528)
+seed_factor 0.174 = 0.25 x Tier Exposure (0.076) + 0.50 x Quality Wins (0.047) + 0.25 x Opponent Network (0.528)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -40,7 +40,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Thrash | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.80 | +1.4 | EllyM-, Fiphfil, Gloofs, PoggyPoggy1, nattyD |
 | 2026-09-15 | AscendentEsport | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.60 | 1.01 | 1.00 | 0.61 | 0.00 | 0.00 | -83.3 | CT-9978, EllyM-, Fiphfil, Gloofs, PoggyPoggy1 |
 | 2026-09-08 | No Future Lifes Over | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.00 | 0.00 | -151.3 | CT-9978, EllyM-, Fiphfil, Gloofs, PoggyPoggy1 |
-| 2026-09-06 | Line Steppers | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.04 | 0.55 | +109.3 | CT-9978, EllyM-, Fiphfil, Gloofs, PoggyPoggy1 |
+| 2026-09-06 | Line Steppers | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.04 | 0.55 | +109.4 | CT-9978, EllyM-, Fiphfil, Gloofs, PoggyPoggy1 |
 | 2026-09-04 | BANANA PASTE | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.04 | 0.54 | +83.1 | CT-9978, EllyM-, Fiphfil, Gloofs, PoggyPoggy1 |
 | 2026-09-02 | Kahoot Squad | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.04 | 0.52 | +155.5 | CT-9978, EllyM-, Fiphfil, Gloofs, PoggyPoggy1 |
 

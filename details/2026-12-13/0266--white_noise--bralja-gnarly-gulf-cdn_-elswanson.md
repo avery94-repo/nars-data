@@ -1,13 +1,13 @@
 ### Roster Details
 Team Name: White Noise
 Roster: Bralja, gnarly, Gulf, CDN_, ElSwanson
-NARS Rank: 267 of 494
+NARS Rank: 266 of 494
 
-Final Rating: 1382.3
+Final Rating: 1382.2
 Seeded Start: 1197.6
-H2H Adjustment: +184.7
+H2H Adjustment: +184.6
 
-Final Rating (1382.3) = Seeded Start (1197.6) + H2H Adjustment (+184.7)
+Final Rating (1382.2) = Seeded Start (1197.6) + H2H Adjustment (+184.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

@@ -4,14 +4,14 @@ Roster: st3viray, Pufflezao, pprpl_pngn, sebzy, kbk1337
 NARS Rank: 187 of 494
 
 Final Rating: 1522.4
-Seeded Start: 1236.1
-H2H Adjustment: +286.3
+Seeded Start: 1236.0
+H2H Adjustment: +286.4
 
-Final Rating (1522.4) = Seeded Start (1236.1) + H2H Adjustment (+286.3)
+Final Rating (1522.4) = Seeded Start (1236.0) + H2H Adjustment (+286.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.097 x 1400 = 1236.1
+                = 1100 + 0.097 x 1400 = 1236.0
 
 seed_factor 0.097 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.010) + 0.25 x Opponent Network (0.296)
 

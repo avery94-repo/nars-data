@@ -3,15 +3,15 @@ Team Name: Salmon Kings
 Roster: Barns-, DallasJWs, snoopsz, baconatorfan, Le4n
 NARS Rank: 213 of 494
 
-Final Rating: 1463.5
-Seeded Start: 1252.8
+Final Rating: 1463.4
+Seeded Start: 1252.7
 H2H Adjustment: +210.7
 
-Final Rating (1463.5) = Seeded Start (1252.8) + H2H Adjustment (+210.7)
+Final Rating (1463.4) = Seeded Start (1252.7) + H2H Adjustment (+210.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.109 x 1400 = 1252.8
+                = 1100 + 0.109 x 1400 = 1252.7
 
 seed_factor 0.109 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.353)
 

@@ -3,15 +3,15 @@ Team Name: Yogaball Frags
 Roster: BobsBoosted, ryleyN, DevonJones, patwithapc, lerff
 NARS Rank: 403 of 494
 
-Final Rating: 1053.8
-Seeded Start: 1175.8
-H2H Adjustment: -122.0
+Final Rating: 1053.6
+Seeded Start: 1175.7
+H2H Adjustment: -122.1
 
-Final Rating (1053.8) = Seeded Start (1175.8) + H2H Adjustment (-122.0)
+Final Rating (1053.6) = Seeded Start (1175.7) + H2H Adjustment (-122.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.054 x 1400 = 1175.8
+                = 1100 + 0.054 x 1400 = 1175.7
 
 seed_factor 0.054 = 0.25 x Tier Exposure (0.051) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.137)
 
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | YHTR | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.43 | 0.00 | 0.00 | -126.1 | BobsBoosted, DevonJones, hoz, lerff, patwithapc |
 | 2026-08-12 | SwagMonkeyHats | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.07 | 0.41 | +192.6 | BobsBoosted, DevonJones, hoz, lerff, patwithapc |
 | 2026-08-05 | Entertainment Cheese | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.00 | 0.00 | -165.7 | BobsBoosted, DevonJones, hoz, patwithapc, ryleyN |
-| 2026-07-31 | TheMotherLovers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.00 | 0.00 | -269.5 | BobsBoosted, DevonJones, lerff, patwithapc, ryleyN |
+| 2026-07-31 | TheMotherLovers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.00 | 0.00 | -269.5 | BobsBoosted, DevonJones, lerff, patwithapc, ryleyN |
 | 2026-07-29 | ASYCS KITTENS | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +332.4 | BobsBoosted, DevonJones, lerff, patwithapc, ryleyN |
 | 2026-07-24 | Down To Frag | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.00 | 0.00 | -6.4 | BobsBoosted, DevonJones, hoz, lerff, patwithapc, ryleyN |
 | 2026-07-22 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -197.9 | BobsBoosted, DevonJones, hoz, lerff, patwithapc |

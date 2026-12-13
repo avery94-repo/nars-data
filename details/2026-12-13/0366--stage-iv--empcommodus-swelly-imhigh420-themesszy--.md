@@ -3,15 +3,15 @@ Team Name: STAGE-IV
 Roster: EmpCommodus, Swelly, ImHigh420, TheMesszy, ---ViRus---
 NARS Rank: 366 of 494
 
-Final Rating: 1125.5
-Seeded Start: 1181.4
+Final Rating: 1125.4
+Seeded Start: 1181.3
 H2H Adjustment: -55.9
 
-Final Rating (1125.5) = Seeded Start (1181.4) + H2H Adjustment (-55.9)
+Final Rating (1125.4) = Seeded Start (1181.3) + H2H Adjustment (-55.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.058 x 1400 = 1181.4
+                = 1100 + 0.058 x 1400 = 1181.3
 
 seed_factor 0.058 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.007) + 0.25 x Opponent Network (0.147)
 

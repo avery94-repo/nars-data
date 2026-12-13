@@ -3,15 +3,15 @@ Team Name: For Fun Gamers
 Roster: turtillo, Props, -gABRIEL, boojerz, Yur_Mad
 NARS Rank: 130 of 494
 
-Final Rating: 1624.5
-Seeded Start: 1175.8
+Final Rating: 1624.4
+Seeded Start: 1175.7
 H2H Adjustment: +448.7
 
-Final Rating (1624.5) = Seeded Start (1175.8) + H2H Adjustment (+448.7)
+Final Rating (1624.4) = Seeded Start (1175.7) + H2H Adjustment (+448.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.054 x 1400 = 1175.8
+                = 1100 + 0.054 x 1400 = 1175.7
 
 seed_factor 0.054 = 0.25 x Tier Exposure (0.030) + 0.50 x Quality Wins (0.010) + 0.25 x Opponent Network (0.166)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-17 | ODIN | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.62 | 1.07 | 1.00 | 0.66 | 0.00 | 0.00 | -87.1 | -gABRIEL, Props, Yur_Mad, boojerz, turtillo |
 | 2026-09-15 | Eightball | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.60 | 1.07 | 1.00 | 0.65 | 0.05 | 0.65 | +93.3 | -gABRIEL, Props, Yur_Mad, boojerz, turtillo |
-| 2026-09-08 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.07 | 1.00 | 0.60 | 0.00 | 0.00 | -68.6 | -gABRIEL, Props, boojerz, bryan, turtillo |
+| 2026-09-08 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.07 | 1.00 | 0.60 | 0.00 | 0.00 | -68.7 | -gABRIEL, Props, boojerz, bryan, turtillo |
 | 2026-09-06 | GOYPEEKING | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.07 | 0.58 | +183.5 | -gABRIEL, Props, Yur_Mad, bryan, turtillo |
 | 2026-09-04 | NKBasketWeavers | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.02 | 0.57 | +160.4 | -gABRIEL, Props, Yur_Mad, boojerz, turtillo |
 | 2026-09-02 | Team Ascension | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.01 | 0.55 | +167.2 | -gABRIEL, Bmich, Props, boojerz, turtillo |

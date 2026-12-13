@@ -3,15 +3,15 @@ Team Name: MakeYouSayLate
 Roster: holdengroin, ShiferSF, tRu-E-, --DaDDyP, HS-poppins
 NARS Rank: 436 of 494
 
-Final Rating: 971.4
-Seeded Start: 1315.5
+Final Rating: 971.2
+Seeded Start: 1315.3
 H2H Adjustment: -344.1
 
-Final Rating (971.4) = Seeded Start (1315.5) + H2H Adjustment (-344.1)
+Final Rating (971.2) = Seeded Start (1315.3) + H2H Adjustment (-344.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.154 x 1400 = 1315.5
+                = 1100 + 0.154 x 1400 = 1315.3
 
 seed_factor 0.154 = 0.25 x Tier Exposure (0.094) + 0.50 x Quality Wins (0.052) + 0.25 x Opponent Network (0.418)
 
@@ -41,7 +41,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | 929 Arrival Gang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -113.7 | --DaDDyP, -_Hitman, HS-poppins, holdengroin, tRu-E- |
 | 2026-08-26 | ItAintOverYet | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.06 | 0.47 | +100.7 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
 | 2026-08-21 | Dead Pixel | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.03 | 0.44 | +160.4 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
-| 2026-08-19 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -216.0 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
+| 2026-08-19 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -216.1 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
 | 2026-08-14 | DUMBO | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -28.8 | --DaDDyP, HS-poppins, ShiferSF, drewh529, tRu-E- |
 | 2026-08-12 | Rejects | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -92.1 | --DaDDyP, HS-poppins, ShiferSF, drewh529, tRu-E- |
 | 2026-08-07 | Climbers | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +36.3 | --DaDDyP, -_Hitman, Wilky, holdengroin, tRu-E- |

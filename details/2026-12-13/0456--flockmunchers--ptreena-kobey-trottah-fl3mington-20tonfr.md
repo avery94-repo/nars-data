@@ -3,17 +3,17 @@ Team Name: FlockMunchers
 Roster: ptreena, Kobey, Trottah, fl3mington, 20tonfragger
 NARS Rank: 456 of 494
 
-Final Rating: 881.3
-Seeded Start: 1267.3
+Final Rating: 881.2
+Seeded Start: 1267.2
 H2H Adjustment: -386.0
 
-Final Rating (881.3) = Seeded Start (1267.3) + H2H Adjustment (-386.0)
+Final Rating (881.2) = Seeded Start (1267.2) + H2H Adjustment (-386.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.120 x 1400 = 1267.3
+                = 1100 + 0.119 x 1400 = 1267.2
 
-seed_factor 0.120 = 0.25 x Tier Exposure (0.106) + 0.50 x Quality Wins (0.023) + 0.25 x Opponent Network (0.326)
+seed_factor 0.119 = 0.25 x Tier Exposure (0.106) + 0.50 x Quality Wins (0.023) + 0.25 x Opponent Network (0.326)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -41,9 +41,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | Pixel Peek | W | 2-1 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.01 | 0.57 | +214.9 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-09-02 | Crab Rangooners | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.00 | 0.00 | -165.6 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-26 | Without a Roof | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.47 | 1.45 | 1.00 | 0.68 | 0.00 | 0.00 | -0.0 | Kobey, Muzic, Trottah, fl3mington, ptreena |
-| 2026-08-24 | Holly Molly | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.45 | 1.00 | 0.66 | 0.00 | 0.00 | -32.4 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
-| 2026-08-24 | North Forge | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.45 | 1.00 | 0.66 | 0.00 | 0.00 | -74.0 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
-| 2026-08-23 | Overtake Sector | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.45 | 1.45 | 1.00 | 0.65 | 0.00 | 0.00 | -0.0 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
+| 2026-08-24 | Holly Molly | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.45 | 1.00 | 0.67 | 0.00 | 0.00 | -32.4 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
+| 2026-08-24 | North Forge | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.45 | 1.00 | 0.67 | 0.00 | 0.00 | -74.0 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
+| 2026-08-23 | Overtake Sector | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.45 | 1.45 | 1.00 | 0.66 | 0.00 | 0.00 | -0.0 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-18 | Tacos Tiramisu and Lies | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.42 | 1.45 | 1.00 | 0.61 | 0.00 | 0.00 | -0.2 | Kobey, SCRIBDOON, Trottah, fl3mington, ptreena |
 | 2026-08-11 | Conscious Gaming | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.37 | 1.45 | 1.00 | 0.54 | 0.00 | 0.00 | -90.4 | Kobey, Muzic, Trottah, fl3mington, ptreena |
 

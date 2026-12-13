@@ -3,15 +3,15 @@ Team Name: SAFIR
 Roster: luntaxE, HypeRRR, N4HS1, Vuesqa, klq0nxS
 NARS Rank: 131 of 494
 
-Final Rating: 1622.2
-Seeded Start: 1239.8
-H2H Adjustment: +382.4
+Final Rating: 1622.1
+Seeded Start: 1239.7
+H2H Adjustment: +382.4 (capped at +-300, raw +382.3)
 
-Final Rating (1622.2) = Seeded Start (1239.8) + H2H Adjustment (+382.4)
+Final Rating (1622.1) = Seeded Start (1239.7) + H2H Adjustment (+382.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.100 x 1400 = 1239.8
+                = 1100 + 0.100 x 1400 = 1239.7
 
 seed_factor 0.100 = 0.25 x Tier Exposure (0.055) + 0.50 x Quality Wins (0.022) + 0.25 x Opponent Network (0.300)
 
@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-08 | DKR Esports | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.04 | 0.65 | +172.0 | G3DITOR, HypeRRR, N4HS1, Vuesqa, luntaxE |
 | 2026-09-07 | juked | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.55 | 1.16 | 1.00 | 0.64 | 0.03 | 0.64 | +60.6 | G3DITOR, HypeRRR, N4HS1, Vuesqa, luntaxE |
 | 2026-09-03 | my life be like | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.53 | 1.16 | 1.00 | 0.61 | 0.00 | 0.00 | -2.5 | G3DITOR, HypeRRR, N4HS1, klq0nxS, luntaxE |
-| 2026-09-02 | Les Ptis Jus | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.16 | 1.00 | 0.60 | 0.03 | 0.60 | +127.5 | G3DITOR, HypeRRR, N4HS1, klq0nxS, luntaxE |
+| 2026-09-02 | Les Ptis Jus | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.16 | 1.00 | 0.60 | 0.03 | 0.60 | +127.6 | G3DITOR, HypeRRR, N4HS1, klq0nxS, luntaxE |
 | 2026-08-28 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.49 | 1.10 | 1.00 | 0.54 | 0.00 | 0.00 | -127.8 | G3DITOR, HypeRRR, N4HS1, klq0nxS, luntaxE |
 | 2026-08-26 | TEMPR | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.03 | 0.52 | +74.9 | -Btu, HypeRRR, N4HS1, klq0nxS, luntaxE |
 | 2026-08-21 | The Burger People | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -116.1 | G3DITOR, HypeRRR, N4HS1, klq0nxS, luntaxE |

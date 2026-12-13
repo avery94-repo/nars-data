@@ -4,14 +4,14 @@ Roster: The_Perplex, mawieee, ridox, Hiimkozak, FaintHardy
 NARS Rank: 372 of 494
 
 Final Rating: 1113.3
-Seeded Start: 1166.5
-H2H Adjustment: -53.2
+Seeded Start: 1166.4
+H2H Adjustment: -53.1
 
-Final Rating (1113.3) = Seeded Start (1166.5) + H2H Adjustment (-53.2)
+Final Rating (1113.3) = Seeded Start (1166.4) + H2H Adjustment (-53.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.047 x 1400 = 1166.5
+                = 1100 + 0.047 x 1400 = 1166.4
 
 seed_factor 0.047 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.006) + 0.25 x Opponent Network (0.108)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-04 | Not My IGL2 | L | 1-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -123.0 | FaintHardy, Hiimkozak, The_Perplex, pastMyPrime-, ridox |
 | 2026-12-01 | Washed at 30 | L | 1-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -92.9 | FaintHardy, Hiimkozak, The_Perplex, pastMyPrime-, ridox |
-| 2026-11-25 | chain gang | W | 2-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +258.6 | FaintHardy, Hiimkozak, Ladyballin, The_Perplex, pastMyPrime-, ridox |
+| 2026-11-25 | chain gang | W | 2-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +258.7 | FaintHardy, Hiimkozak, Ladyballin, The_Perplex, pastMyPrime-, ridox |
 | 2026-09-06 | DingTone | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.00 | 0.00 | -119.1 | FaintHardy, Hiimkozak, Ladyballin, The_Perplex, ridox |
 | 2026-09-04 | Outer Haven | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +186.1 | FaintHardy, Hiimkozak, The_Perplex, pastMyPrime-, ridox |
 | 2026-09-02 | Brick by Brick | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.00 | 0.00 | -162.9 | FaintHardy, The_Perplex, mawieee, pastMyPrime-, ridox |

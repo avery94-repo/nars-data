@@ -3,17 +3,17 @@ Team Name: APEX
 Roster: ConnorP987, BearZ, witmer, sideSWIPE_-, LOLDFOX
 NARS Rank: 286 of 494
 
-Final Rating: 1337.6
-Seeded Start: 1236.6
+Final Rating: 1337.5
+Seeded Start: 1236.5
 H2H Adjustment: +101.0
 
-Final Rating (1337.6) = Seeded Start (1236.6) + H2H Adjustment (+101.0)
+Final Rating (1337.5) = Seeded Start (1236.5) + H2H Adjustment (+101.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.098 x 1400 = 1236.6
+                = 1100 + 0.097 x 1400 = 1236.5
 
-seed_factor 0.098 = 0.25 x Tier Exposure (0.069) + 0.50 x Quality Wins (0.020) + 0.25 x Opponent Network (0.280)
+seed_factor 0.097 = 0.25 x Tier Exposure (0.069) + 0.50 x Quality Wins (0.020) + 0.25 x Opponent Network (0.280)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -31,7 +31,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | GOYPEEKING | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -126.6 | BearZ, Dry-Eye, LOLDFOX, sideSWIPE_-, witmer |
 | 2026-10-16 | Casual Mature Gamers | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -179.0 | BearZ, Dry-Eye, LOLDFOX, sideSWIPE_-, witmer |
 | 2026-10-14 | OPOZIT | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-09 | Comeback Bandits | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.06 | 0.81 | +80.1 | BearZ, Dry-Eye, LOLDFOX, sideSWIPE_-, witmer |
+| 2026-10-09 | Comeback Bandits | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.06 | 0.81 | +80.2 | BearZ, Dry-Eye, LOLDFOX, sideSWIPE_-, witmer |
 | 2026-10-08 | MONARCH | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.06 | 0.81 | +105.8 | BearZ, Dry-Eye, LOLDFOX, sideSWIPE_-, witmer |
 | 2026-09-12 | ODIN | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.58 | 1.07 | 1.00 | 0.62 | 0.00 | 0.00 | -164.2 | BearZ, ConnorP987, LOLDFOX, sideSWIPE_-, witmer |
 | 2026-09-10 | Boop Boop Gang | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.57 | 1.07 | 1.00 | 0.61 | 0.08 | 0.61 | +68.1 | BearZ, ConnorP987, LOLDFOX, sideSWIPE_-, witmer |

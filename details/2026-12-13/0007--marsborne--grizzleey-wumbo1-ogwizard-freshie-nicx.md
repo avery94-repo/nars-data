@@ -3,11 +3,11 @@ Team Name: Marsborne
 Roster: Grizzleey, WUMBO1, ogwizard, freshie, nicx
 NARS Rank: 7 of 494
 
-Final Rating: 2543.2
+Final Rating: 2543.0
 Seeded Start: 2500.0
-H2H Adjustment: +43.2
+H2H Adjustment: +43.0
 
-Final Rating (2543.2) = Seeded Start (2500.0) + H2H Adjustment (+43.2)
+Final Rating (2543.0) = Seeded Start (2500.0) + H2H Adjustment (+43.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -30,12 +30,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-06 | KODEX | W | 2-0 | ESL Challenger League Season 52 North America Cup 4 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.20 | 0.00 | +1.0 | core 3/5 |
 | 2026-12-04 | FarmVille | W | 2-0 | ESL Challenger League Season 52 North America Cup 4 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.59 | 0.00 | +1.2 | core 3/5 |
 | 2026-12-03 | EMPIRE | W | 2-0 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.53 | 1.00 | 1.53 | 1.18 | 0.00 | +15.9 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-12-02 | Without a Roof | W | 2-0 | CROSSFIRE Season 7 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.49 | 0.00 | +112.0 | core 3/5 |
-| 2026-12-01 | Almost Nuts | W | 2-0 | ESEA Advanced Season 59 North America | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.19 | 0.00 | +3.0 | core 3/5 |
+| 2026-12-02 | Without a Roof | W | 2-0 | CROSSFIRE Season 7 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.48 | 0.00 | +112.0 | core 3/5 |
+| 2026-12-01 | Almost Nuts | W | 2-0 | ESEA Advanced Season 59 North America | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.20 | 0.00 | +3.0 | core 3/5 |
 | 2026-12-01 | my life be like | W | 2-0 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.53 | 1.00 | 1.53 | 0.60 | 1.53 | +3.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-11-30 | NuTorious | W | 2-0 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.53 | 1.00 | 1.53 | 1.41 | 1.53 | +4.6 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-11-25 | FlyQuest RED | W | 2-0 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.53 | 1.00 | 1.53 | 0.75 | 1.53 | +0.1 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-11-24 | Overtake Sector | W | 2-1 | CROSSFIRE Season 7 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.56 | 0.00 | +36.9 | core 3/5 |
+| 2026-11-24 | Overtake Sector | W | 2-1 | CROSSFIRE Season 7 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.59 | 0.00 | +36.9 | core 3/5 |
 | 2026-11-20 | NorthForge | W | 2-0 | CROSSFIRE Season 7 | B | hltv | 1.00 | 1.59 | 1.00 | 1.59 | 1.19 | 0.00 | +6.5 | core 3/5 |
 | 2026-11-20 | Villainous | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.47 | 1.00 | 1.47 | 1.47 | 1.47 | +22.3 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-11-19 | Beyond Limits | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.47 | 1.00 | 1.47 | 0.77 | 1.47 | +0.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
@@ -59,9 +59,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-10 | DENDELE | L | 2-13 | FRAG University 2026 | A | hltv | 0.77 | 1.60 | 1.20 | 1.24 | 0.00 | 0.00 | -25.7 | core 3/5 |
 | 2026-10-10 | Without a Roof | W | 1-0 | FRAG University 2026 | A | hltv | 0.77 | 1.60 | 1.20 | 1.24 | 1.39 | 0.00 | +137.2 | core 3/5 |
 | 2026-10-08 | Without a Roof | L | 2-3 | CROSSFIRE Season 6 | B | hltv | 0.76 | 1.60 | 1.00 | 1.22 | 0.00 | 0.00 | -31.1 | core 3/5 |
-| 2026-10-02 | Overtake Sector | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.72 | 1.56 | 1.00 | 1.12 | 1.10 | 0.00 | +15.6 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-10-02 | Overtake Sector | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.72 | 1.56 | 1.00 | 1.12 | 1.12 | 0.00 | +15.6 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-29 | LAG Gaming | W |  | VRS-tracked 2026-09 | A | vrs | 0.70 | 1.60 | 1.00 | 1.12 | 1.12 | 0.00 | +54.3 | core 3/5 |
-| 2026-09-28 | regain | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.69 | 1.60 | 1.00 | 1.10 | 0.84 | 0.00 | +41.6 | core 3/5 |
+| 2026-09-28 | regain | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.69 | 1.60 | 1.00 | 1.10 | 0.83 | 0.00 | +41.6 | core 3/5 |
 | 2026-09-27 | FarmVille | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.68 | 1.60 | 1.00 | 1.09 | 1.09 | 0.00 | +38.8 | core 3/5 |
 | 2026-09-26 | DETONATE | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.68 | 1.60 | 1.00 | 1.08 | 1.08 | 1.08 | +23.9 | core 3/5 |
 | 2026-09-26 | Without a Roof | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.68 | 1.60 | 1.00 | 1.08 | 0.00 | 0.00 | -69.0 | core 3/5 |
@@ -70,34 +70,34 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-23 | Iowa Stormboar | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.66 | 1.60 | 1.00 | 1.05 | 0.64 | 0.00 | +85.5 | core 3/5 |
 | 2026-09-22 | FlyQuest RED | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.65 | 1.60 | 1.00 | 1.04 | 0.51 | 0.00 | +1.1 | core 3/5 |
 | 2026-09-15 | Fathom Gaming | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.60 | 1.56 | 1.00 | 0.94 | 0.35 | 0.94 | +0.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-09-13 | Desi Boyz | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.59 | 1.54 | 1.00 | 0.91 | 0.69 | 0.00 | +47.5 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-09-13 | Desi Boyz | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.59 | 1.54 | 1.00 | 0.91 | 0.68 | 0.00 | +47.5 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-12 | Desi Boyz | W | 2-1 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.93 | 0.70 | 0.00 | +68.7 | core 3/5 |
 | 2026-09-12 | Iowa Stormboar | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.93 | 0.00 | 0.00 | -103.6 | core 3/5 |
-| 2026-09-11 | regain | W | 2-0 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.58 | 1.60 | 1.00 | 0.93 | 0.71 | 0.00 | +37.8 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-09-11 | Olympus | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.54 | 1.00 | 0.89 | 0.54 | 0.89 | +73.6 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-09-11 | regain | W | 2-0 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.58 | 1.60 | 1.00 | 0.93 | 0.70 | 0.00 | +37.8 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-09-11 | Olympus | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.54 | 1.00 | 0.89 | 0.54 | 0.89 | +73.5 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-11 | Without a Roof | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.58 | 1.60 | 1.00 | 0.92 | 0.00 | 0.00 | -91.8 | core 3/5 |
-| 2026-09-10 | Without a Roof | L | 0-2 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.58 | 1.60 | 1.00 | 0.92 | 0.00 | 0.00 | -228.8 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-09-10 | Without a Roof | L | 0-2 | NSTLGA League S2 \| Stage 3 Playoffs | B | faceit-tournament | 0.58 | 1.60 | 1.00 | 0.92 | 0.00 | 0.00 | -228.9 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-10 | Holy Squid Empire | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.57 | 1.54 | 1.00 | 0.88 | 0.18 | 0.88 | +1.0 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-09-10 | Liquid | L |  | VRS-tracked 2026-09 | A | vrs | 0.57 | 1.60 | 1.00 | 0.91 | 0.00 | 0.00 | -114.3 | core 3/5 |
+| 2026-09-10 | Liquid | L |  | VRS-tracked 2026-09 | A | vrs | 0.57 | 1.60 | 1.00 | 0.91 | 0.00 | 0.00 | -114.1 | core 3/5 |
 | 2026-09-10 | Olympus | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.57 | 1.60 | 1.00 | 0.91 | 0.55 | 0.00 | +0.5 | core 3/5 |
 | 2026-09-09 | Chicken Coop | W |  | VRS-tracked 2026-09 | A | vrs | 0.56 | 1.60 | 1.00 | 0.90 | 0.68 | 0.00 | +0.1 | core 3/5 |
 | 2026-09-06 | SportsBetExpert | L | 0-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.55 | 1.59 | 1.00 | 0.88 | 0.00 | 0.00 | -118.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-06 | LAG Gaming | W | 2-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.54 | 1.59 | 1.00 | 0.87 | 0.87 | 0.00 | +48.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-05 | Without a Roof | W | 1-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.54 | 1.59 | 1.00 | 0.86 | 0.80 | 0.86 | +13.3 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-05 | LAG Gaming | W |  | VRS-tracked 2026-09 | A | vrs | 0.54 | 1.60 | 1.00 | 0.86 | 0.86 | 0.00 | +86.9 | core 3/5 |
-| 2026-09-04 | FarmVille | W | 1-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.53 | 1.59 | 1.00 | 0.85 | 0.85 | 0.85 | +3.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-09-04 | FarmVille | W | 1-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.53 | 1.59 | 1.00 | 0.85 | 0.84 | 0.85 | +3.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-04 | Incognito | W |  | VRS-tracked 2026-09 | A | vrs | 0.53 | 1.60 | 1.00 | 0.85 | 0.12 | 0.85 | +0.0 | core 3/5 |
 | 2026-09-04 | The Homies | W | 2-0 | VRS-tracked 2026-09 | A | vrs | 0.53 | 1.60 | 1.00 | 0.85 | 0.16 | 0.85 | +0.0 | core 3/5 |
 | 2026-09-04 | Without a Roof | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.53 | 1.60 | 1.00 | 0.85 | 0.79 | 0.00 | +60.5 | core 3/5 |
 | 2026-09-03 | Omen Esports | W | 2-1 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.52 | 1.54 | 1.00 | 0.81 | 0.21 | 0.81 | +0.3 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-09-03 | FarmVille | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.52 | 1.60 | 1.00 | 0.84 | 0.84 | 0.00 | +10.3 | core 3/5 |
 | 2026-09-01 | Voca | L | 1-2 | VRS-tracked 2026-09 | A | vrs | 0.51 | 1.60 | 1.00 | 0.82 | 0.00 | 0.00 | -50.6 | core 3/5 |
-| 2026-08-31 | Overtake Sector | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.50 | 1.60 | 1.00 | 0.81 | 0.79 | 0.00 | +82.7 | core 3/5 |
+| 2026-08-31 | Overtake Sector | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.50 | 1.60 | 1.00 | 0.81 | 0.81 | 0.00 | +82.7 | core 3/5 |
 | 2026-08-30 | Olympus | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.50 | 1.46 | 1.00 | 0.74 | 0.45 | 0.00 | +16.8 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-08-30 | Voca | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.50 | 1.60 | 1.00 | 0.80 | 0.00 | 0.00 | -128.4 | core 3/5 |
+| 2026-08-30 | Voca | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.50 | 1.60 | 1.00 | 0.80 | 0.00 | 0.00 | -128.5 | core 3/5 |
 | 2026-08-28 | Desi Boyz | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.46 | 1.00 | 0.71 | 0.53 | 0.71 | +23.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-08-28 | Chicken Coop | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.48 | 1.60 | 1.00 | 0.77 | 0.59 | 0.00 | +2.3 | core 3/5 |
-| 2026-08-26 | Overtake Sector | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.46 | 1.00 | 0.69 | 0.68 | 0.69 | +12.0 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-08-26 | Overtake Sector | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.46 | 1.00 | 0.69 | 0.69 | 0.69 | +12.0 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-08-26 | Iowa Stormboar | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.47 | 1.60 | 1.00 | 0.75 | 0.46 | 0.75 | +1.0 | core 3/5 |
 | 2026-08-25 | Elusive | W | 2-0 | VRS-tracked 2026-08 | A | vrs | 0.46 | 1.60 | 1.00 | 0.74 | 0.44 | 0.00 | +0.4 | core 3/5 |
 | 2026-08-21 | LAG Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.46 | 1.00 | 0.64 | 0.64 | 0.64 | +136.5 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
@@ -106,17 +106,17 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-13 | SportsBetExpert | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.46 | 1.00 | 0.57 | 0.46 | 0.57 | +170.1 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-08-13 | Club 333 | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.46 | 1.00 | 0.56 | 0.00 | 0.00 | -25.0 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-08-07 | academy 4 gifted children | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.46 | 1.00 | 0.50 | 0.14 | 0.50 | +8.2 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-08-02 | SportsBetExpert | L | 0-2 | StarSeries S20 - Closed Qualifier NA | C | faceit-tournament | 0.31 | 1.60 | 1.00 | 0.50 | 0.00 | 0.00 | -116.1 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-08-02 | SportsBetExpert | L | 0-2 | StarSeries S20 - Closed Qualifier NA | C | faceit-tournament | 0.31 | 1.60 | 1.00 | 0.50 | 0.00 | 0.00 | -116.2 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-08-01 | regain | W | 2-0 | StarSeries S20 - Closed Qualifier NA | C | faceit-tournament | 0.30 | 1.60 | 1.00 | 0.49 | 0.37 | 0.00 | +87.2 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-08-01 | SportsBetExpert | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.30 | 1.60 | 1.00 | 0.49 | 0.00 | 0.00 | -184.2 | core 3/5 |
-| 2026-07-31 | regain | W | 2-0 | VRS-tracked 2026-07 | A | vrs | 0.30 | 1.60 | 1.00 | 0.48 | 0.36 | 0.00 | +77.2 | core 3/5 |
-| 2026-07-29 | Playing for fun | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.04 | 0.42 | +96.7 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-07-29 | NRG | L | 1-2 | VRS-tracked 2026-07 | A | vrs | 0.28 | 1.60 | 1.00 | 0.45 | 0.00 | 0.00 | -196.5 | core 3/5 |
+| 2026-08-01 | SportsBetExpert | L | 0-2 | VRS-tracked 2026-08 | A | vrs | 0.30 | 1.60 | 1.00 | 0.49 | 0.00 | 0.00 | -184.1 | core 3/5 |
+| 2026-07-31 | regain | W | 2-0 | VRS-tracked 2026-07 | A | vrs | 0.30 | 1.60 | 1.00 | 0.48 | 0.36 | 0.00 | +77.6 | core 3/5 |
+| 2026-07-29 | Playing for fun | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.04 | 0.42 | +96.9 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
+| 2026-07-29 | NRG | L | 1-2 | VRS-tracked 2026-07 | A | vrs | 0.28 | 1.60 | 1.00 | 0.45 | 0.00 | 0.00 | -196.9 | core 3/5 |
 | 2026-07-28 | LAG Gaming | W | 2-0 | StarSeries S20 - Closed Qualifier NA | C | faceit-tournament | 0.28 | 1.60 | 1.00 | 0.45 | 0.45 | 0.00 | +257.9 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-07-28 | Phantom Sense | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.41 | 0.11 | 0.41 | +22.4 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-07-24 | GRIT | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.46 | 1.00 | 0.37 | 0.04 | 0.37 | +0.2 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-07-22 | counterstrike Team | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.46 | 1.00 | 0.35 | 0.07 | 0.35 | +0.0 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
 | 2026-07-15 | Squeegee | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.46 | 1.00 | 0.28 | 0.02 | 0.28 | +0.3 | Grizzleey, WUMBO1, freshie, nicx, ogwizard |
-| 2026-07-09 | regain | L | 1-2 | VRS-tracked 2026-07 | A | vrs | 0.15 | 1.60 | 1.00 | 0.24 | 0.00 | 0.00 | -303.8 | core 3/5 |
+| 2026-07-09 | regain | L | 1-2 | VRS-tracked 2026-07 | A | vrs | 0.15 | 1.60 | 1.00 | 0.24 | 0.00 | 0.00 | -304.2 | core 3/5 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

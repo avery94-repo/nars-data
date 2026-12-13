@@ -3,15 +3,15 @@ Team Name: Casual Mature Gamers
 Roster: -larry, -fakez, Panda1__, OSKAVELIw0w-, armali
 NARS Rank: 116 of 494
 
-Final Rating: 1654.2
-Seeded Start: 1418.9
-H2H Adjustment: +235.3
+Final Rating: 1654.1
+Seeded Start: 1418.6
+H2H Adjustment: +235.5
 
-Final Rating (1654.2) = Seeded Start (1418.9) + H2H Adjustment (+235.3)
+Final Rating (1654.1) = Seeded Start (1418.6) + H2H Adjustment (+235.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.228 x 1400 = 1418.9
+                = 1100 + 0.228 x 1400 = 1418.6
 
 seed_factor 0.228 = 0.25 x Tier Exposure (0.126) + 0.50 x Quality Wins (0.066) + 0.25 x Opponent Network (0.653)
 

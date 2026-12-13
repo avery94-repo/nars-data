@@ -3,11 +3,11 @@ Team Name: Pipe Layers
 Roster: lockzfps, Flarmm, Hyzo, ZhuZhoo, payn3
 NARS Rank: 314 of 494
 
-Final Rating: 1272.4
+Final Rating: 1272.3
 Seeded Start: 1170.1
-H2H Adjustment: +102.3
+H2H Adjustment: +102.2
 
-Final Rating (1272.4) = Seeded Start (1170.1) + H2H Adjustment (+102.3)
+Final Rating (1272.3) = Seeded Start (1170.1) + H2H Adjustment (+102.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

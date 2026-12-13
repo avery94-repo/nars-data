@@ -3,15 +3,15 @@ Team Name: CRN Gaming
 Roster: n4cho, Danight222, bl_ueeexx, xdfc, Zeusss0
 NARS Rank: 143 of 494
 
-Final Rating: 1597.5
-Seeded Start: 1226.5
+Final Rating: 1597.4
+Seeded Start: 1226.4
 H2H Adjustment: +371.0
 
-Final Rating (1597.5) = Seeded Start (1226.5) + H2H Adjustment (+371.0)
+Final Rating (1597.4) = Seeded Start (1226.4) + H2H Adjustment (+371.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.090 x 1400 = 1226.5
+                = 1100 + 0.090 x 1400 = 1226.4
 
 seed_factor 0.090 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.017) + 0.25 x Opponent Network (0.282)
 

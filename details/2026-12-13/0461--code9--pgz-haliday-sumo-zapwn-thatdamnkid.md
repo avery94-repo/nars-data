@@ -4,14 +4,14 @@ Roster: pGz, Haliday, sumo, zapwn, Thatdamnkid
 NARS Rank: 461 of 494
 
 Final Rating: 833.8
-Seeded Start: 1152.2
-H2H Adjustment: -318.4 (capped at +-300, raw -318.3)
+Seeded Start: 1152.1
+H2H Adjustment: -318.3
 
-Final Rating (833.8) = Seeded Start (1152.2) + H2H Adjustment (-318.4)
+Final Rating (833.8) = Seeded Start (1152.1) + H2H Adjustment (-318.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.037 x 1400 = 1152.2
+                = 1100 + 0.037 x 1400 = 1152.1
 
 seed_factor 0.037 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.003) + 0.25 x Opponent Network (0.071)
 

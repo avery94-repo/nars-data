@@ -1,17 +1,17 @@
 ### Roster Details
 Team Name: WhiteBoyWinter
 Roster: dirtydan, ronin7, -DacS-, LoneStarrr, TrueRedux
-NARS Rank: 128 of 494
+NARS Rank: 127 of 494
 
-Final Rating: 1631.9
-Seeded Start: 1451.8
-H2H Adjustment: +180.1
+Final Rating: 1631.8
+Seeded Start: 1451.5
+H2H Adjustment: +180.3
 
-Final Rating (1631.9) = Seeded Start (1451.8) + H2H Adjustment (+180.1)
+Final Rating (1631.8) = Seeded Start (1451.5) + H2H Adjustment (+180.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.251 x 1400 = 1451.8
+                = 1100 + 0.251 x 1400 = 1451.5
 
 seed_factor 0.251 = 0.25 x Tier Exposure (0.127) + 0.50 x Quality Wins (0.086) + 0.25 x Opponent Network (0.705)
 
@@ -35,8 +35,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-13 | Mud Wizards | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.13 | 1.06 | +33.2 | -DacS-, RavensBOSS, TrueRedux, fatguy, ronin7 |
 | 2026-11-05 | mokey mokey | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.13 | 1.00 | +78.8 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
 | 2026-10-30 | Remnant | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.12 | 0.96 | +77.5 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
-| 2026-10-28 | DingTone | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -268.1 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
-| 2026-10-27 | Double Dink | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.88 | 1.06 | 1.00 | 0.94 | 0.07 | 0.94 | +111.5 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
+| 2026-10-28 | DingTone | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -268.2 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
+| 2026-10-27 | Double Dink | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.88 | 1.06 | 1.00 | 0.94 | 0.07 | 0.94 | +111.6 | -DacS-, Tr1ck, dirtydan, fatguy, ronin7 |
 | 2026-10-21 | Adria eSports | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -151.5 | -DacS-, LoneStarrr, Tr1ck, dirtydan, fatguy, ronin7 |
 | 2026-10-14 | Black Dragon Society | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.06 | 0.85 | +178.2 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |
 | 2026-10-14 | Veniversum | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -175.8 | -DacS-, RavensBOSS, Tr1ck, dirtydan, ronin7 |

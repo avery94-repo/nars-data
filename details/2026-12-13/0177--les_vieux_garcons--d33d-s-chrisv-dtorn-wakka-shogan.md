@@ -3,15 +3,15 @@ Team Name: LES VIEUX GARCONS
 Roster: d33d-s, chrisV, DTorn, wAKKa, shogaN
 NARS Rank: 177 of 494
 
-Final Rating: 1543.2
-Seeded Start: 1225.8
+Final Rating: 1543.1
+Seeded Start: 1225.7
 H2H Adjustment: +317.4
 
-Final Rating (1543.2) = Seeded Start (1225.8) + H2H Adjustment (+317.4)
+Final Rating (1543.1) = Seeded Start (1225.7) + H2H Adjustment (+317.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.090 x 1400 = 1225.8
+                = 1100 + 0.090 x 1400 = 1225.7
 
 seed_factor 0.090 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.016) + 0.25 x Opponent Network (0.282)
 

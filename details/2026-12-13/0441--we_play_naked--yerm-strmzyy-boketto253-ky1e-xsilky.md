@@ -3,15 +3,15 @@ Team Name: We Play Naked
 Roster: yerm, strmzyy, Boketto253, Ky1e, xSilky
 NARS Rank: 441 of 494
 
-Final Rating: 950.8
-Seeded Start: 1281.1
+Final Rating: 950.6
+Seeded Start: 1280.9
 H2H Adjustment: -330.3
 
-Final Rating (950.8) = Seeded Start (1281.1) + H2H Adjustment (-330.3)
+Final Rating (950.6) = Seeded Start (1280.9) + H2H Adjustment (-330.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.129 x 1400 = 1281.1
+                = 1100 + 0.129 x 1400 = 1280.9
 
 seed_factor 0.129 = 0.25 x Tier Exposure (0.095) + 0.50 x Quality Wins (0.033) + 0.25 x Opponent Network (0.356)
 
@@ -37,8 +37,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | noname | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -115.7 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-10-07 | GeneticDiff | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -8.2 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-09-08 | Mach 5 | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.00 | 0.00 | -26.3 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
-| 2026-09-04 | Costco Family | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.05 | 0.53 | +149.8 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
-| 2026-09-02 | Firstwave | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -92.4 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
+| 2026-09-04 | Costco Family | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.05 | 0.53 | +149.9 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
+| 2026-09-02 | Firstwave | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -92.5 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-08-28 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -15.6 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-08-26 | NoPrac | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -108.0 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-08-21 | VeryBigDoogoos | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.01 | 0.44 | +135.8 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
@@ -48,7 +48,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-06 | The Ohio Meat Wagon | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -185.7 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-07-31 | Sharp | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -42.6 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-07-29 | HiveMind | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -17.3 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
-| 2026-07-25 | Firstwave | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.26 | 1.00 | 1.00 | 0.26 | 0.00 | 0.00 | -242.1 | 0MANA, Boketto253, Ky1e, strmzyy, yerm |
+| 2026-07-25 | Firstwave | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.26 | 1.00 | 1.00 | 0.26 | 0.00 | 0.00 | -242.2 | 0MANA, Boketto253, Ky1e, strmzyy, yerm |
 | 2026-07-17 | High-Tech Performance | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.01 | 0.20 | +202.3 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 | 2026-07-15 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.01 | 0.19 | +178.2 | Boketto253, Ky1e, strmzyy, xSilky, yerm |
 

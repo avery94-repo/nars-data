@@ -3,17 +3,17 @@ Team Name: Sodium
 Roster: Cowpoke-JFK, EditerQWAS, daltoid, Mazda_M8, Sorbear
 NARS Rank: 275 of 494
 
-Final Rating: 1359.0
-Seeded Start: 1313.0
-H2H Adjustment: +46.0
+Final Rating: 1358.9
+Seeded Start: 1312.8
+H2H Adjustment: +46.1
 
-Final Rating (1359.0) = Seeded Start (1313.0) + H2H Adjustment (+46.0)
+Final Rating (1358.9) = Seeded Start (1312.8) + H2H Adjustment (+46.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.152 x 1400 = 1313.0
+                = 1100 + 0.152 x 1400 = 1312.8
 
-seed_factor 0.152 = 0.25 x Tier Exposure (0.127) + 0.50 x Quality Wins (0.036) + 0.25 x Opponent Network (0.410)
+seed_factor 0.152 = 0.25 x Tier Exposure (0.127) + 0.50 x Quality Wins (0.035) + 0.25 x Opponent Network (0.410)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -31,11 +31,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-11 | de_throne | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.07 | 1.05 | +29.5 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
 | 2026-11-04 | Green Grove Retirement | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -10.7 | Cowpoke-JFK, EditerQWAS, Oz_-_, Sorbear, daltoid |
 | 2026-10-30 | drunk cigs dont count | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -33.9 | Chef-JFK, Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear |
-| 2026-10-29 | Boop Boop Gang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.12 | 0.96 | +139.9 | Chef-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
+| 2026-10-29 | Boop Boop Gang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.12 | 0.96 | +140.0 | Chef-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
 | 2026-10-28 | CN Chill Boyz | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-21 | Eightball | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-15 | Transcended | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -223.0 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Oz_-_, daltoid |
-| 2026-10-14 | Comeback Bandits | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.06 | 0.85 | +96.9 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
+| 2026-10-14 | Comeback Bandits | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.06 | 0.85 | +97.0 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
 | 2026-10-09 | TOP SHELF WHIFFERS | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-07 | LAF | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -246.6 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |
 | 2026-09-10 | The ESEA Clout Tokens | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.57 | 1.10 | 1.00 | 0.63 | 0.08 | 0.63 | +142.2 | Cowpoke-JFK, EditerQWAS, Mazda_M8, Sorbear, daltoid |

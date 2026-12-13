@@ -3,15 +3,15 @@ Team Name: DMA
 Roster: Sosa_-, Kally, Brensylvania, JootyBIG, Iceman67
 NARS Rank: 444 of 494
 
-Final Rating: 941.0
-Seeded Start: 1241.3
+Final Rating: 940.9
+Seeded Start: 1241.2
 H2H Adjustment: -300.3
 
-Final Rating (941.0) = Seeded Start (1241.3) + H2H Adjustment (-300.3)
+Final Rating (940.9) = Seeded Start (1241.2) + H2H Adjustment (-300.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.101 x 1400 = 1241.3
+                = 1100 + 0.101 x 1400 = 1241.2
 
 seed_factor 0.101 = 0.25 x Tier Exposure (0.074) + 0.50 x Quality Wins (0.020) + 0.25 x Opponent Network (0.289)
 
@@ -39,6 +39,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | KIS | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -146.3 | -paulrudd, Brensylvania, Iceman67, Kally, Sosa_- |
 | 2026-09-08 | Employed | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.56 | 1.04 | 1.00 | 0.58 | 0.02 | 0.58 | +49.3 | Brensylvania, Iceman67, JootyBIG, Kally, Sosa_- |
 | 2026-09-03 | makeSHIFT | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.52 | 1.04 | 1.00 | 0.55 | 0.00 | 0.00 | -125.8 | Brensylvania, Iceman67, JootyBIG, Kally, Sosa_- |
-| 2026-09-02 | STALLOONS BALLOONS | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.52 | 1.04 | 1.00 | 0.54 | 0.06 | 0.54 | +346.3 | Brensylvania, Iceman67, JootyBIG, Kally, Sosa_- |
+| 2026-09-02 | STALLOONS BALLOONS | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.52 | 1.04 | 1.00 | 0.54 | 0.06 | 0.54 | +346.2 | Brensylvania, Iceman67, JootyBIG, Kally, Sosa_- |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -1,19 +1,19 @@
 ### Roster Details
 Team Name: Kodaks Lettuce
 Roster: FleX-, pxnk, BigMatt, KuShark, JD3-
-NARS Rank: 401 of 494
+NARS Rank: 402 of 494
 
-Final Rating: 1054.9
-Seeded Start: 1269.6
-H2H Adjustment: -214.7
+Final Rating: 1054.7
+Seeded Start: 1269.5
+H2H Adjustment: -214.8
 
-Final Rating (1054.9) = Seeded Start (1269.6) + H2H Adjustment (-214.7)
+Final Rating (1054.7) = Seeded Start (1269.5) + H2H Adjustment (-214.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.121 x 1400 = 1269.6
+                = 1100 + 0.121 x 1400 = 1269.5
 
-seed_factor 0.121 = 0.25 x Tier Exposure (0.075) + 0.50 x Quality Wins (0.024) + 0.25 x Opponent Network (0.362)
+seed_factor 0.121 = 0.25 x Tier Exposure (0.074) + 0.50 x Quality Wins (0.024) + 0.25 x Opponent Network (0.362)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

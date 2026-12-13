@@ -3,15 +3,15 @@ Team Name: Brobies
 Roster: BIGJ0E, Guildenstern, Pocket-l-, ZAQQ, WiggSplitter
 NARS Rank: 392 of 494
 
-Final Rating: 1078.6
-Seeded Start: 1152.8
+Final Rating: 1078.5
+Seeded Start: 1152.7
 H2H Adjustment: -74.2
 
-Final Rating (1078.6) = Seeded Start (1152.8) + H2H Adjustment (-74.2)
+Final Rating (1078.5) = Seeded Start (1152.7) + H2H Adjustment (-74.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.038 x 1400 = 1152.8
+                = 1100 + 0.038 x 1400 = 1152.7
 
 seed_factor 0.038 = 0.25 x Tier Exposure (0.067) + 0.50 x Quality Wins (0.005) + 0.25 x Opponent Network (0.075)
 

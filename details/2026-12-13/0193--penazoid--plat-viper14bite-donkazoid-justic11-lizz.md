@@ -3,17 +3,17 @@ Team Name: penazoid
 Roster: Plat, viper14bite, donkazoid, Justic11, lizzaarrd
 NARS Rank: 193 of 494
 
-Final Rating: 1507.5
-Seeded Start: 1414.9
+Final Rating: 1507.3
+Seeded Start: 1414.7
 H2H Adjustment: +92.6
 
-Final Rating (1507.5) = Seeded Start (1414.9) + H2H Adjustment (+92.6)
+Final Rating (1507.3) = Seeded Start (1414.7) + H2H Adjustment (+92.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.225 x 1400 = 1414.9
+                = 1100 + 0.225 x 1400 = 1414.7
 
-seed_factor 0.225 = 0.25 x Tier Exposure (0.151) + 0.50 x Quality Wins (0.078) + 0.25 x Opponent Network (0.594)
+seed_factor 0.225 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.077) + 0.25 x Opponent Network (0.594)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -50,13 +50,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | OnlyFans | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.09 | 1.00 | 0.46 | 0.00 | 0.00 | -14.4 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-08-18 | Manx Recovery Program | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.09 | 1.00 | 0.46 | 0.00 | 0.00 | -134.4 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-08-12 | Pugging4Pumpkin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.02 | 0.41 | +125.2 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
-| 2026-08-11 | Crimson Vortex | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.37 | 1.09 | 1.00 | 0.41 | 0.00 | 0.00 | -129.3 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
+| 2026-08-11 | Crimson Vortex | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.37 | 1.09 | 1.00 | 0.40 | 0.00 | 0.00 | -129.3 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-08-05 | ALL IN | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.00 | 0.00 | -362.7 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
-| 2026-07-31 | Binky | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.03 | 0.32 | +111.9 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
+| 2026-07-31 | Binky | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.03 | 0.32 | +111.8 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-07-29 | strawberry poptarts | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +144.0 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
-| 2026-07-24 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.03 | 0.27 | +96.6 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
+| 2026-07-24 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.03 | 0.27 | +96.5 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 | 2026-07-22 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.05 | 0.26 | +396.2 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
-| 2026-07-21 | Over Your Head | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.23 | 1.09 | 1.00 | 0.25 | 0.00 | 0.00 | -123.4 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
-| 2026-07-16 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.00 | 0.00 | -302.4 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
+| 2026-07-21 | Over Your Head | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.23 | 1.09 | 1.00 | 0.25 | 0.00 | 0.00 | -123.2 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
+| 2026-07-16 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.00 | 0.00 | -302.3 | Justic11, Plat, donkazoid, lizzaarrd, viper14bite |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

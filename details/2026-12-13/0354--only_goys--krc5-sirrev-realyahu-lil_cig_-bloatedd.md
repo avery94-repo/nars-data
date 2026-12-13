@@ -4,16 +4,16 @@ Roster: kRc5, SirRev, realYahu, Lil_Cig_, Bloatedd
 NARS Rank: 354 of 494
 
 Final Rating: 1167.4
-Seeded Start: 1180.4
-H2H Adjustment: -13.0
+Seeded Start: 1180.3
+H2H Adjustment: -12.9
 
-Final Rating (1167.4) = Seeded Start (1180.4) + H2H Adjustment (-13.0)
+Final Rating (1167.4) = Seeded Start (1180.3) + H2H Adjustment (-12.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.057 x 1400 = 1180.4
+                = 1100 + 0.057 x 1400 = 1180.3
 
-seed_factor 0.057 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.007) + 0.25 x Opponent Network (0.145)
+seed_factor 0.057 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.007) + 0.25 x Opponent Network (0.145)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

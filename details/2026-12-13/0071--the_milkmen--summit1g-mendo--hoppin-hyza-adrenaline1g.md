@@ -4,14 +4,14 @@ Roster: summit1g, mendo-, Hoppin, hyza, Adrenaline1g
 NARS Rank: 71 of 494
 
 Final Rating: 1777.8
-Seeded Start: 1223.3
-H2H Adjustment: +554.5 (capped at +-300, raw +554.6)
+Seeded Start: 1223.2
+H2H Adjustment: +554.6
 
-Final Rating (1777.8) = Seeded Start (1223.3) + H2H Adjustment (+554.5)
+Final Rating (1777.8) = Seeded Start (1223.2) + H2H Adjustment (+554.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.088 x 1400 = 1223.3
+                = 1100 + 0.088 x 1400 = 1223.2
 
 seed_factor 0.088 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.282)
 

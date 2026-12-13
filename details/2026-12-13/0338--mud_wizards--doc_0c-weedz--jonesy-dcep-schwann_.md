@@ -3,17 +3,17 @@ Team Name: Mud Wizards
 Roster: doc_0c, weedz-, JoNeSY, dcep, Schwann_
 NARS Rank: 338 of 494
 
-Final Rating: 1227.4
-Seeded Start: 1325.2
+Final Rating: 1227.3
+Seeded Start: 1325.1
 H2H Adjustment: -97.8
 
-Final Rating (1227.4) = Seeded Start (1325.2) + H2H Adjustment (-97.8)
+Final Rating (1227.3) = Seeded Start (1325.1) + H2H Adjustment (-97.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.161 x 1400 = 1325.2
+                = 1100 + 0.161 x 1400 = 1325.1
 
-seed_factor 0.161 = 0.25 x Tier Exposure (0.127) + 0.50 x Quality Wins (0.037) + 0.25 x Opponent Network (0.442)
+seed_factor 0.161 = 0.25 x Tier Exposure (0.126) + 0.50 x Quality Wins (0.037) + 0.25 x Opponent Network (0.442)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

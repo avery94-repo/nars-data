@@ -3,11 +3,11 @@ Team Name: Lasgana Seniors
 Roster: yelraD, controltaker, wheeler-, MuffDaddy, Alphite
 NARS Rank: 234 of 494
 
-Final Rating: 1433.7
+Final Rating: 1433.6
 Seeded Start: 1203.5
-H2H Adjustment: +230.2
+H2H Adjustment: +230.1
 
-Final Rating (1433.7) = Seeded Start (1203.5) + H2H Adjustment (+230.2)
+Final Rating (1433.6) = Seeded Start (1203.5) + H2H Adjustment (+230.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

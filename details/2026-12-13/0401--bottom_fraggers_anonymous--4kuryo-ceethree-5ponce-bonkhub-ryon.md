@@ -1,7 +1,7 @@
 ### Roster Details
 Team Name: Bottom Fraggers Anonymous
 Roster: 4kuryo, CeeThree, 5ponce, bonkhub, Ryon
-NARS Rank: 402 of 494
+NARS Rank: 401 of 494
 
 Final Rating: 1054.9
 Seeded Start: 1194.6

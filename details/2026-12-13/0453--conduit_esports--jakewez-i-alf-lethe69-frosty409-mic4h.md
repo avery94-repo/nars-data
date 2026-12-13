@@ -3,11 +3,11 @@ Team Name: Conduit eSports
 Roster: JakeWez, i-alf, Lethe69, Frosty409, mic4h
 NARS Rank: 453 of 494
 
-Final Rating: 902.5
+Final Rating: 902.4
 Seeded Start: 1156.1
-H2H Adjustment: -253.6
+H2H Adjustment: -253.7
 
-Final Rating (902.5) = Seeded Start (1156.1) + H2H Adjustment (-253.6)
+Final Rating (902.4) = Seeded Start (1156.1) + H2H Adjustment (-253.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -31,7 +31,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-07 | on disability | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.01 | 0.34 | +297.3 | Frosty409, ImminentG, JakeWez, Lethe69, mic4h |
 | 2026-08-05 | Climbers | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -175.5 | Frosty409, ImminentG, JakeWez, Lethe69, mic4h |
 | 2026-07-31 | GOMI dot CLUB | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -296.1 | Frosty409, ImminentG, JakeWez, i-alf, mic4h |
-| 2026-07-29 | GoonAssOldheads | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +62.8 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
+| 2026-07-29 | GoonAssOldheads | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +62.7 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-07-26 | Podular Robotics | L | 0-1 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.00 | 0.00 | -157.0 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-07-25 | HeadShot Esports | W | W/O | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.03 | 0.30 | +140.1 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-07-22 | Lan Bears | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.01 | 0.24 | +318.8 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |

@@ -3,11 +3,11 @@ Team Name: bald fish
 Roster: Solstice, atsumori, Krollie, capital2876, hibiquack
 NARS Rank: 263 of 494
 
-Final Rating: 1384.9
+Final Rating: 1384.8
 Seeded Start: 1196.4
-H2H Adjustment: +188.5
+H2H Adjustment: +188.4
 
-Final Rating (1384.9) = Seeded Start (1196.4) + H2H Adjustment (+188.5)
+Final Rating (1384.8) = Seeded Start (1196.4) + H2H Adjustment (+188.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

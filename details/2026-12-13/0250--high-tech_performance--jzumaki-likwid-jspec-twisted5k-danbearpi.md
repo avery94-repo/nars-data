@@ -3,17 +3,17 @@ Team Name: High-Tech Performance
 Roster: jzumaki, likwid, jspec, Twisted5k, danbearpig
 NARS Rank: 250 of 494
 
-Final Rating: 1398.9
-Seeded Start: 1195.7
-H2H Adjustment: +203.2
+Final Rating: 1398.7
+Seeded Start: 1195.6
+H2H Adjustment: +203.1
 
-Final Rating (1398.9) = Seeded Start (1195.7) + H2H Adjustment (+203.2)
+Final Rating (1398.7) = Seeded Start (1195.6) + H2H Adjustment (+203.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.068 x 1400 = 1195.7
+                = 1100 + 0.068 x 1400 = 1195.6
 
-seed_factor 0.068 = 0.25 x Tier Exposure (0.048) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.201)
+seed_factor 0.068 = 0.25 x Tier Exposure (0.048) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.200)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

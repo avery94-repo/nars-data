@@ -3,15 +3,15 @@ Team Name: After Peak
 Roster: drunkhero, acroniks, Special-K, Tweekman, skrrrrleet
 NARS Rank: 331 of 494
 
-Final Rating: 1236.8
-Seeded Start: 1363.3
+Final Rating: 1236.6
+Seeded Start: 1363.1
 H2H Adjustment: -126.5
 
-Final Rating (1236.8) = Seeded Start (1363.3) + H2H Adjustment (-126.5)
+Final Rating (1236.6) = Seeded Start (1363.1) + H2H Adjustment (-126.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.188 x 1400 = 1363.3
+                = 1100 + 0.188 x 1400 = 1363.1
 
 seed_factor 0.188 = 0.25 x Tier Exposure (0.123) + 0.50 x Quality Wins (0.045) + 0.25 x Opponent Network (0.540)
 
@@ -47,11 +47,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | The Homies | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -5.1 | Special-K, Tweekman, acroniks, hoodrych, skrrrrleet |
 | 2026-08-12 | HUMA | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -176.1 | Special-K, Tweekman, acroniks, drunkhero, hoodrych |
 | 2026-08-07 | Baja Blasters | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -100.2 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
-| 2026-08-05 | Schadenfreude | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -24.8 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
+| 2026-08-05 | Schadenfreude | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -24.7 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-07-31 | Sleepers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -41.8 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
-| 2026-07-29 | Gregs New Cut | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -106.1 | Special-K, Tweekman, acroniks, drunkhero, hoodrych, skrrrrleet |
+| 2026-07-29 | Gregs New Cut | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -106.2 | Special-K, Tweekman, acroniks, drunkhero, hoodrych, skrrrrleet |
 | 2026-07-24 | Meepins | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -144.5 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
-| 2026-07-22 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -269.1 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
+| 2026-07-22 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -269.0 | Special-K, Tweekman, acroniks, drunkhero, skrrrrleet |
 | 2026-07-17 | Texas Orange | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -15.4 | Special-K, Tweekman, acroniks, hoodrych, skrrrrleet |
 | 2026-07-15 | Fortis Fortuna Adiuvat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -204.6 | Special-K, Tweekman, acroniks, hoodrych, skrrrrleet |
 

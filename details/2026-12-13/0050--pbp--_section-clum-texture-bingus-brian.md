@@ -3,15 +3,15 @@ Team Name: PBP
 Roster: _Section, Clum, texture, bingus, brian
 NARS Rank: 50 of 494
 
-Final Rating: 1877.9
-Seeded Start: 1431.6
-H2H Adjustment: +446.3
+Final Rating: 1877.8
+Seeded Start: 1431.4
+H2H Adjustment: +446.4 (capped at +-300, raw +446.5)
 
-Final Rating (1877.9) = Seeded Start (1431.6) + H2H Adjustment (+446.3)
+Final Rating (1877.8) = Seeded Start (1431.4) + H2H Adjustment (+446.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.237 x 1400 = 1431.6
+                = 1100 + 0.237 x 1400 = 1431.4
 
 seed_factor 0.237 = 0.25 x Tier Exposure (0.129) + 0.50 x Quality Wins (0.075) + 0.25 x Opponent Network (0.669)
 

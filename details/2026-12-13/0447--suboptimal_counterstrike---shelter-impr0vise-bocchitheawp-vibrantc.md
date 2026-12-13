@@ -3,15 +3,15 @@ Team Name: Suboptimal counterstrike
 Roster: -Shelter, impr0vise, BocchiTheAwp, vibrantcs, Feathers
 NARS Rank: 447 of 494
 
-Final Rating: 924.4
-Seeded Start: 1135.7
+Final Rating: 924.3
+Seeded Start: 1135.6
 H2H Adjustment: -211.3
 
-Final Rating (924.4) = Seeded Start (1135.7) + H2H Adjustment (-211.3)
+Final Rating (924.3) = Seeded Start (1135.6) + H2H Adjustment (-211.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.025 x 1400 = 1135.7
+                = 1100 + 0.025 x 1400 = 1135.6
 
 seed_factor 0.025 = 0.25 x Tier Exposure (0.052) + 0.50 x Quality Wins (0.002) + 0.25 x Opponent Network (0.045)
 
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-20 | Belladonna | W | 0-0 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.64 | 1.00 | 1.00 | 0.64 | 0.03 | 0.64 | +113.1 | BocchiTheAwp, Feathers, Soul541, pizza-, vibrantcs |
 | 2026-09-20 | Shimmer | L | 0-1 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.64 | 1.00 | 1.00 | 0.64 | 0.00 | 0.00 | -0.5 | BocchiTheAwp, Feathers, Soul541, pizza-, vibrantcs |
 | 2026-09-20 | NYX | L | 0-1 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.64 | 1.00 | 1.00 | 0.64 | 0.00 | 0.00 | -99.7 | BocchiTheAwp, Feathers, Soul541, pizza-, vibrantcs |
-| 2026-09-20 | Koi Pond | L | 0-1 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.64 | 1.00 | 1.00 | 0.64 | 0.00 | 0.00 | -33.6 | BocchiTheAwp, Feathers, Soul541, pizza-, vibrantcs |
+| 2026-09-20 | Koi Pond | L | 0-1 | Brace For Impact: NA Women's Cash Cup September 2026 | C | faceit-tournament | 0.64 | 1.00 | 1.00 | 0.64 | 0.00 | 0.00 | -33.7 | BocchiTheAwp, Feathers, Soul541, pizza-, vibrantcs |
 | 2026-09-02 | du bist gut genug | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -190.6 | -Shelter, BocchiTheAwp, Feathers, impr0vise, vibrantcs |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

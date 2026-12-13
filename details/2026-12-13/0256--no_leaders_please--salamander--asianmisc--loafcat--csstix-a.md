@@ -3,17 +3,17 @@ Team Name: No Leaders Please
 Roster: Salamander-, asianmisc, -LoafCat-, CSStix, auti_
 NARS Rank: 256 of 494
 
-Final Rating: 1394.8
-Seeded Start: 1404.0
-H2H Adjustment: -9.2
+Final Rating: 1394.7
+Seeded Start: 1403.8
+H2H Adjustment: -9.1
 
-Final Rating (1394.8) = Seeded Start (1404.0) + H2H Adjustment (-9.2)
+Final Rating (1394.7) = Seeded Start (1403.8) + H2H Adjustment (-9.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.217 x 1400 = 1404.0
+                = 1100 + 0.217 x 1400 = 1403.8
 
-seed_factor 0.217 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.071) + 0.25 x Opponent Network (0.577)
+seed_factor 0.217 = 0.25 x Tier Exposure (0.149) + 0.50 x Quality Wins (0.071) + 0.25 x Opponent Network (0.577)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -45,12 +45,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-26 | MINDTRIP | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.08 | 0.52 | +77.2 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-08-19 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +84.1 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-08-14 | Abusement Park | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.02 | 0.43 | +270.0 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-08-12 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -286.9 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-08-12 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -286.8 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-08-05 | PASSION | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.04 | 0.36 | +136.6 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-07-31 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -307.5 | -LoafCat-, Battitz, Salamander-, asianmisc, auti_ |
+| 2026-07-31 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -307.4 | -LoafCat-, Battitz, Salamander-, asianmisc, auti_ |
 | 2026-07-29 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.09 | 0.31 | +26.4 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-07-24 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +162.7 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-07-17 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -106.5 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-07-24 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +162.9 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-07-17 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -106.8 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-07-15 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.03 | 0.21 | +226.5 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -1,7 +1,7 @@
 ### Roster Details
 Team Name: Tropic Thunder
 Roster: luckii-, d1shwash3r, Miaoow, -VoN-, Chocolates
-NARS Rank: 323 of 494
+NARS Rank: 322 of 494
 
 Final Rating: 1256.1
 Seeded Start: 1196.4

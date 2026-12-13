@@ -3,15 +3,15 @@ Team Name: Chopped
 Roster: Merle, Casteeya, FullyLaced, _aido_, fatchud
 NARS Rank: 306 of 494
 
-Final Rating: 1286.1
-Seeded Start: 1421.1
+Final Rating: 1285.9
+Seeded Start: 1420.9
 H2H Adjustment: -135.0
 
-Final Rating (1286.1) = Seeded Start (1421.1) + H2H Adjustment (-135.0)
+Final Rating (1285.9) = Seeded Start (1420.9) + H2H Adjustment (-135.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.229 x 1400 = 1421.1
+                = 1100 + 0.229 x 1400 = 1420.9
 
 seed_factor 0.229 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.066) + 0.25 x Opponent Network (0.634)
 
@@ -39,8 +39,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | Tractors | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-16 | 5Frag Gaming | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -34.0 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-10-14 | Kings Gambit | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -89.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-10-09 | DadDick Esports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -211.6 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
-| 2026-10-07 | MadaNASCAR | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.11 | 0.80 | +115.1 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-10-09 | DadDick Esports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -211.5 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
+| 2026-10-07 | MadaNASCAR | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.10 | 0.80 | +115.1 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-09-06 | Bird Lickers | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.54 | 1.16 | 1.00 | 0.63 | 0.00 | 0.00 | -127.6 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-09-04 | Hairy Scary Bandits | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.53 | 1.16 | 1.00 | 0.62 | 0.00 | 0.00 | -66.3 | Casteeya, FullyLaced, Merle, _aido_, fatchud |
 | 2026-09-02 | Solace | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.16 | 1.00 | 0.60 | 0.03 | 0.60 | +42.2 | Casteeya, FullyLaced, Merle, _aido_, fatchud |

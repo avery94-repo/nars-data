@@ -4,14 +4,14 @@ Roster: BaiiNN, DoctorSexyMD, breads, shewba, J0hbe
 NARS Rank: 190 of 494
 
 Final Rating: 1515.5
-Seeded Start: 1197.6
-H2H Adjustment: +317.9 (capped at +-300, raw +318.0)
+Seeded Start: 1197.5
+H2H Adjustment: +318.0
 
-Final Rating (1515.5) = Seeded Start (1197.6) + H2H Adjustment (+317.9)
+Final Rating (1515.5) = Seeded Start (1197.5) + H2H Adjustment (+318.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.070 x 1400 = 1197.6
+                = 1100 + 0.070 x 1400 = 1197.5
 
 seed_factor 0.070 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.011) + 0.25 x Opponent Network (0.212)
 

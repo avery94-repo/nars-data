@@ -3,15 +3,15 @@ Team Name: After Hours
 Roster: angles, Tsczmire, c0w, Treat-PhD, Gamer4shame
 NARS Rank: 439 of 494
 
-Final Rating: 963.6
-Seeded Start: 1133.6
-H2H Adjustment: -170.0
+Final Rating: 963.4
+Seeded Start: 1133.5
+H2H Adjustment: -170.1
 
-Final Rating (963.6) = Seeded Start (1133.6) + H2H Adjustment (-170.0)
+Final Rating (963.4) = Seeded Start (1133.5) + H2H Adjustment (-170.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.024 x 1400 = 1133.6
+                = 1100 + 0.024 x 1400 = 1133.5
 
 seed_factor 0.024 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.004) + 0.25 x Opponent Network (0.043)
 
@@ -28,12 +28,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | The Sweepers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -27.7 | Gamer4shame, Treat-PhD, Tsczmire, angles, c0w |
 | 2026-08-26 | Mach 10 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -110.6 | Gamer4shame, Treat-PhD, Tsczmire, angles, bryanth |
 | 2026-08-19 | It Doesnt Matter | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.03 | 0.42 | +245.7 | Gamer4shame, KingOfKings, Treat-PhD, Tsczmire, c0w |
-| 2026-08-14 | We Play Naked | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -32.8 | KingOfKings, Treat-PhD, angles, bryanth, c0w |
-| 2026-08-12 | VeryBigDoogoos | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -38.3 | Gamer4shame, KingOfKings, Treat-PhD, angles, c0w |
+| 2026-08-14 | We Play Naked | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -32.9 | KingOfKings, Treat-PhD, angles, bryanth, c0w |
+| 2026-08-12 | VeryBigDoogoos | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -38.2 | Gamer4shame, KingOfKings, Treat-PhD, angles, c0w |
 | 2026-08-07 | NoPrac | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -124.3 | Gamer4shame, KingOfKings, Treat-PhD, angles, c0w |
 | 2026-07-31 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -73.0 | Gamer4shame, KingOfKings, Treat-PhD, Tsczmire, c0w |
 | 2026-07-22 | HiveMind | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -64.0 | Gamer4shame, Treat-PhD, Tsczmire, angles, c0w |
 | 2026-07-17 | UltimateDarklordWizardz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -232.9 | Treat-PhD, Tsczmire, angles, c0w, ele-ment |
-| 2026-07-15 | DeathMark E-Sports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.02 | 0.19 | +287.8 | Gamer4shame, KingOfKings, Treat-PhD, Tsczmire, angles |
+| 2026-07-15 | DeathMark E-Sports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.02 | 0.19 | +287.7 | Gamer4shame, KingOfKings, Treat-PhD, Tsczmire, angles |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -3,15 +3,15 @@ Team Name: Alagon
 Roster: Dizzmark, _polo_-, voIo, xerog, 1dkary
 NARS Rank: 140 of 494
 
-Final Rating: 1603.3
-Seeded Start: 1251.4
+Final Rating: 1603.2
+Seeded Start: 1251.3
 H2H Adjustment: +351.9
 
-Final Rating (1603.3) = Seeded Start (1251.4) + H2H Adjustment (+351.9)
+Final Rating (1603.2) = Seeded Start (1251.3) + H2H Adjustment (+351.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.108 x 1400 = 1251.4
+                = 1100 + 0.108 x 1400 = 1251.3
 
 seed_factor 0.108 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.017) + 0.25 x Opponent Network (0.353)
 

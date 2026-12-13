@@ -3,15 +3,15 @@ Team Name: Kahoot Squad
 Roster: COMRADSNIPER, _Kotomi, KrispyKremer, Dark_Potato, Hayvo
 NARS Rank: 377 of 494
 
-Final Rating: 1106.3
-Seeded Start: 1243.3
+Final Rating: 1106.2
+Seeded Start: 1243.2
 H2H Adjustment: -137.0
 
-Final Rating (1106.3) = Seeded Start (1243.3) + H2H Adjustment (-137.0)
+Final Rating (1106.2) = Seeded Start (1243.2) + H2H Adjustment (-137.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.102 x 1400 = 1243.3
+                = 1100 + 0.102 x 1400 = 1243.2
 
 seed_factor 0.102 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.300)
 
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-13 | Team Deathgrip | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.07 | 1.06 | +10.9 | COMRADSNIPER, Hayvo, P_moT, TheSwaggyMc, sleepykt |
 | 2026-11-12 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.06 | 1.00 | 1.06 | 0.08 | 1.06 | +61.3 | COMRADSNIPER, Hayvo, KrispyKremer, TalonGarbage, sleepykt |
 | 2026-11-12 | de_throne | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.99 | 1.06 | 1.00 | 1.05 | 0.07 | 1.05 | +93.4 | COMRADSNIPER, Hayvo, KrispyKremer, TalonGarbage, sleepykt |
-| 2026-11-06 | PogSquad | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -70.8 | COMRADSNIPER, Hayvo, KrispyKremer, TheSwaggyMc, sleepykt |
+| 2026-11-06 | PogSquad | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -70.9 | COMRADSNIPER, Hayvo, KrispyKremer, TheSwaggyMc, sleepykt |
 | 2026-10-30 | Cream Team | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -60.2 | COMRADSNIPER, KrispyKremer, TalonGarbage, TheSwaggyMc, sleepykt |
 | 2026-10-28 | Transcended | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -89.7 | COMRADSNIPER, Hayvo, TalonGarbage, TheSwaggyMc, sleepykt |
 | 2026-10-21 | GoopT | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | monitor off | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-09 | ClanAgain | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -142.5 | COMRADSNIPER, Hayvo, KrispyKremer, TheSwaggyMc, sleepykt |
 | 2026-09-05 | Knox Esports | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.54 | 0.03 | 0.54 | +97.8 | COMRADSNIPER, Hayvo, KrispyKremer, k1re, vexxey |
-| 2026-09-04 | 105mm Dong | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +167.7 | COMRADSNIPER, Hayvo, KrispyKremer, TheSwaggyMc, vexxey |
+| 2026-09-04 | 105mm Dong | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +167.8 | COMRADSNIPER, Hayvo, KrispyKremer, TheSwaggyMc, vexxey |
 | 2026-09-02 | PogSquad | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.00 | 0.00 | -155.5 | COMRADSNIPER, Hayvo, TheSwaggyMc, k1re, vexxey |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

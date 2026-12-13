@@ -3,15 +3,15 @@ Team Name: Dude Picks
 Roster: LordOPies, twinkinator, sascha, -Anarchyz, AGN
 NARS Rank: 285 of 494
 
-Final Rating: 1338.4
-Seeded Start: 1424.7
+Final Rating: 1338.2
+Seeded Start: 1424.5
 H2H Adjustment: -86.3
 
-Final Rating (1338.4) = Seeded Start (1424.7) + H2H Adjustment (-86.3)
+Final Rating (1338.2) = Seeded Start (1424.5) + H2H Adjustment (-86.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.232 x 1400 = 1424.7
+                = 1100 + 0.232 x 1400 = 1424.5
 
 seed_factor 0.232 = 0.25 x Tier Exposure (0.152) + 0.50 x Quality Wins (0.081) + 0.25 x Opponent Network (0.613)
 
@@ -54,6 +54,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -13.5 | -Anarchyz, AGN, LordOPies, sascha, twinkinator |
 | 2026-07-24 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +174.1 | -Anarchyz, AGN, LordOPies, sascha, twinkinator |
 | 2026-07-17 | Old Dads Banging | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +27.4 | -Anarchyz, AGN, LordOPies, sascha, twinkinator |
-| 2026-07-15 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.21 | +64.6 | -Anarchyz, AGN, LordOPies, sascha, twinkinator |
+| 2026-07-15 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.21 | +64.8 | -Anarchyz, AGN, LordOPies, sascha, twinkinator |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

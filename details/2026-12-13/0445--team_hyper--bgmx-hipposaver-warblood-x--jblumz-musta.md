@@ -3,15 +3,15 @@ Team Name: Team Hyper
 Roster: bgmx, hipposaver, warBlood-x-, jblumz, Mustang_TV
 NARS Rank: 445 of 494
 
-Final Rating: 939.9
-Seeded Start: 1148.3
-H2H Adjustment: -208.4
+Final Rating: 939.4
+Seeded Start: 1148.2
+H2H Adjustment: -208.8
 
-Final Rating (939.9) = Seeded Start (1148.3) + H2H Adjustment (-208.4)
+Final Rating (939.4) = Seeded Start (1148.2) + H2H Adjustment (-208.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.034 x 1400 = 1148.3
+                = 1100 + 0.034 x 1400 = 1148.2
 
 seed_factor 0.034 = 0.25 x Tier Exposure (0.097) + 0.50 x Quality Wins (0.001) + 0.25 x Opponent Network (0.039)
 
@@ -41,7 +41,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-05 | New Legends | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.46 | 1.00 | 0.48 | 0.00 | 0.00 | -136.0 | Mustang_TV, Trento, bgmx, hipposaver, jblumz |
 | 2026-07-29 | Olympus | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.00 | 0.00 | -0.6 | Mustang_TV, bgmx, hipposaver, jblumz, warBlood-x- |
 | 2026-07-22 | Beyond Limits | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.46 | 1.00 | 0.35 | 0.00 | 0.00 | -0.5 | Mustang_TV, bgmx, hipposaver, jblumz, warBlood-x- |
-| 2026-07-17 | 027fam | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.46 | 1.00 | 0.30 | 0.00 | 0.00 | -131.8 | Mustang_TV, bgmx, hipposaver, jblumz, warBlood-x- |
-| 2026-07-15 | Playing for fun | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.46 | 1.00 | 0.28 | 0.00 | 0.00 | -132.3 | Mustang_TV, Trento, bgmx, hipposaver, warBlood-x- |
+| 2026-07-17 | 027fam | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.46 | 1.00 | 0.30 | 0.00 | 0.00 | -131.6 | Mustang_TV, bgmx, hipposaver, jblumz, warBlood-x- |
+| 2026-07-15 | Playing for fun | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.46 | 1.00 | 0.28 | 0.00 | 0.00 | -133.1 | Mustang_TV, Trento, bgmx, hipposaver, warBlood-x- |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

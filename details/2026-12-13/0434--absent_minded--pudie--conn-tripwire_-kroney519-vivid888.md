@@ -3,15 +3,15 @@ Team Name: Absent Minded
 Roster: Pudie, -coNN, tRIPwire_, Kroney519, ViviD888
 NARS Rank: 434 of 494
 
-Final Rating: 972.9
-Seeded Start: 1245.2
+Final Rating: 972.8
+Seeded Start: 1245.1
 H2H Adjustment: -272.3
 
-Final Rating (972.9) = Seeded Start (1245.2) + H2H Adjustment (-272.3)
+Final Rating (972.8) = Seeded Start (1245.1) + H2H Adjustment (-272.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.104 x 1400 = 1245.2
+                = 1100 + 0.104 x 1400 = 1245.1
 
 seed_factor 0.104 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.028) + 0.25 x Opponent Network (0.286)
 
@@ -43,10 +43,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.00 | 0.00 | -158.4 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-07 | Macs Snacks | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.00 | 0.00 | -20.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-05 | NADIYA | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.00 | 0.00 | -49.8 | -coNN, Kroney519, ViviD888, YvnggDexx, tRIPwire_ |
-| 2026-07-31 | SwagMonkeyHats | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.00 | 0.00 | -243.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-07-31 | SwagMonkeyHats | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.00 | 0.00 | -243.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-07-29 | Cadillac F1 eSports Team | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +13.2 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
-| 2026-07-24 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.01 | 0.27 | +156.2 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
-| 2026-07-22 | WhalersOnDaMoon | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -87.1 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-07-24 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.01 | 0.27 | +156.3 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-07-22 | WhalersOnDaMoon | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -87.3 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-07-17 | The Skins | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.00 | 0.00 | -20.7 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-07-15 | Manx Recovery Program | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.00 | -234.6 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 

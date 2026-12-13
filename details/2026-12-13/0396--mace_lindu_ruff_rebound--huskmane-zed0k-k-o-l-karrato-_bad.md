@@ -3,15 +3,15 @@ Team Name: Mace Lindu Ruff Rebound
 Roster: huskmane, zed0K, k-o-L, Karrato, _bad
 NARS Rank: 396 of 494
 
-Final Rating: 1075.7
-Seeded Start: 1214.4
+Final Rating: 1075.6
+Seeded Start: 1214.3
 H2H Adjustment: -138.7
 
-Final Rating (1075.7) = Seeded Start (1214.4) + H2H Adjustment (-138.7)
+Final Rating (1075.6) = Seeded Start (1214.3) + H2H Adjustment (-138.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.082 x 1400 = 1214.4
+                = 1100 + 0.082 x 1400 = 1214.3
 
 seed_factor 0.082 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.219)
 
@@ -46,8 +46,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | GOMI dot CLUB | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.01 | 0.38 | +129.5 | Karrato, Vulcanium, _bad, k-o-L, zed0K |
 | 2026-08-07 | redtyfguhoj | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -32.5 | CripserOG, Karrato, _bad, k-o-L, zed0K |
 | 2026-07-29 | offBalance | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -22.4 | Karrato, _bad, huskmane, k-o-L, zed0K |
-| 2026-07-24 | on disability | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -123.5 | CripserOG, Vulcanium, _bad, huskmane, zed0K |
-| 2026-07-17 | MadaNASCAR | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -21.5 | Vulcanium, _bad, huskmane, k-o-L, zed0K |
-| 2026-07-15 | Torii | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -132.5 | Karrato, _bad, huskmane, k-o-L, zed0K |
+| 2026-07-24 | on disability | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -123.2 | CripserOG, Vulcanium, _bad, huskmane, zed0K |
+| 2026-07-17 | MadaNASCAR | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -21.4 | Vulcanium, _bad, huskmane, k-o-L, zed0K |
+| 2026-07-15 | Torii | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -132.7 | Karrato, _bad, huskmane, k-o-L, zed0K |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

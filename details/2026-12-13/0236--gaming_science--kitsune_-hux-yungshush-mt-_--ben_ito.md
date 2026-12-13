@@ -3,11 +3,11 @@ Team Name: Gaming Science
 Roster: Kitsune_, hux, yungshush, mT-_-, ben_ito
 NARS Rank: 236 of 494
 
-Final Rating: 1427.4
+Final Rating: 1427.3
 Seeded Start: 1197.6
-H2H Adjustment: +229.8
+H2H Adjustment: +229.7
 
-Final Rating (1427.4) = Seeded Start (1197.6) + H2H Adjustment (+229.8)
+Final Rating (1427.3) = Seeded Start (1197.6) + H2H Adjustment (+229.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

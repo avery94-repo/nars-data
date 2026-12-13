@@ -3,17 +3,17 @@ Team Name: SNOWPLOWERS
 Roster: Tyreesh, Cocaina97, Jequavius, zepps, MUZILLA
 NARS Rank: 480 of 494
 
-Final Rating: 722.3
+Final Rating: 722.1
 Seeded Start: 1153.6
-H2H Adjustment: -431.3 (capped at +-300, raw -431.4)
+H2H Adjustment: -431.5
 
-Final Rating (722.3) = Seeded Start (1153.6) + H2H Adjustment (-431.3)
+Final Rating (722.1) = Seeded Start (1153.6) + H2H Adjustment (-431.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.038 x 1400 = 1153.6
 
-seed_factor 0.038 = 0.25 x Tier Exposure (0.024) + 0.50 x Quality Wins (0.005) + 0.25 x Opponent Network (0.119)
+seed_factor 0.038 = 0.25 x Tier Exposure (0.024) + 0.50 x Quality Wins (0.005) + 0.25 x Opponent Network (0.118)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-29 | HUMA | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +235.6 | IRAQISNIPERR, Jequavius, MUZILLA, Tyreesh, zepps |
 | 2026-07-24 | The Homies | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -34.3 | Cocaina97, Jequavius, MUZILLA, Tyreesh, zepps |
 | 2026-07-22 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -137.3 | IRAQISNIPERR, Jequavius, MUZILLA, Tyreesh, zepps |
-| 2026-07-17 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -83.5 | Cocaina97, Jequavius, MUZILLA, Tyreesh, zepps |
+| 2026-07-17 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -83.7 | Cocaina97, Jequavius, MUZILLA, Tyreesh, zepps |
 | 2026-07-15 | Wide Swinging Wizards | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -215.9 | IRAQISNIPERR, Jequavius, MUZILLA, Tyreesh, zepps |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

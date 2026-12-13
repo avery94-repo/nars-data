@@ -3,15 +3,15 @@ Team Name: LOSTHILLS
 Roster: J0NNYB0Y1, bunkincats, Think, TYLR, Brashi
 NARS Rank: 351 of 494
 
-Final Rating: 1178.9
-Seeded Start: 1169.6
+Final Rating: 1178.8
+Seeded Start: 1169.5
 H2H Adjustment: +9.3
 
-Final Rating (1178.9) = Seeded Start (1169.6) + H2H Adjustment (+9.3)
+Final Rating (1178.8) = Seeded Start (1169.5) + H2H Adjustment (+9.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.050 x 1400 = 1169.6
+                = 1100 + 0.050 x 1400 = 1169.5
 
 seed_factor 0.050 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.006) + 0.25 x Opponent Network (0.141)
 

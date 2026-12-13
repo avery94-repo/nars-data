@@ -3,15 +3,15 @@ Team Name: Clutch or Kirk
 Roster: KazaR-, BigJim, ez2pz, Mikey--_--, mashi5g
 NARS Rank: 146 of 494
 
-Final Rating: 1596.0
-Seeded Start: 1231.5
+Final Rating: 1595.9
+Seeded Start: 1231.4
 H2H Adjustment: +364.5
 
-Final Rating (1596.0) = Seeded Start (1231.5) + H2H Adjustment (+364.5)
+Final Rating (1595.9) = Seeded Start (1231.4) + H2H Adjustment (+364.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.094 x 1400 = 1231.5
+                = 1100 + 0.094 x 1400 = 1231.4
 
 seed_factor 0.094 = 0.25 x Tier Exposure (0.069) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.282)
 

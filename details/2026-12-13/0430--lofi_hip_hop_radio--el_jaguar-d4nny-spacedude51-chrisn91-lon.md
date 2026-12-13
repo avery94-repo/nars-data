@@ -3,15 +3,15 @@ Team Name: lofi hip hop radio
 Roster: El_Jaguar, d4nny, spacedude51, ChrisN91, Longbow501
 NARS Rank: 430 of 494
 
-Final Rating: 985.0
-Seeded Start: 1151.5
+Final Rating: 984.9
+Seeded Start: 1151.4
 H2H Adjustment: -166.5
 
-Final Rating (985.0) = Seeded Start (1151.5) + H2H Adjustment (-166.5)
+Final Rating (984.9) = Seeded Start (1151.4) + H2H Adjustment (-166.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.037 x 1400 = 1151.5
+                = 1100 + 0.037 x 1400 = 1151.4
 
 seed_factor 0.037 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.003) + 0.25 x Opponent Network (0.071)
 
@@ -26,8 +26,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Yung Blud Jits | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -66.5 | ChrisN91, Longbow501, _53, d4nny, spacedude51 |
 | 2026-11-29 | Washed at 30 | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -56.2 | ChrisN91, El_Jaguar, Longbow501, _53, spacedude51 |
-| 2026-11-25 | Without a floor | W | 2-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +255.9 | ChrisN91, El_Jaguar, Longbow501, _53, spacedude51 |
+| 2026-11-25 | Without a floor | W | 2-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +256.0 | ChrisN91, El_Jaguar, Longbow501, _53, spacedude51 |
 | 2026-09-04 | Prevail | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.53 | 1.04 | 1.00 | 0.55 | 0.00 | 0.00 | -211.9 | ChrisN91, El_Jaguar, Longbow501, d4nny, spacedude51 |
-| 2026-09-02 | ClanAgain | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.52 | 1.04 | 1.00 | 0.54 | 0.00 | 0.00 | -87.8 | ChrisN91, El_Jaguar, Longbow501, d4nny, spacedude51 |
+| 2026-09-02 | ClanAgain | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.52 | 1.04 | 1.00 | 0.54 | 0.00 | 0.00 | -87.9 | ChrisN91, El_Jaguar, Longbow501, d4nny, spacedude51 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

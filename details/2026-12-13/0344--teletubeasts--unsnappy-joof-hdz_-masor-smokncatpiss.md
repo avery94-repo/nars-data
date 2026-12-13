@@ -3,15 +3,15 @@ Team Name: TELETUBEASTS
 Roster: unsnappy, joof, hdz_, MASOR, smokncatpiss
 NARS Rank: 344 of 494
 
-Final Rating: 1192.7
-Seeded Start: 1196.3
+Final Rating: 1192.6
+Seeded Start: 1196.2
 H2H Adjustment: -3.6
 
-Final Rating (1192.7) = Seeded Start (1196.3) + H2H Adjustment (-3.6)
+Final Rating (1192.6) = Seeded Start (1196.2) + H2H Adjustment (-3.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.069 x 1400 = 1196.3
+                = 1100 + 0.069 x 1400 = 1196.2
 
 seed_factor 0.069 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.010) + 0.25 x Opponent Network (0.185)
 
@@ -34,8 +34,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | UncsStillGotIt | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -71.7 | -CINDER, N3XT--, hdz_, smokncatpiss, unsnappy |
 | 2026-09-12 | AscendentEsport | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.59 | 0.00 | 0.00 | -114.5 | -CINDER, MASOR, eoN, hdz_, joof |
 | 2026-09-10 | fiveB | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.04 | 0.58 | +147.6 | -CINDER, MASOR, hdz_, smokncatpiss, unsnappy |
-| 2026-09-08 | Sable | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.01 | 0.56 | +126.8 | -CINDER, MASOR, hdz_, smokncatpiss, unsnappy |
-| 2026-09-04 | fih hou | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.00 | 0.00 | -127.1 | MASOR, hdz_, joof, smokncatpiss, spooktm |
+| 2026-09-08 | Sable | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.01 | 0.56 | +126.9 | -CINDER, MASOR, hdz_, smokncatpiss, unsnappy |
+| 2026-09-04 | fih hou | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.00 | 0.00 | -127.2 | MASOR, hdz_, joof, smokncatpiss, spooktm |
 | 2026-09-02 | Employed | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.01 | 0.52 | +165.2 | MASOR, hdz_, joof, smokncatpiss, unsnappy |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

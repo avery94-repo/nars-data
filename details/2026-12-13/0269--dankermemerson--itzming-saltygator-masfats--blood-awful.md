@@ -3,11 +3,11 @@ Team Name: DankerMemerson
 Roster: itzMiNG, SALTYGATOR, masfats, -Blood, AWFUL
 NARS Rank: 269 of 494
 
-Final Rating: 1380.2
+Final Rating: 1380.1
 Seeded Start: 1196.4
-H2H Adjustment: +183.8
+H2H Adjustment: +183.7
 
-Final Rating (1380.2) = Seeded Start (1196.4) + H2H Adjustment (+183.8)
+Final Rating (1380.1) = Seeded Start (1196.4) + H2H Adjustment (+183.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

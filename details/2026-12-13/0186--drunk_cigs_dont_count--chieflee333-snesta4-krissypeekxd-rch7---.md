@@ -3,15 +3,15 @@ Team Name: drunk cigs dont count
 Roster: ChiefLee333, snesta4, KrissypeekxD, rch7-, -TrayLor
 NARS Rank: 186 of 494
 
-Final Rating: 1523.6
-Seeded Start: 1422.2
-H2H Adjustment: +101.4
+Final Rating: 1523.5
+Seeded Start: 1421.9
+H2H Adjustment: +101.6
 
-Final Rating (1523.6) = Seeded Start (1422.2) + H2H Adjustment (+101.4)
+Final Rating (1523.5) = Seeded Start (1421.9) + H2H Adjustment (+101.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.230 x 1400 = 1422.2
+                = 1100 + 0.230 x 1400 = 1421.9
 
 seed_factor 0.230 = 0.25 x Tier Exposure (0.128) + 0.50 x Quality Wins (0.077) + 0.25 x Opponent Network (0.638)
 
@@ -38,7 +38,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | 55TH ST | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.07 | 0.95 | +57.3 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
 | 2026-10-27 | AML | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.88 | 1.06 | 1.00 | 0.94 | 0.08 | 0.94 | +0.2 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
 | 2026-10-21 | Afterimage | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.11 | 0.90 | +151.6 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
-| 2026-10-16 | Will of Dih | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.06 | 0.86 | +24.9 | -TrayLor, Br4nd0n, ChiefLee333, Trunks999, snesta4 |
+| 2026-10-16 | Will of Dih | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.06 | 0.86 | +25.0 | -TrayLor, Br4nd0n, ChiefLee333, Trunks999, snesta4 |
 | 2026-10-09 | O Fire | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -185.0 | -TrayLor, Br4nd0n, ChiefLee333, cowssss, snesta4 |
 | 2026-10-07 | crazy minecraft hangover | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-18 | makeSHIFT | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.62 | 1.04 | 1.00 | 0.65 | 0.00 | 0.00 | -70.3 | -TrayLor, ChiefLee333, KrissypeekxD, cowssss, snesta4 |

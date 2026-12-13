@@ -3,15 +3,15 @@ Team Name: Cream Team
 Roster: SuperDank, Dlotz, Et, DrippyPete, SirGoofyGoon
 NARS Rank: 218 of 494
 
-Final Rating: 1457.2
-Seeded Start: 1447.2
-H2H Adjustment: +10.0
+Final Rating: 1457.1
+Seeded Start: 1447.0
+H2H Adjustment: +10.1
 
-Final Rating (1457.2) = Seeded Start (1447.2) + H2H Adjustment (+10.0)
+Final Rating (1457.1) = Seeded Start (1447.0) + H2H Adjustment (+10.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.248 x 1400 = 1447.2
+                = 1100 + 0.248 x 1400 = 1447.0
 
 seed_factor 0.248 = 0.25 x Tier Exposure (0.127) + 0.50 x Quality Wins (0.071) + 0.25 x Opponent Network (0.722)
 
@@ -44,8 +44,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | Muncle | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.06 | 0.81 | +0.4 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
 | 2026-10-07 | GoopT | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.80 | +10.0 | Dlotz, DrippyPete, Et, GrimYeti, SirBalloon |
 | 2026-09-10 | UncsStillGotIt | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.57 | 1.10 | 1.00 | 0.63 | 0.00 | 0.00 | -35.8 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
-| 2026-09-08 | Piggy LLC | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.02 | 0.61 | +117.6 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
+| 2026-09-08 | Piggy LLC | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.02 | 0.61 | +117.7 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
 | 2026-09-06 | Puddle Pirates | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.02 | 0.60 | +168.1 | Dlotz, DrippyPete, Et, Sanders, SirBalloon, Squatzzy |
-| 2026-09-02 | ERICKFARRAR | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -292.1 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
+| 2026-09-02 | ERICKFARRAR | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -292.0 | Dlotz, DrippyPete, Et, SirBalloon, SuperDank |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -3,15 +3,15 @@ Team Name: VeryBigDoogoos
 Roster: --Evil---, kinster, --Niv--, Noodle-, momsfav
 NARS Rank: 422 of 494
 
-Final Rating: 1010.8
-Seeded Start: 1155.8
+Final Rating: 1010.7
+Seeded Start: 1155.7
 H2H Adjustment: -145.0
 
-Final Rating (1010.8) = Seeded Start (1155.8) + H2H Adjustment (-145.0)
+Final Rating (1010.7) = Seeded Start (1155.7) + H2H Adjustment (-145.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.040 x 1400 = 1155.8
+                = 1100 + 0.040 x 1400 = 1155.7
 
 seed_factor 0.040 = 0.25 x Tier Exposure (0.022) + 0.50 x Quality Wins (0.007) + 0.25 x Opponent Network (0.123)
 
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-07 | The Ohio Meat Wagon | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -100.5 | --Evil---, --Niv--, GrimYeti, KRISPE__, kinster |
 | 2026-08-05 | Anchors Anonymous | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -14.6 | --Evil---, --Niv--, KRISPE__, kinster, momsfav |
 | 2026-08-01 | walkthemdown | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -283.9 | --Evil---, --Niv--, KRISPE__, Plid, momsfav |
-| 2026-07-29 | Atlantis eSports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.01 | 0.28 | +14.9 | --Evil---, --Niv--, KRISPE__, kinster, momsfav |
+| 2026-07-29 | Atlantis eSports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.28 | +14.9 | --Evil---, --Niv--, KRISPE__, kinster, momsfav |
 | 2026-07-24 | It Doesnt Matter | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.02 | 0.25 | +164.8 | --Evil---, --Niv--, KRISPE__, Plid, kinster |
 | 2026-07-22 | High-Tech Performance | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.01 | 0.24 | +191.9 | --Evil---, --Niv--, KRISPE__, kinster, momsfav |
 | 2026-07-17 | Big Fish | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -187.1 | --Evil---, --Niv--, KRISPE__, Noodle-, kinster |

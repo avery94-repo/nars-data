@@ -3,15 +3,15 @@ Team Name: Meepins
 Roster: hustler, br00d, Hydra, D00R, Gerrard4K
 NARS Rank: 318 of 494
 
-Final Rating: 1267.0
-Seeded Start: 1187.6
-H2H Adjustment: +79.4
+Final Rating: 1266.8
+Seeded Start: 1187.5
+H2H Adjustment: +79.3
 
-Final Rating (1267.0) = Seeded Start (1187.6) + H2H Adjustment (+79.4)
+Final Rating (1266.8) = Seeded Start (1187.5) + H2H Adjustment (+79.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.063 x 1400 = 1187.6
+                = 1100 + 0.063 x 1400 = 1187.5
 
 seed_factor 0.063 = 0.25 x Tier Exposure (0.053) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.173)
 

@@ -3,15 +3,15 @@ Team Name: Riot Act
 Roster: tdb, chilled_dan, zoro, k4k4k4k4k4k4, -Gaia
 NARS Rank: 54 of 494
 
-Final Rating: 1850.8
-Seeded Start: 1253.3
+Final Rating: 1850.7
+Seeded Start: 1253.2
 H2H Adjustment: +597.5
 
-Final Rating (1850.8) = Seeded Start (1253.3) + H2H Adjustment (+597.5)
+Final Rating (1850.7) = Seeded Start (1253.2) + H2H Adjustment (+597.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.109 x 1400 = 1253.3
+                = 1100 + 0.109 x 1400 = 1253.2
 
 seed_factor 0.109 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.020) + 0.25 x Opponent Network (0.353)
 

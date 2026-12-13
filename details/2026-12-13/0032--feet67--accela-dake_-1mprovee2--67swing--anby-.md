@@ -3,15 +3,15 @@ Team Name: feet67
 Roster: accela, dake_, 1mprovee2, -67swing, -anby-
 NARS Rank: 32 of 494
 
-Final Rating: 2003.2
-Seeded Start: 1244.8
+Final Rating: 2003.1
+Seeded Start: 1244.7
 H2H Adjustment: +758.4
 
-Final Rating (2003.2) = Seeded Start (1244.8) + H2H Adjustment (+758.4)
+Final Rating (2003.1) = Seeded Start (1244.7) + H2H Adjustment (+758.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.103 x 1400 = 1244.8
+                = 1100 + 0.103 x 1400 = 1244.7
 
 seed_factor 0.103 = 0.25 x Tier Exposure (0.030) + 0.50 x Quality Wins (0.065) + 0.25 x Opponent Network (0.253)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-21 | FarmVille | W | 3-1 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.65 | 1.04 | 1.00 | 0.67 | 0.67 | 0.67 | +62.5 | -67swing, -anby-, 1mprovee2, accela, dake_, ev2 |
 | 2026-09-20 | makeSHIFT | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.64 | 1.04 | 1.00 | 0.66 | 0.05 | 0.66 | +79.8 | -67swing, -anby-, 1mprovee2, accela, dake_ |
-| 2026-09-12 | FarmVille | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.59 | 1.04 | 1.00 | 0.61 | 0.00 | 0.00 | -47.1 | -67swing, -anby-, 1mprovee2, accela, dake_ |
+| 2026-09-12 | FarmVille | L | 1-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.58 | 1.04 | 1.00 | 0.61 | 0.00 | 0.00 | -47.2 | -67swing, -anby-, 1mprovee2, accela, dake_ |
 | 2026-09-10 | The Kerbins | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.57 | 1.04 | 1.00 | 0.59 | 0.08 | 0.59 | +164.7 | -67swing, -anby-, 1mprovee2, accela, dake_ |
 | 2026-09-06 | ClanAgain | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.54 | 1.04 | 1.00 | 0.57 | 0.07 | 0.57 | +149.7 | -67swing, -anby-, 1mprovee2, accela, dake_ |
 | 2026-09-03 | crazy minecraft hangover | W | 2-0 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.52 | 1.04 | 1.00 | 0.55 | 0.07 | 0.55 | +204.8 | -67swing, -anby-, 1mprovee2, accela, dake_ |

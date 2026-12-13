@@ -3,15 +3,15 @@ Team Name: OnlyFans
 Roster: Hunterzone, Kryptic999, fina, pancake, 2ike
 NARS Rank: 34 of 494
 
-Final Rating: 1953.9
-Seeded Start: 1294.2
-H2H Adjustment: +659.7 (capped at +-300, raw +659.6)
+Final Rating: 1953.7
+Seeded Start: 1294.1
+H2H Adjustment: +659.6 (capped at +-300, raw +659.7)
 
-Final Rating (1953.9) = Seeded Start (1294.2) + H2H Adjustment (+659.7)
+Final Rating (1953.7) = Seeded Start (1294.1) + H2H Adjustment (+659.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.139 x 1400 = 1294.2
+                = 1100 + 0.139 x 1400 = 1294.1
 
 seed_factor 0.139 = 0.25 x Tier Exposure (0.055) + 0.50 x Quality Wins (0.065) + 0.25 x Opponent Network (0.371)
 
@@ -35,13 +35,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-26 | 1NT | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.08 | 0.51 | +123.4 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-08-21 | STFDYSAB | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.09 | 1.00 | 0.48 | 0.03 | 0.48 | +89.0 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-08-19 | penazoid | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.09 | 1.00 | 0.46 | 0.07 | 0.46 | +14.3 | Hunterzone, Kryptic999, fina, pancake, xsj |
-| 2026-08-14 | Shaboing Boing Bandits | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.43 | 0.04 | 0.43 | +293.7 | Hunterzone, Kryptic999, fina, pancake, xsj |
+| 2026-08-14 | Shaboing Boing Bandits | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.43 | 0.04 | 0.43 | +293.8 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-08-12 | TheMotherLovers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.00 | 0.00 | -8.5 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-08-07 | Over Your Head | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.00 | 0.00 | -164.2 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-08-05 | Evil Reunion | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.00 | 0.00 | -211.8 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-07-31 | DOFUS | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.02 | 0.32 | +199.3 | Hunterzone, Kryptic999, fina, icetray, pancake |
 | 2026-07-29 | duck crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.00 | 0.00 | -149.2 | Hunterzone, Kryptic999, fina, pancake, xsj |
 | 2026-07-24 | 5Frag Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.04 | 0.27 | +138.2 | Hunterzone, Kryptic999, fina, icetray, xsj |
-| 2026-07-22 | SwagMonkeyHats | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.05 | 0.26 | +245.0 | Hunterzone, Kryptic999, fina, icetray, xsj |
+| 2026-07-22 | SwagMonkeyHats | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.05 | 0.26 | +245.1 | Hunterzone, Kryptic999, fina, icetray, xsj |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

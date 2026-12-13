@@ -3,15 +3,15 @@ Team Name: OnThaGear
 Roster: slimboyardee, d1mebrah, imsuperclpd, Bratty, esjay
 NARS Rank: 426 of 494
 
-Final Rating: 1000.0
-Seeded Start: 1240.9
+Final Rating: 999.9
+Seeded Start: 1240.8
 H2H Adjustment: -240.9
 
-Final Rating (1000.0) = Seeded Start (1240.9) + H2H Adjustment (-240.9)
+Final Rating (999.9) = Seeded Start (1240.8) + H2H Adjustment (-240.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.101 x 1400 = 1240.9
+                = 1100 + 0.101 x 1400 = 1240.8
 
 seed_factor 0.101 = 0.25 x Tier Exposure (0.075) + 0.50 x Quality Wins (0.022) + 0.25 x Opponent Network (0.285)
 

@@ -4,14 +4,14 @@ Roster: Trevvy, luck257, SOUHSIDE, anh, Defyer
 NARS Rank: 435 of 494
 
 Final Rating: 972.1
-Seeded Start: 1153.7
-H2H Adjustment: -181.6
+Seeded Start: 1153.6
+H2H Adjustment: -181.5
 
-Final Rating (972.1) = Seeded Start (1153.7) + H2H Adjustment (-181.6)
+Final Rating (972.1) = Seeded Start (1153.6) + H2H Adjustment (-181.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.038 x 1400 = 1153.7
+                = 1100 + 0.038 x 1400 = 1153.6
 
 seed_factor 0.038 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.003) + 0.25 x Opponent Network (0.074)
 

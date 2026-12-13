@@ -3,17 +3,17 @@ Team Name: Down To Frag
 Roster: skrux, tyrant, server, Waddill, Jerarquizar
 NARS Rank: 52 of 494
 
-Final Rating: 1852.7
-Seeded Start: 1484.4
-H2H Adjustment: +368.3
+Final Rating: 1852.5
+Seeded Start: 1484.0
+H2H Adjustment: +368.5
 
-Final Rating (1852.7) = Seeded Start (1484.4) + H2H Adjustment (+368.3)
+Final Rating (1852.5) = Seeded Start (1484.0) + H2H Adjustment (+368.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.275 x 1400 = 1484.4
+                = 1100 + 0.274 x 1400 = 1484.0
 
-seed_factor 0.275 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.115) + 0.25 x Opponent Network (0.718)
+seed_factor 0.274 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.115) + 0.25 x Opponent Network (0.718)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -49,10 +49,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-26 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.00 | 0.00 | -97.1 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-08-07 | duck crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.00 | 0.00 | -206.8 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-08-05 | Team Team Name | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.02 | 0.36 | +3.1 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
-| 2026-07-31 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.12 | 0.33 | +100.4 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
+| 2026-07-31 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.12 | 0.32 | +100.5 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-07-29 | DOFUS | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +189.1 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-07-24 | Yogaball Frags | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.01 | 0.27 | +6.3 | HUNCHO, Jerarquizar, Waddill, server, skrux |
 | 2026-07-22 | 5Frag Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.04 | 0.26 | +293.4 | HUNCHO, Jerarquizar, Waddill, server, skrux |
-| 2026-07-15 | shirtcockin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.21 | +31.6 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
+| 2026-07-15 | shirtcockin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.21 | +31.7 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

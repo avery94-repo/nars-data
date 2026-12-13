@@ -3,15 +3,15 @@ Team Name: Lake of Ontario
 Roster: YaBoiMadman, Murphy2C, Mayakashi, Senor_papas, SexHaver13
 NARS Rank: 185 of 494
 
-Final Rating: 1524.2
-Seeded Start: 1224.4
+Final Rating: 1524.1
+Seeded Start: 1224.3
 H2H Adjustment: +299.8
 
-Final Rating (1524.2) = Seeded Start (1224.4) + H2H Adjustment (+299.8)
+Final Rating (1524.1) = Seeded Start (1224.3) + H2H Adjustment (+299.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.089 x 1400 = 1224.4
+                = 1100 + 0.089 x 1400 = 1224.3
 
 seed_factor 0.089 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.282)
 

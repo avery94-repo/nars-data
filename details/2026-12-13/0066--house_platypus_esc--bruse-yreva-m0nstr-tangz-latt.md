@@ -3,15 +3,15 @@ Team Name: House Platypus ESC
 Roster: Bruse, yreva, M0nstr, tangz, Latt
 NARS Rank: 66 of 494
 
-Final Rating: 1793.9
-Seeded Start: 1478.6
+Final Rating: 1793.6
+Seeded Start: 1478.3
 H2H Adjustment: +315.3
 
-Final Rating (1793.9) = Seeded Start (1478.6) + H2H Adjustment (+315.3)
+Final Rating (1793.6) = Seeded Start (1478.3) + H2H Adjustment (+315.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.270 x 1400 = 1478.6
+                = 1100 + 0.270 x 1400 = 1478.3
 
 seed_factor 0.270 = 0.25 x Tier Exposure (0.097) + 0.50 x Quality Wins (0.131) + 0.25 x Opponent Network (0.722)
 
@@ -36,11 +36,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-20 | firesale | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.47 | 1.00 | 1.23 | 0.12 | 1.23 | +186.0 | BaII, Latt, _-JAKEY-_, jacob-uwu, yreva |
 | 2026-10-14 | Shadow Wizard Money Gang | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.47 | 1.00 | 1.17 | 0.11 | 1.17 | +311.2 | BaII, Latt, _-JAKEY-_, jacob-uwu, yreva |
 | 2026-10-09 | regain | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.76 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-08-26 | Elation | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.46 | 1.00 | 0.69 | 0.00 | 0.00 | -77.5 | Latt, M0nstr, _-JAKEY-_, m4rley, yreva |
+| 2026-08-26 | Elation | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.46 | 1.00 | 0.69 | 0.00 | 0.00 | -77.6 | Latt, M0nstr, _-JAKEY-_, m4rley, yreva |
 | 2026-08-25 | KODEX ESPORTS | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.46 | 1.00 | 0.68 | 0.00 | 0.00 | -130.2 | Latt, M0nstr, PurnrplPanda, _-JAKEY-_, yreva |
 | 2026-08-19 | Endless Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.46 | 1.00 | 0.62 | 0.00 | 0.00 | -100.0 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
-| 2026-07-31 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.46 | 1.00 | 0.43 | 0.00 | 0.00 | -200.2 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
+| 2026-07-31 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.46 | 1.00 | 0.44 | 0.00 | 0.00 | -200.2 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
 | 2026-07-29 | Ex-Tricksters | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.01 | 0.42 | +128.5 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
-| 2026-07-17 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.46 | 1.00 | 0.30 | 0.03 | 0.30 | +59.8 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
+| 2026-07-17 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.46 | 1.00 | 0.30 | 0.03 | 0.30 | +59.9 | Latt, M0nstr, S8int, _-JAKEY-_, yreva |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

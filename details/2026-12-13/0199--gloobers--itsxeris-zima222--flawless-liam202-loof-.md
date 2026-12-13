@@ -3,11 +3,11 @@ Team Name: Gloobers
 Roster: itsXeris, zima222, -flawless, liam202, loof-
 NARS Rank: 199 of 494
 
-Final Rating: 1497.5
+Final Rating: 1497.4
 Seeded Start: 1163.9
-H2H Adjustment: +333.6
+H2H Adjustment: +333.5
 
-Final Rating (1497.5) = Seeded Start (1163.9) + H2H Adjustment (+333.6)
+Final Rating (1497.4) = Seeded Start (1163.9) + H2H Adjustment (+333.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-17 | TOP SHELF WHIFFERS | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.62 | 1.10 | 1.00 | 0.68 | 0.00 | 0.00 | -136.6 | -flawless, itsXeris, liam202, loof-, zima222 |
 | 2026-09-15 | Samantha 4 | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.61 | 1.10 | 1.00 | 0.66 | 0.09 | 0.66 | +281.6 | -flawless, itsXeris, liam202, loof-, zima222 |
-| 2026-09-08 | barry pickers | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -129.0 | -flawless, itsXeris, liam202, loof-, zima222 |
+| 2026-09-08 | barry pickers | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -129.1 | -flawless, itsXeris, liam202, loof-, zima222 |
 | 2026-09-06 | HIGHPOINT | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.05 | 0.60 | +111.8 | -flawless, itsXeris, liam202, loof-, zima222 |
 | 2026-09-04 | STIM | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.03 | 0.58 | +205.8 | -flawless, Red_Champion, itsXeris, liam202, loof- |
 

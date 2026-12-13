@@ -4,14 +4,14 @@ Roster: JOSCH, Shhiiiiii, YooLeroy, iorf, m9s
 NARS Rank: 85 of 494
 
 Final Rating: 1749.0
-Seeded Start: 1252.5
-H2H Adjustment: +496.5 (capped at +-300, raw +496.6)
+Seeded Start: 1252.4
+H2H Adjustment: +496.6
 
-Final Rating (1749.0) = Seeded Start (1252.5) + H2H Adjustment (+496.5)
+Final Rating (1749.0) = Seeded Start (1252.4) + H2H Adjustment (+496.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.109 x 1400 = 1252.5
+                = 1100 + 0.109 x 1400 = 1252.4
 
 seed_factor 0.109 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.353)
 

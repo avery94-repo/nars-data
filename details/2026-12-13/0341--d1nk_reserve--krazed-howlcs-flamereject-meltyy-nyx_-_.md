@@ -3,11 +3,11 @@ Team Name: D1NK Reserve
 Roster: krazed, HowlCS, FlameReject, meltyy, Nyx_-_
 NARS Rank: 341 of 494
 
-Final Rating: 1207.5
+Final Rating: 1207.4
 Seeded Start: 1197.7
-H2H Adjustment: +9.8
+H2H Adjustment: +9.7
 
-Final Rating (1207.5) = Seeded Start (1197.7) + H2H Adjustment (+9.8)
+Final Rating (1207.4) = Seeded Start (1197.7) + H2H Adjustment (+9.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-05 | PUCIDADs | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -102.4 | Chu_Tang, FlameReject, ZayhanS, krazed, meltyy |
 | 2026-12-03 | Infernal Elegy | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +96.4 | Chu_Tang, FlameReject, ZayhanS, krazed, meltyy |
-| 2026-12-01 | Zero Remorse | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +101.4 | -Seville-, Chu_Tang, FlameReject, Nyx_-_, krazed, meltyy |
+| 2026-12-01 | Zero Remorse | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +101.3 | -Seville-, Chu_Tang, FlameReject, Nyx_-_, krazed, meltyy |
 | 2026-11-29 | FazOzelle | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -231.3 | -Seville-, Chu_Tang, FlameReject, Nyx_-_, ZayhanS, krazed |
 | 2026-11-25 | Portugal PD | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +145.7 | Chu_Tang, FlameReject, Nyx_-_, ZayhanS, krazed, meltyy |
 

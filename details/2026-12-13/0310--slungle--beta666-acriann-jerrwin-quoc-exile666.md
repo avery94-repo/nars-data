@@ -3,11 +3,11 @@ Team Name: slungle
 Roster: beta666, acriann, Jerrwin, quoc, exile666
 NARS Rank: 310 of 494
 
-Final Rating: 1277.0
+Final Rating: 1276.9
 Seeded Start: 1196.4
-H2H Adjustment: +80.6
+H2H Adjustment: +80.5
 
-Final Rating (1277.0) = Seeded Start (1196.4) + H2H Adjustment (+80.6)
+Final Rating (1276.9) = Seeded Start (1196.4) + H2H Adjustment (+80.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

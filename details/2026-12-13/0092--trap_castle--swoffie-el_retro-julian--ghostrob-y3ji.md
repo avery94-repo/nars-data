@@ -3,15 +3,15 @@ Team Name: Trap Castle
 Roster: Swoffie, El_RETRO, Julian-, GhostRob, y3ji
 NARS Rank: 92 of 494
 
-Final Rating: 1726.3
-Seeded Start: 1183.7
+Final Rating: 1726.2
+Seeded Start: 1183.6
 H2H Adjustment: +542.6
 
-Final Rating (1726.3) = Seeded Start (1183.7) + H2H Adjustment (+542.6)
+Final Rating (1726.2) = Seeded Start (1183.6) + H2H Adjustment (+542.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.060 x 1400 = 1183.7
+                = 1100 + 0.060 x 1400 = 1183.6
 
 seed_factor 0.060 = 0.25 x Tier Exposure (0.029) + 0.50 x Quality Wins (0.008) + 0.25 x Opponent Network (0.194)
 
@@ -28,8 +28,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-16 | No Future Lifes Over | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.61 | 1.01 | 1.00 | 0.62 | 0.00 | 0.00 | -97.2 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
 | 2026-09-10 | pew pew | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.01 | 0.58 | +130.1 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
 | 2026-09-08 | Fourth Quarter | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.02 | 0.56 | +153.4 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
-| 2026-09-06 | deez | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.06 | 0.55 | +96.0 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
-| 2026-09-04 | Team Fraiche | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +153.4 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
+| 2026-09-06 | deez | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.06 | 0.55 | +95.9 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
+| 2026-09-04 | Team Fraiche | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +153.5 | GhostRob, ICEMAN_6, Julian-, crsh, y3ji |
 | 2026-09-02 | Kitzune Division | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.01 | 0.52 | +164.3 | GhostRob, ICEMAN_6, Julian-, Swoffie, y3ji |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

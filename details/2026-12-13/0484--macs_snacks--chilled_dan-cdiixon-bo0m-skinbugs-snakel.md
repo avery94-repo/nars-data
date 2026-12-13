@@ -3,15 +3,15 @@ Team Name: Macs Snacks
 Roster: chilled_dan, cdiixon, bo0m, SkinBugs, Snakelore
 NARS Rank: 484 of 494
 
-Final Rating: 679.7
-Seeded Start: 1285.5
+Final Rating: 679.5
+Seeded Start: 1285.3
 H2H Adjustment: -605.8
 
-Final Rating (679.7) = Seeded Start (1285.5) + H2H Adjustment (-605.8)
+Final Rating (679.5) = Seeded Start (1285.3) + H2H Adjustment (-605.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.132 x 1400 = 1285.5
+                = 1100 + 0.132 x 1400 = 1285.3
 
 seed_factor 0.132 = 0.25 x Tier Exposure (0.099) + 0.50 x Quality Wins (0.032) + 0.25 x Opponent Network (0.367)
 
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-11-20 | HUMA | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-11-13 | Costco Family | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -80.4 | 11Jono, Snakelore, bo0m, cdiixon, hollyw00d |
+| 2026-11-13 | Costco Family | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -80.5 | 11Jono, Snakelore, bo0m, cdiixon, hollyw00d |
 | 2026-11-11 | dogwater | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.10 | 1.04 | +101.9 | 11Jono, Snakelore, bo0m, cdiixon, hollyw00d |
 | 2026-11-06 | Epochal Esports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -53.8 | 11Jono, Snakelore, bo0m, cdiixon, hollyw00d |
 | 2026-11-04 | We Play Naked | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -36.6 | 11Jono, Snakelore, bo0m, cdiixon, hollyw00d |
@@ -46,10 +46,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | 5Frag Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.06 | 0.41 | +178.5 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
 | 2026-08-07 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.03 | 0.38 | +21.1 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
 | 2026-08-05 | Kaos | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.04 | 0.36 | +183.8 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
-| 2026-07-31 | HammerHeads | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.01 | 0.33 | +86.8 | Char_, Snakelore, bo0m, cdiixon, hollyw00d |
+| 2026-07-31 | HammerHeads | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.01 | 0.33 | +86.9 | Char_, Snakelore, bo0m, cdiixon, hollyw00d |
 | 2026-07-29 | Second Nature | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.00 | 0.00 | -344.7 | BlueSky-_-, Snakelore, bo0m, cdiixon, chilled_dan, hollyw00d |
 | 2026-07-22 | Evil Space Wizards | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -223.9 | SkinBugs, Snakelore, cdiixon, chilled_dan, hollyw00d |
-| 2026-07-17 | Saviors United | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.01 | 0.22 | +316.0 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
-| 2026-07-15 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.00 | -148.9 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
+| 2026-07-17 | Saviors United | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.01 | 0.22 | +316.1 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
+| 2026-07-15 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.00 | -149.0 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

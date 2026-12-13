@@ -4,14 +4,14 @@ Roster: awakenn_, Bjorkar, TheMayor, Grabblololo, sonar
 NARS Rank: 288 of 494
 
 Final Rating: 1334.8
-Seeded Start: 1201.0
-H2H Adjustment: +133.8
+Seeded Start: 1200.9
+H2H Adjustment: +133.9
 
-Final Rating (1334.8) = Seeded Start (1201.0) + H2H Adjustment (+133.8)
+Final Rating (1334.8) = Seeded Start (1200.9) + H2H Adjustment (+133.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.072 x 1400 = 1201.0
+                = 1100 + 0.072 x 1400 = 1200.9
 
 seed_factor 0.072 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.010) + 0.25 x Opponent Network (0.221)
 

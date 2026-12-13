@@ -3,15 +3,15 @@ Team Name: RH Help Desk
 Roster: Astrophysiic, kevinw0w, Skips, raayyy, Pewster
 NARS Rank: 244 of 494
 
-Final Rating: 1412.7
-Seeded Start: 1377.9
-H2H Adjustment: +34.8
+Final Rating: 1412.6
+Seeded Start: 1377.7
+H2H Adjustment: +34.9
 
-Final Rating (1412.7) = Seeded Start (1377.9) + H2H Adjustment (+34.8)
+Final Rating (1412.6) = Seeded Start (1377.7) + H2H Adjustment (+34.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.198 x 1400 = 1377.9
+                = 1100 + 0.198 x 1400 = 1377.7
 
 seed_factor 0.198 = 0.25 x Tier Exposure (0.129) + 0.50 x Quality Wins (0.049) + 0.25 x Opponent Network (0.567)
 
@@ -31,7 +31,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | Eightball | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.08 | 1.06 | +58.8 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
 | 2026-11-13 | Comeback Bandits | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.08 | 1.06 | +47.5 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
 | 2026-11-11 | FlockMunchers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.11 | 1.05 | +49.6 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
-| 2026-11-06 | 55TH ST | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.08 | 1.01 | +122.0 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
+| 2026-11-06 | 55TH ST | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.08 | 1.01 | +122.1 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
 | 2026-11-05 | Kodaks Lettuce | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -174.0 | Astrophysiic, Skips, boxrecon, kevinw0w, samuel |
 | 2026-10-30 | Fire Nation | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.12 | 0.96 | +173.7 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
 | 2026-10-16 | GoopT | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.06 | 0.86 | +66.1 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
@@ -39,8 +39,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | Adria eSports | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -142.3 | Astrophysiic, Skips, V1RuS, kevinw0w, raayyy, samuel |
 | 2026-10-07 | Black Dragon Society | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -94.2 | Astrophysiic, Skips, kevinw0w, raayyy, samuel |
 | 2026-09-15 | TOP SHELF WHIFFERS | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.60 | 1.10 | 1.00 | 0.66 | 0.00 | 0.00 | -166.6 | Astrophysiic, Pewster, V1RuS, kevinw0w, raayyy |
-| 2026-09-08 | Arnes Wit Attitudes | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -142.3 | Astrophysiic, Pewster, Skips, kevinw0w, raayyy |
-| 2026-09-06 | Defaulting | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.08 | 0.60 | +136.7 | Astrophysiic, Pewster, Skips, kevinw0w, raayyy |
-| 2026-09-04 | Purple Reign | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.04 | 0.58 | +193.8 | Astrophysiic, Pewster, Skips, kevinw0w, raayyy |
+| 2026-09-08 | Arnes Wit Attitudes | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -142.4 | Astrophysiic, Pewster, Skips, kevinw0w, raayyy |
+| 2026-09-06 | Defaulting | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.08 | 0.60 | +136.8 | Astrophysiic, Pewster, Skips, kevinw0w, raayyy |
+| 2026-09-04 | Purple Reign | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.04 | 0.58 | +193.9 | Astrophysiic, Pewster, Skips, kevinw0w, raayyy |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

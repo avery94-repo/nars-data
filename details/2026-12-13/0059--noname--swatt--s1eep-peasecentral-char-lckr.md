@@ -3,17 +3,17 @@ Team Name: noname
 Roster: Swatt-, S1eep, PeaseCentral, Char, lckr
 NARS Rank: 59 of 494
 
-Final Rating: 1829.7
-Seeded Start: 1461.4
-H2H Adjustment: +368.3
+Final Rating: 1829.6
+Seeded Start: 1461.1
+H2H Adjustment: +368.5 (capped at +-300, raw +368.4)
 
-Final Rating (1829.7) = Seeded Start (1461.4) + H2H Adjustment (+368.3)
+Final Rating (1829.6) = Seeded Start (1461.1) + H2H Adjustment (+368.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.258 x 1400 = 1461.4
+                = 1100 + 0.258 x 1400 = 1461.1
 
-seed_factor 0.258 = 0.25 x Tier Exposure (0.151) + 0.50 x Quality Wins (0.095) + 0.25 x Opponent Network (0.692)
+seed_factor 0.258 = 0.25 x Tier Exposure (0.151) + 0.50 x Quality Wins (0.094) + 0.25 x Opponent Network (0.692)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -46,18 +46,18 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-06 | Distinguished Ducks | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.54 | 1.16 | 1.00 | 0.63 | 0.03 | 0.63 | +2.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-09-04 | Team Amplus | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.53 | 1.16 | 1.00 | 0.62 | 0.00 | 0.00 | -172.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-28 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.00 | 0.00 | -138.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-08-26 | Sedated | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -193.2 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-08-26 | Sedated | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.00 | 0.00 | -193.3 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-21 | absolute cinema | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.03 | 0.48 | +93.2 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-19 | Asoka | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.10 | 0.47 | +112.5 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-14 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -172.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-12 | Wolves | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.05 | 0.42 | +259.3 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-08-07 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -139.6 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-08-05 | Kairo | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.37 | 0.06 | 0.37 | +71.7 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-08-05 | Kairo | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.37 | 0.06 | 0.37 | +71.6 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-07-31 | Quality | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +13.1 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-07-29 | GeneticDiff | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.05 | 0.31 | +268.3 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-07-29 | GeneticDiff | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.05 | 0.31 | +268.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-07-24 | Fortis Fortuna Adiuvat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.04 | 0.28 | +133.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-07-22 | Solace | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +23.4 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 | 2026-07-17 | Hack-A-Shaq | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +4.0 | Char, PeaseCentral, S1eep, Swatt-, lckr |
-| 2026-07-15 | Schadenfreude | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.01 | 0.21 | +63.0 | Char, PeaseCentral, S1eep, Swatt-, lckr |
+| 2026-07-15 | Schadenfreude | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.01 | 0.21 | +63.2 | Char, PeaseCentral, S1eep, Swatt-, lckr |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

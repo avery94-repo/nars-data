@@ -3,15 +3,15 @@ Team Name: STIM
 Roster: T3RMS, park666, Princton, Bowl999, powu
 NARS Rank: 379 of 494
 
-Final Rating: 1102.8
-Seeded Start: 1149.1
+Final Rating: 1102.7
+Seeded Start: 1149.0
 H2H Adjustment: -46.3
 
-Final Rating (1102.8) = Seeded Start (1149.1) + H2H Adjustment (-46.3)
+Final Rating (1102.7) = Seeded Start (1149.0) + H2H Adjustment (-46.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.035 x 1400 = 1149.1
+                = 1100 + 0.035 x 1400 = 1149.0
 
 seed_factor 0.035 = 0.25 x Tier Exposure (0.049) + 0.50 x Quality Wins (0.004) + 0.25 x Opponent Network (0.083)
 
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-08 | Sodium | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -117.3 | Bowl999, H8R, T3RMS, park666, powu |
-| 2026-09-07 | Washed | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.55 | 1.10 | 1.00 | 0.61 | 0.02 | 0.61 | +236.2 | Bowl999, H8R, T3RMS, park666, powu |
+| 2026-09-07 | Washed | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.55 | 1.10 | 1.00 | 0.61 | 0.02 | 0.61 | +236.3 | Bowl999, H8R, T3RMS, park666, powu |
 | 2026-09-04 | Gloobers | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -196.0 | Bowl999, Princton, T3RMS, park666, powu |
 | 2026-09-02 | Cause and Effect Gaming | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.05 | 0.57 | +272.4 | Bowl999, Princton, T3RMS, park666, powu |
 | 2026-08-09 | STALLOONS BALLOONS | L | 0-1 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.36 | 1.29 | 1.00 | 0.46 | 0.00 | 0.00 | -241.8 | Bowl999, T3RMS, park666, powu, yardy |

@@ -3,15 +3,15 @@ Team Name: La Pat Patrouille
 Roster: PAW_Patrol, RISE6302, Ant0L, CinZyss1, Al3X1337-
 NARS Rank: 67 of 494
 
-Final Rating: 1790.7
-Seeded Start: 1251.5
+Final Rating: 1790.6
+Seeded Start: 1251.4
 H2H Adjustment: +539.2
 
-Final Rating (1790.7) = Seeded Start (1251.5) + H2H Adjustment (+539.2)
+Final Rating (1790.6) = Seeded Start (1251.4) + H2H Adjustment (+539.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.108 x 1400 = 1251.5
+                = 1100 + 0.108 x 1400 = 1251.4
 
 seed_factor 0.108 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.017) + 0.25 x Opponent Network (0.353)
 

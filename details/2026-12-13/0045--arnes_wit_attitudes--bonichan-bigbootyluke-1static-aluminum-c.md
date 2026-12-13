@@ -3,15 +3,15 @@ Team Name: Arnes Wit Attitudes
 Roster: BONICHAN, BigBootyLuke, 1Static, Aluminum, Clover_-
 NARS Rank: 45 of 494
 
-Final Rating: 1899.5
-Seeded Start: 1286.2
-H2H Adjustment: +613.3
+Final Rating: 1899.4
+Seeded Start: 1286.1
+H2H Adjustment: +613.3 (capped at +-300, raw +613.4)
 
-Final Rating (1899.5) = Seeded Start (1286.2) + H2H Adjustment (+613.3)
+Final Rating (1899.4) = Seeded Start (1286.1) + H2H Adjustment (+613.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.133 x 1400 = 1286.2
+                = 1100 + 0.133 x 1400 = 1286.1
 
 seed_factor 0.133 = 0.25 x Tier Exposure (0.076) + 0.50 x Quality Wins (0.039) + 0.25 x Opponent Network (0.379)
 
@@ -38,6 +38,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Comeback Bandits | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.80 | +8.5 | 1Static, Aluminum, BONICHAN, BigBootyLuke, Icecosmic1 |
 | 2026-09-08 | RH Help Desk | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.08 | 0.61 | +142.4 | 1Static, Aluminum, BONICHAN, BigBootyLuke, Grimblee |
 | 2026-09-07 | COGNITIVE | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.55 | 1.10 | 1.00 | 0.61 | 0.14 | 0.61 | +181.6 | 1Static, Aluminum, BONICHAN, BigBootyLuke, Grimblee |
-| 2026-09-04 | Piggy LLC | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.02 | 0.58 | +243.4 | 1Static, Aluminum, BONICHAN, BigBootyLuke, Icecosmic1 |
+| 2026-09-04 | Piggy LLC | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.02 | 0.58 | +243.5 | 1Static, Aluminum, BONICHAN, BigBootyLuke, Icecosmic1 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

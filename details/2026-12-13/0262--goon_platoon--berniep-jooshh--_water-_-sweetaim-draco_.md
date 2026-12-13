@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-05 | info getters | L | 1-2 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -100.8 | -_water-_, Draco_, JOOSHH, bernieP, sweetaim |
 | 2026-12-03 | NWA | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +110.8 | -_water-_, Draco_, JOOSHH, bernieP, sweetaim |
 | 2026-12-01 | FriendlyFire | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +123.7 | -_water-_, Draco_, JOOSHH, bernieP, sweetaim |
-| 2026-11-29 | Team DEGEN_CS | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +174.7 | -_water-_, Draco_, JOOSHH, bernieP, sweetaim |
+| 2026-11-29 | Team DEGEN_CS | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +174.8 | -_water-_, Draco_, JOOSHH, bernieP, sweetaim |
 | 2026-09-04 | FORTIS | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -127.9 | -_water-_, Draco_, JOOSHH, bernieP, sweetaim |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

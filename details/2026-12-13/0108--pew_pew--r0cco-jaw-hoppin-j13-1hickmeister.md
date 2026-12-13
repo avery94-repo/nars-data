@@ -24,9 +24,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-10 | Trap Castle | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.00 | 0.00 | -129.7 | 1HickMEISTER, Fesh-, J13, R0cco, jaw |
+| 2026-09-10 | Trap Castle | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.00 | 0.00 | -129.8 | 1HickMEISTER, Fesh-, J13, R0cco, jaw |
 | 2026-09-08 | Vibe Check | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.04 | 0.56 | +122.1 | 1HickMEISTER, J13, R0cco, jaw, neighbor |
-| 2026-09-06 | fiveB | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.04 | 0.55 | +175.0 | Hoppin, J13, R0cco, jaw, neighbor |
+| 2026-09-06 | fiveB | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.04 | 0.55 | +174.9 | Hoppin, J13, R0cco, jaw, neighbor |
 | 2026-09-04 | T Shirt Material | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +153.8 | Fesh-, Hoppin, J13, R0cco, neighbor |
 | 2026-09-02 | PPWesports | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.03 | 0.52 | +187.2 | 1HickMEISTER, Fesh-, J13, R0cco, neighbor |
 

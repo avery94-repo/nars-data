@@ -3,15 +3,15 @@ Team Name: NoPrac
 Roster: destind2lose, MrOllie200, SirOdawg, Mythik, Shoodyman
 NARS Rank: 233 of 494
 
-Final Rating: 1439.4
-Seeded Start: 1212.1
-H2H Adjustment: +227.3
+Final Rating: 1439.2
+Seeded Start: 1212.0
+H2H Adjustment: +227.2
 
-Final Rating (1439.4) = Seeded Start (1212.1) + H2H Adjustment (+227.3)
+Final Rating (1439.2) = Seeded Start (1212.0) + H2H Adjustment (+227.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.080 x 1400 = 1212.1
+                = 1100 + 0.080 x 1400 = 1212.0
 
 seed_factor 0.080 = 0.25 x Tier Exposure (0.048) + 0.50 x Quality Wins (0.015) + 0.25 x Opponent Network (0.242)
 

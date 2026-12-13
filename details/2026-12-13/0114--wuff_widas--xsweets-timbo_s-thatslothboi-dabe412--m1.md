@@ -4,14 +4,14 @@ Roster: xSweets, Timbo_S, ThatSlothBoi, Dabe412, -M1as-
 NARS Rank: 114 of 494
 
 Final Rating: 1656.0
-Seeded Start: 1216.4
-H2H Adjustment: +439.6 (capped at +-300, raw +439.7)
+Seeded Start: 1216.3
+H2H Adjustment: +439.7
 
-Final Rating (1656.0) = Seeded Start (1216.4) + H2H Adjustment (+439.6)
+Final Rating (1656.0) = Seeded Start (1216.3) + H2H Adjustment (+439.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.083 x 1400 = 1216.4
+                = 1100 + 0.083 x 1400 = 1216.3
 
 seed_factor 0.083 = 0.25 x Tier Exposure (0.062) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.241)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-16 | Los Pollos Hermanos | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.61 | 1.00 | 1.00 | 0.61 | 0.00 | 0.00 | -125.1 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-11 | REMM | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.02 | 0.58 | +115.8 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
-| 2026-09-09 | Rogue Dungeon | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.01 | 0.57 | +127.0 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
+| 2026-09-09 | Rogue Dungeon | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.01 | 0.57 | +127.1 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-04 | Team Dobeg | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.01 | 0.53 | +138.2 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-02 | FlatEarthers | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +138.4 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-08-09 | STALLOONS BALLOONS | L | 0-1 | MONSTER KILL( KNIFE GIVEAWAY LIVE ON STREAM) | C | faceit-tournament | 0.36 | 1.29 | 1.00 | 0.46 | 0.00 | 0.00 | -276.1 | -M1as-, DeBagelQueen, ThatSlothBoi, Timbo_S, xSweets |

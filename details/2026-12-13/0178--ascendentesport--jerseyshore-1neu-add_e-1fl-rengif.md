@@ -3,15 +3,15 @@ Team Name: AscendentEsport
 Roster: jerseyshore, 1neu, add_e, 1FL, rengif
 NARS Rank: 178 of 494
 
-Final Rating: 1542.5
-Seeded Start: 1235.6
+Final Rating: 1542.4
+Seeded Start: 1235.5
 H2H Adjustment: +306.9 (capped at +-300, raw +306.8)
 
-Final Rating (1542.5) = Seeded Start (1235.6) + H2H Adjustment (+306.9)
+Final Rating (1542.4) = Seeded Start (1235.5) + H2H Adjustment (+306.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.097 x 1400 = 1235.6
+                = 1100 + 0.097 x 1400 = 1235.5
 
 seed_factor 0.097 = 0.25 x Tier Exposure (0.065) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.285)
 

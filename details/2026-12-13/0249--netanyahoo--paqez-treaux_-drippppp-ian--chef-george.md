@@ -3,17 +3,17 @@ Team Name: NetanYAHOO
 Roster: PaQeZ, Treaux_, drippppp, ian-, CHEF-GEORGE
 NARS Rank: 249 of 494
 
-Final Rating: 1402.7
-Seeded Start: 1349.0
-H2H Adjustment: +53.7
+Final Rating: 1402.6
+Seeded Start: 1348.8
+H2H Adjustment: +53.8
 
-Final Rating (1402.7) = Seeded Start (1349.0) + H2H Adjustment (+53.7)
+Final Rating (1402.6) = Seeded Start (1348.8) + H2H Adjustment (+53.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.178 x 1400 = 1349.0
+                = 1100 + 0.178 x 1400 = 1348.8
 
-seed_factor 0.178 = 0.25 x Tier Exposure (0.077) + 0.50 x Quality Wins (0.048) + 0.25 x Opponent Network (0.539)
+seed_factor 0.178 = 0.25 x Tier Exposure (0.076) + 0.50 x Quality Wins (0.048) + 0.25 x Opponent Network (0.539)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

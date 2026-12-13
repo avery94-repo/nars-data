@@ -3,15 +3,15 @@ Team Name: Samantha 4
 Roster: Prot, ElBoonga, DingTheBuddy, -_aman_-, m2803
 NARS Rank: 321 of 494
 
-Final Rating: 1256.4
-Seeded Start: 1391.0
-H2H Adjustment: -134.6
+Final Rating: 1256.3
+Seeded Start: 1390.8
+H2H Adjustment: -134.5
 
-Final Rating (1256.4) = Seeded Start (1391.0) + H2H Adjustment (-134.6)
+Final Rating (1256.3) = Seeded Start (1390.8) + H2H Adjustment (-134.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.208 x 1400 = 1391.0
+                = 1100 + 0.208 x 1400 = 1390.8
 
 seed_factor 0.208 = 0.25 x Tier Exposure (0.129) + 0.50 x Quality Wins (0.049) + 0.25 x Opponent Network (0.605)
 
@@ -42,6 +42,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-10 | muntos minions | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.57 | 1.10 | 1.00 | 0.63 | 0.05 | 0.63 | +110.7 | -_aman_-, DingTheBuddy, Prot, WALTUH, m2803 |
 | 2026-09-08 | No pain No aim | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.02 | 0.61 | +127.1 | -_aman_-, DingTheBuddy, ElBoonga, Prot, m2803 |
 | 2026-09-06 | Purple Reign | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.04 | 0.60 | +192.1 | DingTheBuddy, ElBoonga, Prot, WALTUH, m2803 |
-| 2026-09-02 | Heavens Gate | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -286.3 | -_aman_-, DingTheBuddy, ElBoonga, Prot, m2803 |
+| 2026-09-02 | Heavens Gate | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.00 | 0.00 | -286.2 | -_aman_-, DingTheBuddy, ElBoonga, Prot, m2803 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

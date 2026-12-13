@@ -3,15 +3,15 @@ Team Name: The Skins
 Roster: Pibby, Hawpa_, spudjj, AsianAssist, Joebotz
 NARS Rank: 311 of 494
 
-Final Rating: 1276.1
-Seeded Start: 1191.6
-H2H Adjustment: +84.5
+Final Rating: 1275.9
+Seeded Start: 1191.5
+H2H Adjustment: +84.4
 
-Final Rating (1276.1) = Seeded Start (1191.6) + H2H Adjustment (+84.5)
+Final Rating (1275.9) = Seeded Start (1191.5) + H2H Adjustment (+84.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.065 x 1400 = 1191.6
+                = 1100 + 0.065 x 1400 = 1191.5
 
 seed_factor 0.065 = 0.25 x Tier Exposure (0.051) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.182)
 
@@ -34,7 +34,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | Over Your Head | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.00 | 0.00 | -151.4 | AsianAssist, Jigjester, Joebotz, Pibby, spudjj |
 | 2026-08-07 | STFDYSAB | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.02 | 0.38 | +117.4 | AsianAssist, Hawpa_, Jigjester, Joebotz, spudjj |
 | 2026-08-05 | DingTone | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.03 | 0.36 | +118.3 | AsianAssist, Jigjester, Joebotz, Pibby, spudjj |
-| 2026-07-29 | Feels MAIN Man | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +249.5 | AsianAssist, Jigjester, Joebotz, Pibby, spudjj |
+| 2026-07-29 | Feels MAIN Man | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +249.4 | AsianAssist, Jigjester, Joebotz, Pibby, spudjj |
 | 2026-07-24 | AURA Esports | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.00 | 0.00 | -1.9 | AsianAssist, Joebotz, Pibby, Shah--, spudjj |
 | 2026-07-22 | Evil Reunion | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -318.0 | AsianAssist, Joebotz, Pibby, fug, spudjj |
 | 2026-07-17 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.02 | 0.22 | +20.7 | Jigjester, Joebotz, Pibby, fug, spudjj |

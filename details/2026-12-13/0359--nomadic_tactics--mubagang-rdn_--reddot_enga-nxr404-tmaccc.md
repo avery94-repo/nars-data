@@ -3,15 +3,15 @@ Team Name: Nomadic Tactics
 Roster: MuBaGanG, rdN_-, Reddot_ENGA, nxr404, tMACCCCC
 NARS Rank: 359 of 494
 
-Final Rating: 1153.2
-Seeded Start: 1176.8
-H2H Adjustment: -23.6
+Final Rating: 1153.0
+Seeded Start: 1176.7
+H2H Adjustment: -23.7
 
-Final Rating (1153.2) = Seeded Start (1176.8) + H2H Adjustment (-23.6)
+Final Rating (1153.0) = Seeded Start (1176.7) + H2H Adjustment (-23.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.055 x 1400 = 1176.8
+                = 1100 + 0.055 x 1400 = 1176.7
 
 seed_factor 0.055 = 0.25 x Tier Exposure (0.051) + 0.50 x Quality Wins (0.011) + 0.25 x Opponent Network (0.145)
 

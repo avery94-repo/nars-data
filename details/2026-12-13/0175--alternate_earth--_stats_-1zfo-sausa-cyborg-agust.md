@@ -3,15 +3,15 @@ Team Name: Alternate Earth
 Roster: _STATS_, 1zfo, Sausa, cyborg, Agust
 NARS Rank: 175 of 494
 
-Final Rating: 1545.9
-Seeded Start: 1387.3
+Final Rating: 1545.7
+Seeded Start: 1387.1
 H2H Adjustment: +158.6
 
-Final Rating (1545.9) = Seeded Start (1387.3) + H2H Adjustment (+158.6)
+Final Rating (1545.7) = Seeded Start (1387.1) + H2H Adjustment (+158.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.205 x 1400 = 1387.3
+                = 1100 + 0.205 x 1400 = 1387.1
 
 seed_factor 0.205 = 0.25 x Tier Exposure (0.128) + 0.50 x Quality Wins (0.061) + 0.25 x Opponent Network (0.570)
 
@@ -43,7 +43,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | mokey mokey | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-15 | ODIN | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.60 | 1.07 | 1.00 | 0.65 | 0.00 | 0.00 | -70.9 | 1zfo, Agust, Sausa, cyborg, praze- |
 | 2026-09-08 | Green Grove Retirement | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.07 | 1.00 | 0.60 | 0.00 | 0.00 | -114.1 | 1zfo, Agust, Sausa, _STATS_, cyborg |
-| 2026-09-06 | Double Poop Cheeseburger | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.02 | 0.58 | +78.3 | 1zfo, Agust, Sausa, Sevv, cyborg |
-| 2026-09-04 | Chuds | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.02 | 0.57 | +170.0 | 1zfo, Agust, Sausa, _STATS_, cyborg |
+| 2026-09-06 | Double Poop Cheeseburger | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.02 | 0.58 | +78.4 | 1zfo, Agust, Sausa, Sevv, cyborg |
+| 2026-09-04 | Chuds | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.02 | 0.57 | +170.1 | 1zfo, Agust, Sausa, _STATS_, cyborg |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

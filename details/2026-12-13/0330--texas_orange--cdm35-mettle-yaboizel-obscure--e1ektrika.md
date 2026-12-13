@@ -3,15 +3,15 @@ Team Name: Texas Orange
 Roster: cdm35, METTLE, YaBoiZel, obscure-, E1EKTRIKA
 NARS Rank: 330 of 494
 
-Final Rating: 1238.6
-Seeded Start: 1365.6
+Final Rating: 1238.4
+Seeded Start: 1365.4
 H2H Adjustment: -127.0
 
-Final Rating (1238.6) = Seeded Start (1365.6) + H2H Adjustment (-127.0)
+Final Rating (1238.4) = Seeded Start (1365.4) + H2H Adjustment (-127.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.190 x 1400 = 1365.6
+                = 1100 + 0.190 x 1400 = 1365.4
 
 seed_factor 0.190 = 0.25 x Tier Exposure (0.122) + 0.50 x Quality Wins (0.054) + 0.25 x Opponent Network (0.529)
 
@@ -41,10 +41,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | The Burger People | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -166.1 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
 | 2026-08-12 | NYX | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.03 | 0.42 | +118.2 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
 | 2026-08-05 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -235.0 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
-| 2026-07-31 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.04 | 0.33 | +201.2 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
-| 2026-07-29 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.03 | 0.31 | +41.7 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
-| 2026-07-24 | Quality | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -245.4 | E1EKTRIKA, NEMFOREDEAL, YaBoiZel, cdm35, obscure- |
-| 2026-07-22 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -81.5 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
+| 2026-07-31 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.04 | 0.33 | +201.3 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
+| 2026-07-29 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.03 | 0.31 | +41.8 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
+| 2026-07-24 | Quality | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -245.0 | E1EKTRIKA, NEMFOREDEAL, YaBoiZel, cdm35, obscure- |
+| 2026-07-22 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -82.2 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
 | 2026-07-17 | After Peak | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.03 | 0.23 | +15.4 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
 | 2026-07-15 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.04 | 0.21 | +243.7 | E1EKTRIKA, METTLE, YaBoiZel, cdm35, obscure- |
 

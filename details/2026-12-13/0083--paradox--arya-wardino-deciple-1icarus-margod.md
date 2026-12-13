@@ -3,15 +3,15 @@ Team Name: Paradox
 Roster: arya, wardino, decipLe, 1icarus, Margod
 NARS Rank: 83 of 494
 
-Final Rating: 1752.4
-Seeded Start: 1289.9
+Final Rating: 1752.3
+Seeded Start: 1289.8
 H2H Adjustment: +462.5
 
-Final Rating (1752.4) = Seeded Start (1289.9) + H2H Adjustment (+462.5)
+Final Rating (1752.3) = Seeded Start (1289.8) + H2H Adjustment (+462.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.136 x 1400 = 1289.9
+                = 1100 + 0.136 x 1400 = 1289.8
 
 seed_factor 0.136 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.027) + 0.25 x Opponent Network (0.442)
 
@@ -30,6 +30,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-07 | NEW PROJECT | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +56.7 | 1icarus, Margod, arya, decipLe, wardino |
 | 2026-12-05 | Obsidian | W | 2-1 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +92.0 | 1icarus, Margod, arya, decipLe, wardino |
 | 2026-12-01 | NuTorious | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -0.7 | 1icarus, Margod, arya, decipLe, wardino |
-| 2026-11-25 | 2006 Toyota Corolla XRS | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +113.7 | Margod, WhoFramedMe, arya, decipLe, wardino |
+| 2026-11-25 | 2006 Toyota Corolla XRS | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +113.8 | Margod, WhoFramedMe, arya, decipLe, wardino |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

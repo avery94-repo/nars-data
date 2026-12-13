@@ -3,15 +3,15 @@ Team Name: Resurgence
 Roster: -Adi--, taIIy, chrisstiancs, fatdork15, SpaceBeard
 NARS Rank: 418 of 494
 
-Final Rating: 1025.4
-Seeded Start: 1255.8
-H2H Adjustment: -230.4
+Final Rating: 1025.3
+Seeded Start: 1255.6
+H2H Adjustment: -230.3
 
-Final Rating (1025.4) = Seeded Start (1255.8) + H2H Adjustment (-230.4)
+Final Rating (1025.3) = Seeded Start (1255.6) + H2H Adjustment (-230.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.111 x 1400 = 1255.8
+                = 1100 + 0.111 x 1400 = 1255.6
 
 seed_factor 0.111 = 0.25 x Tier Exposure (0.099) + 0.50 x Quality Wins (0.030) + 0.25 x Opponent Network (0.285)
 
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | WhalersOnDaMoon | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -0.0 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
 | 2026-11-18 | Midwest Farmers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.10 | 1.06 | +132.9 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
 | 2026-11-18 | Cadillac F1 eSports Team | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -103.1 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
-| 2026-11-13 | YHTR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -111.1 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
+| 2026-11-13 | YHTR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -111.0 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
 | 2026-11-06 | 1NT | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-04 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.00 | 0.00 | -34.0 | Ayaan-, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-10-30 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -12.7 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |

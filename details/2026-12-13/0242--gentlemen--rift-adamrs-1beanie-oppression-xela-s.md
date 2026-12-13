@@ -1,17 +1,17 @@
 ### Roster Details
 Team Name: Gentlemen
 Roster: RiFT, AdamRS, 1Beanie, Oppression, xelA-s
-NARS Rank: 243 of 494
+NARS Rank: 242 of 494
 
-Final Rating: 1417.5
-Seeded Start: 1229.1
+Final Rating: 1417.4
+Seeded Start: 1229.0
 H2H Adjustment: +188.4
 
-Final Rating (1417.5) = Seeded Start (1229.1) + H2H Adjustment (+188.4)
+Final Rating (1417.4) = Seeded Start (1229.0) + H2H Adjustment (+188.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.092 x 1400 = 1229.1
+                = 1100 + 0.092 x 1400 = 1229.0
 
 seed_factor 0.092 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.295)
 

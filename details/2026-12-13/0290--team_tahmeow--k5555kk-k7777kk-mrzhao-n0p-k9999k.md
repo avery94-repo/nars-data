@@ -3,15 +3,15 @@ Team Name: Team TahMeow
 Roster: k5555Kk, K7777Kk, Mrzhao, N0P, K9999k
 NARS Rank: 290 of 494
 
-Final Rating: 1327.1
-Seeded Start: 1294.2
-H2H Adjustment: +32.9
+Final Rating: 1327.0
+Seeded Start: 1294.0
+H2H Adjustment: +33.0
 
-Final Rating (1327.1) = Seeded Start (1294.2) + H2H Adjustment (+32.9)
+Final Rating (1327.0) = Seeded Start (1294.0) + H2H Adjustment (+33.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.139 x 1400 = 1294.2
+                = 1100 + 0.139 x 1400 = 1294.0
 
 seed_factor 0.139 = 0.25 x Tier Exposure (0.120) + 0.50 x Quality Wins (0.039) + 0.25 x Opponent Network (0.356)
 
@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-31 | Casual Mature Gamers | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.91 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-28 | Biggie Cheese Fan Club | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -3.9 | K6666k, K7777Kk, Relo_X, k1pz, vvillovv |
 | 2026-10-21 | Guangzhou Loong Lions | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -151.0 | K6666k, K7777Kk, Relo_X, k1pz, vvillovv |
-| 2026-10-16 | ClanAgain | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.11 | 0.86 | +175.6 | K6666k, K7777Kk, Relo_X, k1pz, vvillovv |
+| 2026-10-16 | ClanAgain | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.11 | 0.86 | +175.7 | K6666k, K7777Kk, Relo_X, k1pz, vvillovv |
 | 2026-10-14 | Kodaks Lettuce | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.06 | 0.85 | +45.1 | K6666k, K7777Kk, Relo_X, k1pz, vvillovv |
 | 2026-10-09 | DMA | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.06 | 0.81 | +301.2 | K6666k, K7777Kk, K9999k, k1pz, vvillovv |
 | 2026-10-07 | Solbound | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.00 | +11.1 | K6666k, K7777Kk, Relo_X, k1pz, vvillovv |
@@ -45,8 +45,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | FourStrokeGang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -293.3 | K6666k, K7777Kk, K9999k, Soahc666, k1pz |
 | 2026-08-07 | Ubiquiti | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.35 | 0.02 | 0.35 | +225.6 | K6666k, K7777Kk, Soahc666, k1pz, k5555Kk |
 | 2026-08-05 | Lan Bears | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -138.4 | K6666k, K7777Kk, Soahc666, k1pz, k5555Kk |
-| 2026-07-29 | Team Deathgrip | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +258.7 | K6666k, K7777Kk, Soahc666, k1pz, k5555Kk |
+| 2026-07-29 | Team Deathgrip | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +258.8 | K6666k, K7777Kk, Soahc666, k1pz, k5555Kk |
 | 2026-07-22 | 929 Arrival Gang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -288.2 | K6666k, K7777Kk, Soahc666, k1pz, k5555Kk |
-| 2026-07-17 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -71.4 | K6666k, K7777Kk, Soahc666, k1pz, k6666kk |
+| 2026-07-17 | RunTheDamnBall | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -71.5 | K6666k, K7777Kk, Soahc666, k1pz, k6666kk |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

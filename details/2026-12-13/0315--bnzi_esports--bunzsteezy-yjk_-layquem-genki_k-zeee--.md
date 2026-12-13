@@ -4,14 +4,14 @@ Roster: Bunzsteezy, YJK_, layquem, Genki_K, zeee--
 NARS Rank: 315 of 494
 
 Final Rating: 1271.2
-Seeded Start: 1179.3
-H2H Adjustment: +91.9
+Seeded Start: 1179.2
+H2H Adjustment: +92.0
 
-Final Rating (1271.2) = Seeded Start (1179.3) + H2H Adjustment (+91.9)
+Final Rating (1271.2) = Seeded Start (1179.2) + H2H Adjustment (+92.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.057 x 1400 = 1179.3
+                = 1100 + 0.057 x 1400 = 1179.2
 
 seed_factor 0.057 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.006) + 0.25 x Opponent Network (0.141)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-09 | Salmon Kings | L | 1-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -59.1 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
 | 2026-12-03 | Made In America | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -71.7 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
-| 2026-12-01 | For Nothing | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +172.5 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
+| 2026-12-01 | For Nothing | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +172.6 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
 | 2026-11-29 | No Dweebs Allowed | W | 1-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +313.9 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, Talki9k-iwnl |
 | 2026-11-23 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-08 | TOP SHELF WHIFFERS | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -54.0 | Bunzsteezy, Genki_K, YJK_, layquem, zeee-- |

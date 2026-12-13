@@ -3,17 +3,17 @@ Team Name: Fortis Fortuna Adiuvat
 Roster: Klondike, genka, ketamean, HBN, -Haz-
 NARS Rank: 223 of 494
 
-Final Rating: 1450.3
-Seeded Start: 1393.6
+Final Rating: 1450.1
+Seeded Start: 1393.4
 H2H Adjustment: +56.7
 
-Final Rating (1450.3) = Seeded Start (1393.6) + H2H Adjustment (+56.7)
+Final Rating (1450.1) = Seeded Start (1393.4) + H2H Adjustment (+56.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.210 x 1400 = 1393.6
+                = 1100 + 0.210 x 1400 = 1393.4
 
-seed_factor 0.210 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.075) + 0.25 x Opponent Network (0.539)
+seed_factor 0.210 = 0.25 x Tier Exposure (0.149) + 0.50 x Quality Wins (0.075) + 0.25 x Opponent Network (0.539)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -52,8 +52,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | Braindead | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -159.7 | -Haz-, Klondike, fambino, genka, ketamean |
 | 2026-07-29 | Solar Gravity | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +9.7 | -Haz-, Deepako, Klondike, genka, ketamean |
 | 2026-07-24 | noname | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -131.9 | -Haz-, Klondike, fambino, genka, ketamean |
-| 2026-07-22 | GeneticDiff | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -210.2 | -Haz-, Klondike, fambino, genka, ketamean |
-| 2026-07-17 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.05 | 0.23 | +21.4 | -Haz-, HBN, Klondike, fambino, genka |
+| 2026-07-22 | GeneticDiff | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -210.1 | -Haz-, Klondike, fambino, genka, ketamean |
+| 2026-07-17 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.04 | 0.23 | +21.4 | -Haz-, HBN, Klondike, fambino, genka |
 | 2026-07-15 | After Peak | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.03 | 0.21 | +204.6 | -Haz-, HBN, Klondike, fambino, genka |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

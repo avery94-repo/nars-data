@@ -1,5 +1,16 @@
 [
  {
+  "match_id": "hltv:2401282",
+  "date": "2026-12-13",
+  "competition": "ESEA Advanced Season 59 North America",
+  "team_a": "Overtake Sector",
+  "team_b": "Olympus",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "1-4873e1c0-b794-46ae-b24f-8f05a2d10724",
   "date": "2026-12-12",
   "competition": "S59 NA Advanced Central - Playoffs",

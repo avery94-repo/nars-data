@@ -3,15 +3,15 @@ Team Name: de_throne
 Roster: TUBPOOPER, itsreallyR3D, meghoul, Cappa, R1C0
 NARS Rank: 361 of 494
 
-Final Rating: 1146.3
-Seeded Start: 1291.4
-H2H Adjustment: -145.1
+Final Rating: 1146.1
+Seeded Start: 1291.3
+H2H Adjustment: -145.2
 
-Final Rating (1146.3) = Seeded Start (1291.4) + H2H Adjustment (-145.1)
+Final Rating (1146.1) = Seeded Start (1291.3) + H2H Adjustment (-145.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.137 x 1400 = 1291.4
+                = 1100 + 0.137 x 1400 = 1291.3
 
 seed_factor 0.137 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.037) + 0.25 x Opponent Network (0.402)
 
@@ -37,12 +37,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-15 | Muncle | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.86 | 0.06 | 0.00 | +22.8 | Cappa, POOPCOCK, R1C0, TUBPOOPER, itsreallyR3D |
 | 2026-10-09 | ODIN | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-07 | Biggie Cheese Fan Club | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -0.3 | Cappa, POOPCOCK, R1C0, TUBPOOPER, itsreallyR3D |
-| 2026-08-28 | monitor off | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -173.1 | R1C0, TUBPOOPER, itsreallyR3D, joebzz, meghoul |
+| 2026-08-28 | monitor off | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -173.2 | R1C0, TUBPOOPER, itsreallyR3D, joebzz, meghoul |
 | 2026-08-26 | Muncle | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.03 | 0.47 | +59.1 | Cappa, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
-| 2026-08-21 | Thrash | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.03 | 0.44 | +97.7 | Cappa, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
+| 2026-08-21 | Thrash | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.03 | 0.44 | +97.8 | Cappa, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
 | 2026-08-19 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.03 | 0.42 | +183.1 | Merle202, R1C0, TUBPOOPER, itsreallyR3D, meghoul |
 | 2026-08-12 | We Play Naked | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -20.5 | Cappa, Chxrms_, R1C0, itsreallyR3D, meghoul |
-| 2026-08-05 | Knight Owls | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.02 | 0.33 | +297.4 | Cappa, Chxrms_, R1C0, itsreallyR3D, meghoul |
+| 2026-08-05 | Knight Owls | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.02 | 0.33 | +297.5 | Cappa, Chxrms_, R1C0, itsreallyR3D, meghoul |
 | 2026-07-31 | ROBO SQUAD | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -126.1 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
 | 2026-07-29 | Shaq Diesel | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -230.1 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |
 | 2026-07-22 | Benadryl Abusers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -181.7 | Cappa, Merle202, R1C0, itsreallyR3D, meghoul |

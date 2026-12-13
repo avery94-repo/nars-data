@@ -3,17 +3,17 @@ Team Name: BONK
 Roster: Tribgob, -Chance, Anzio, GradienTz, Beyjounn
 NARS Rank: 180 of 494
 
-Final Rating: 1536.3
-Seeded Start: 1239.3
-H2H Adjustment: +297.0
+Final Rating: 1536.1
+Seeded Start: 1239.2
+H2H Adjustment: +296.9
 
-Final Rating (1536.3) = Seeded Start (1239.3) + H2H Adjustment (+297.0)
+Final Rating (1536.1) = Seeded Start (1239.2) + H2H Adjustment (+296.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.100 x 1400 = 1239.3
+                = 1100 + 0.099 x 1400 = 1239.2
 
-seed_factor 0.100 = 0.25 x Tier Exposure (0.054) + 0.50 x Quality Wins (0.024) + 0.25 x Opponent Network (0.296)
+seed_factor 0.099 = 0.25 x Tier Exposure (0.054) + 0.50 x Quality Wins (0.024) + 0.25 x Opponent Network (0.296)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-10 | Wolves | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.57 | 1.16 | 1.00 | 0.66 | 0.00 | 0.00 | -154.6 | Anzio, Beyjounn, GradienTz, Prank3dd, Tribgob |
+| 2026-09-10 | Wolves | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.57 | 1.16 | 1.00 | 0.66 | 0.00 | 0.00 | -154.7 | Anzio, Beyjounn, GradienTz, Prank3dd, Tribgob |
 | 2026-09-08 | in for Blood | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.65 | 0.03 | 0.65 | +3.9 | Anzio, Beyjounn, GradienTz, Prank3dd, Tribgob |
 | 2026-09-07 | enigma | W | 1-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.16 | 1.00 | 0.64 | 0.13 | 0.64 | +193.4 | Anzio, Beyjounn, GradienTz, Prank3dd, Tribgob |
 | 2026-08-28 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.48 | 1.10 | 1.00 | 0.53 | 0.03 | 0.53 | +54.9 | Anzio, Beyjounn, GradienTz, Prank3dd, Tribgob |

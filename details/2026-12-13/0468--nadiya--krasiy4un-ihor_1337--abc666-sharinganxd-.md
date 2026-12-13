@@ -3,11 +3,11 @@ Team Name: NADIYA
 Roster: krasiy4un, ihor_1337, -abc666, SharinganXD, dek1ing
 NARS Rank: 468 of 494
 
-Final Rating: 798.9
+Final Rating: 798.7
 Seeded Start: 1135.4
-H2H Adjustment: -336.5
+H2H Adjustment: -336.7
 
-Final Rating (798.9) = Seeded Start (1135.4) + H2H Adjustment (-336.5)
+Final Rating (798.7) = Seeded Start (1135.4) + H2H Adjustment (-336.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -32,8 +32,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-07 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.00 | 0.00 | -150.4 | L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-08-05 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.03 | 0.36 | +49.8 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-07-29 | shirtcockin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.01 | 0.31 | +116.5 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
-| 2026-07-29 | Aers Money Crew | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.03 | 0.31 | +223.5 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
-| 2026-07-22 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -165.6 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337, krasiy4un |
+| 2026-07-29 | Aers Money Crew | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.03 | 0.31 | +223.4 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
+| 2026-07-22 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -165.7 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-07-15 | strawberry poptarts | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.00 | -194.0 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, krasiy4un |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

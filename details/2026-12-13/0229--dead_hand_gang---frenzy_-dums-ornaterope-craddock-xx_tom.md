@@ -1,19 +1,19 @@
 ### Roster Details
 Team Name: Dead Hand Gang
 Roster: -fRENzY_, Dums, OrnateRope, CRADDOCK, Xx_tomoe_xX
-NARS Rank: 230 of 494
+NARS Rank: 229 of 494
 
-Final Rating: 1441.8
-Seeded Start: 1197.9
+Final Rating: 1441.7
+Seeded Start: 1197.8
 H2H Adjustment: +243.9
 
-Final Rating (1441.8) = Seeded Start (1197.9) + H2H Adjustment (+243.9)
+Final Rating (1441.7) = Seeded Start (1197.8) + H2H Adjustment (+243.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.070 x 1400 = 1197.9
+                = 1100 + 0.070 x 1400 = 1197.8
 
-seed_factor 0.070 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.013) + 0.25 x Opponent Network (0.182)
+seed_factor 0.070 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.013) + 0.25 x Opponent Network (0.182)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

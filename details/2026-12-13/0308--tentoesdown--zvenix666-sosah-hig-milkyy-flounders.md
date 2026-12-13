@@ -3,15 +3,15 @@ Team Name: TenToesDown
 Roster: zvenix666, Sosah, Hig, milkyy, flounders
 NARS Rank: 308 of 494
 
-Final Rating: 1280.0
-Seeded Start: 1223.6
-H2H Adjustment: +56.4
+Final Rating: 1279.8
+Seeded Start: 1223.5
+H2H Adjustment: +56.3
 
-Final Rating (1280.0) = Seeded Start (1223.6) + H2H Adjustment (+56.4)
+Final Rating (1279.8) = Seeded Start (1223.5) + H2H Adjustment (+56.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.088 x 1400 = 1223.6
+                = 1100 + 0.088 x 1400 = 1223.5
 
 seed_factor 0.088 = 0.25 x Tier Exposure (0.082) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.235)
 
@@ -30,19 +30,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-24 | DETONATE | L | W/O | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.45 | 1.00 | 0.67 | 0.00 | 0.00 | -0.4 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-08-24 | Tractors | L | W/O | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.46 | 1.45 | 1.00 | 0.67 | 0.00 | 0.00 | -278.2 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-08-24 | TEMPR | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.46 | 1.10 | 1.00 | 0.50 | 0.03 | 0.50 | +110.8 | Hig, Sosah, flounders, milkyy, zvenix666 |
-| 2026-08-20 | Phantom Sense | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.45 | 1.00 | 0.62 | 0.00 | 0.00 | -3.5 | Hig, Sosah, flounders, milkyy, zvenix666 |
-| 2026-08-20 | unreal nightmare | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.45 | 1.00 | 0.62 | 0.00 | 0.00 | -57.9 | Hig, Sosah, flounders, milkyy, zvenix666 |
+| 2026-08-20 | Phantom Sense | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.45 | 1.00 | 0.63 | 0.00 | 0.00 | -3.5 | Hig, Sosah, flounders, milkyy, zvenix666 |
+| 2026-08-20 | unreal nightmare | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.43 | 1.45 | 1.00 | 0.63 | 0.00 | 0.00 | -57.9 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-08-19 | Real Hustle Club | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.02 | 0.47 | +117.6 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-08-17 | enigma | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.41 | 1.10 | 1.00 | 0.45 | 0.09 | 0.45 | +210.5 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-08-12 | Fortis Fortuna Adiuvat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -91.3 | Hig, Sosah, flounders, taggy, zvenix666 |
-| 2026-08-10 | NineFly Esports | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.36 | 1.45 | 1.00 | 0.53 | 0.00 | 0.00 | -265.5 | Hig, Sosah, flounders, milkyy, zvenix666 |
+| 2026-08-10 | NineFly Esports | L | 0-1 | NSTLGA League \| Ruby Conference | B | faceit-tournament | 0.36 | 1.45 | 1.00 | 0.53 | 0.00 | 0.00 | -265.6 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-08-07 | Braindead | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.01 | 0.38 | +181.7 | Hig, Sosah, flounders, milkyy, zvenix666 |
-| 2026-08-05 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -250.0 | Hig, Sosah, flounders, milkyy, zvenix666 |
+| 2026-08-05 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -250.1 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-07-31 | absolute cinema | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -189.4 | Hig, Sosah, flounders, milkyy, zvenix666 |
-| 2026-07-29 | SquadUp | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.04 | 0.31 | +230.4 | Hig, Sosah, flounders, milkyy, zvenix666 |
+| 2026-07-29 | SquadUp | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.04 | 0.31 | +230.3 | Hig, Sosah, flounders, milkyy, zvenix666 |
 | 2026-07-24 | SAFIR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -296.7 | -Nik, Hig, Sosah, flounders, zvenix666 |
-| 2026-07-22 | Akatsuki | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +85.0 | -Nik, Hig, Sosah, flounders, zvenix666 |
+| 2026-07-22 | Akatsuki | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +85.1 | -Nik, Hig, Sosah, flounders, zvenix666 |
 | 2026-07-17 | UnitedStatesArmy Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +210.4 | Hig, Sosah, flounders, milkyy, zvenix666 |
-| 2026-07-15 | Sedated | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.02 | 0.21 | +256.2 | Hig, Sosah, flounders, milkyy, zvenix666 |
+| 2026-07-15 | Sedated | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.02 | 0.21 | +256.0 | Hig, Sosah, flounders, milkyy, zvenix666 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

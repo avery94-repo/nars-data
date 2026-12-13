@@ -3,17 +3,17 @@ Team Name: RunTheDamnBall
 Roster: Fitz, KeithGBE, cte, AwperDude25, gramps
 NARS Rank: 446 of 494
 
-Final Rating: 935.5
-Seeded Start: 1287.7
-H2H Adjustment: -352.2 (capped at +-300, raw -352.1)
+Final Rating: 935.4
+Seeded Start: 1287.5
+H2H Adjustment: -352.1 (capped at +-300, raw -352.2)
 
-Final Rating (935.5) = Seeded Start (1287.7) + H2H Adjustment (-352.2)
+Final Rating (935.4) = Seeded Start (1287.5) + H2H Adjustment (-352.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.134 x 1400 = 1287.7
+                = 1100 + 0.134 x 1400 = 1287.5
 
-seed_factor 0.134 = 0.25 x Tier Exposure (0.093) + 0.50 x Quality Wins (0.033) + 0.25 x Opponent Network (0.378)
+seed_factor 0.134 = 0.25 x Tier Exposure (0.093) + 0.50 x Quality Wins (0.032) + 0.25 x Opponent Network (0.378)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -37,11 +37,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | GOOZPEEK | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -129.2 | Fitz, blahckhammer, cte, garfieldlj, gramps |
 | 2026-10-07 | Kevin James Fan Club | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -22.7 | AwperDude25, Fitz, KeithGBE, cte, gramps |
 | 2026-09-03 | 1001 Fragrance | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.52 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -8.8 | AwperDude25, KeithGBE, __png, cte, gramps |
-| 2026-08-27 | unction | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -134.4 | AwperDude25, Fitz, KeithGBE, __png, cte |
+| 2026-08-27 | unction | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -134.5 | AwperDude25, Fitz, KeithGBE, __png, cte |
 | 2026-08-21 | Cojomo Academy Roster | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.01 | 0.44 | +166.6 | AwperDude25, Fitz, KeithGBE, cte, gramps |
 | 2026-08-19 | MakeYouSayLate | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.04 | 0.42 | +213.4 | AwperDude25, Fitz, KeithGBE, cte, gramps |
 | 2026-08-14 | Bald | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -33.1 | AwperDude25, Fitz, KeithGBE, __png, gramps |
-| 2026-08-12 | Armored Talent | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -194.0 | AwperDude25, Fitz, KeithGBE, cte, gramps |
+| 2026-08-12 | Armored Talent | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -194.1 | AwperDude25, Fitz, KeithGBE, cte, gramps |
 | 2026-08-07 | MadaNASCAR | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -81.2 | AwperDude25, Fitz, KeithGBE, cte, gramps |
 | 2026-08-05 | MommySports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -172.7 | AwperDude25, Fitz, KeithGBE, cte, gramps |
 | 2026-07-24 | 1001 Fragrance | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -264.8 | AwperDude25, Fitz, KeithGBE, cte, gramps |

@@ -3,15 +3,15 @@ Team Name: offBalance
 Roster: enotsJ, 1DANimal, SirFlax, Jeffery_z, Scottiyio
 NARS Rank: 62 of 494
 
-Final Rating: 1819.6
-Seeded Start: 1430.1
-H2H Adjustment: +389.5
+Final Rating: 1819.5
+Seeded Start: 1429.8
+H2H Adjustment: +389.7
 
-Final Rating (1819.6) = Seeded Start (1430.1) + H2H Adjustment (+389.5)
+Final Rating (1819.5) = Seeded Start (1429.8) + H2H Adjustment (+389.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.236 x 1400 = 1430.1
+                = 1100 + 0.236 x 1400 = 1429.8
 
 seed_factor 0.236 = 0.25 x Tier Exposure (0.144) + 0.50 x Quality Wins (0.085) + 0.25 x Opponent Network (0.628)
 
@@ -45,13 +45,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Qup Mana | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -19.3 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-08-26 | TahMeow | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -118.1 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-08-21 | DUMBO | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -139.9 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
-| 2026-08-19 | Ninjas In Boxer | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.43 | 0.03 | 0.43 | +29.8 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
-| 2026-08-13 | Torii | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.06 | 0.38 | +98.1 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
+| 2026-08-19 | Ninjas In Boxer | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.03 | 0.42 | +29.8 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
+| 2026-08-13 | Torii | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.06 | 0.38 | +98.2 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-08-12 | 1001 Fragrance | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.02 | 0.38 | +274.9 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-08-07 | Dynasty | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -279.0 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-07-31 | dogwater | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.03 | 0.30 | +194.3 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-07-29 | Mace Lindu Ruff Rebound | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +22.3 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
 | 2026-07-24 | FourStrokeGang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.02 | 0.25 | +151.3 | 1DANimal, Jeffery_z, Scottiyio, SirFlax, enotsJ |
-| 2026-07-15 | Armored Talent | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -243.7 | 1DANimal, Jeffery_z, SirFlax, enotsJ, kswizzle87 |
+| 2026-07-15 | Armored Talent | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -243.6 | 1DANimal, Jeffery_z, SirFlax, enotsJ, kswizzle87 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

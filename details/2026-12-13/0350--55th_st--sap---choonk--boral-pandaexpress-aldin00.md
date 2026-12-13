@@ -3,15 +3,15 @@ Team Name: 55TH ST
 Roster: Sap--, choonk-, boral, PandaExpress, aldin00
 NARS Rank: 350 of 494
 
-Final Rating: 1183.5
-Seeded Start: 1278.7
-H2H Adjustment: -95.2
+Final Rating: 1183.3
+Seeded Start: 1278.6
+H2H Adjustment: -95.3
 
-Final Rating (1183.5) = Seeded Start (1278.7) + H2H Adjustment (-95.2)
+Final Rating (1183.3) = Seeded Start (1278.6) + H2H Adjustment (-95.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.128 x 1400 = 1278.7
+                = 1100 + 0.128 x 1400 = 1278.6
 
 seed_factor 0.128 = 0.25 x Tier Exposure (0.076) + 0.50 x Quality Wins (0.031) + 0.25 x Opponent Network (0.373)
 
@@ -39,7 +39,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Grandpa Berets | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -339.6 | PandaExpress, Sap--, aldin00, boral, choonk- |
 | 2026-09-12 | Team Nyx | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.59 | 1.07 | 1.00 | 0.63 | 0.00 | 0.00 | -131.6 | PandaExpress, Sap--, aldin00, boral, choonk- |
 | 2026-09-10 | 99 Thieves | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.57 | 1.07 | 1.00 | 0.61 | 0.06 | 0.61 | +71.2 | PandaExpress, Sap--, aldin00, boral, choonk- |
-| 2026-09-06 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.00 | 0.00 | -44.7 | Dill-, Sap--, aldin00, boral, choonk- |
+| 2026-09-06 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.00 | 0.00 | -44.8 | Dill-, Sap--, aldin00, boral, choonk- |
 | 2026-09-04 | Perseverance | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.01 | 0.57 | +131.6 | PandaExpress, Sap--, aldin00, boral, choonk- |
 | 2026-09-02 | BDE | W | 2-1 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.01 | 0.55 | +138.0 | PandaExpress, Sap--, aldin00, boral, choonk- |
 

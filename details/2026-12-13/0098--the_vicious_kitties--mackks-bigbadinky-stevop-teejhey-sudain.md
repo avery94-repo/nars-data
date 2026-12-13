@@ -3,15 +3,15 @@ Team Name: The Vicious Kitties
 Roster: mackks, bigbadinky, StevoP, teejhey, Sudain
 NARS Rank: 98 of 494
 
-Final Rating: 1700.0
-Seeded Start: 1228.4
+Final Rating: 1699.9
+Seeded Start: 1228.3
 H2H Adjustment: +471.6
 
-Final Rating (1700.0) = Seeded Start (1228.4) + H2H Adjustment (+471.6)
+Final Rating (1699.9) = Seeded Start (1228.3) + H2H Adjustment (+471.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.092 x 1400 = 1228.4
+                = 1100 + 0.092 x 1400 = 1228.3
 
 seed_factor 0.092 = 0.25 x Tier Exposure (0.048) + 0.50 x Quality Wins (0.021) + 0.25 x Opponent Network (0.277)
 

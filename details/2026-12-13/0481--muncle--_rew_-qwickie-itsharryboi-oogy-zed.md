@@ -3,15 +3,15 @@ Team Name: Muncle
 Roster: _REW_, Qwickie, ItsHarryBoi, Oogy, zed
 NARS Rank: 481 of 494
 
-Final Rating: 716.9
-Seeded Start: 1220.7
-H2H Adjustment: -503.8 (capped at +-300, raw -503.7)
+Final Rating: 716.8
+Seeded Start: 1220.6
+H2H Adjustment: -503.8
 
-Final Rating (716.9) = Seeded Start (1220.7) + H2H Adjustment (-503.8)
+Final Rating (716.8) = Seeded Start (1220.6) + H2H Adjustment (-503.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.086 x 1400 = 1220.7
+                = 1100 + 0.086 x 1400 = 1220.6
 
 seed_factor 0.086 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.238)
 
@@ -41,13 +41,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Mach 10 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -78.8 | Oogy, Qwickie, _REW_, oskarGG, zed |
 | 2026-08-19 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.05 | 0.42 | +187.1 | Oogy, Qwickie, _REW_, oskarGG, zed |
 | 2026-08-14 | VeryBigDoogoos | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -4.9 | Oogy, Qwickie, _REW_, oskarGG, zed |
-| 2026-08-12 | innerFire | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -233.1 | Oogy, Qwickie, _REW_, oskarGG, zed |
+| 2026-08-12 | innerFire | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -233.2 | Oogy, Qwickie, _REW_, oskarGG, zed |
 | 2026-08-05 | SixSevenZaZa | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.01 | 0.33 | +150.9 | Oogy, Qwickie, _REW_, oskarGG, zed |
-| 2026-07-30 | Atlantis eSports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.29 | 1.00 | 1.00 | 0.29 | 0.00 | 0.00 | -87.3 | Oogy, Qwickie, _REW_, oskarGG, zed |
+| 2026-07-30 | Atlantis eSports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.29 | 1.00 | 1.00 | 0.29 | 0.00 | 0.00 | -87.2 | Oogy, Qwickie, _REW_, oskarGG, zed |
 | 2026-07-29 | The Sweepers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -225.4 | Oogy, Qwickie, _REW_, oskarGG, zed |
-| 2026-07-24 | Shaq Diesel | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +44.4 | Oogy, Qwickie, _REW_, oskarGG, zed |
-| 2026-07-22 | monitor off | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +258.3 | Oogy, Qwickie, _REW_, oskarGG, zed |
+| 2026-07-24 | Shaq Diesel | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +44.3 | Oogy, Qwickie, _REW_, oskarGG, zed |
+| 2026-07-22 | monitor off | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +258.2 | Oogy, Qwickie, _REW_, oskarGG, zed |
 | 2026-07-17 | The Ohio Meat Wagon | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -112.5 | Oogy, Qwickie, _REW_, oskarGG, zed |
-| 2026-07-15 | The Third Eye | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -264.0 | Oogy, Qwickie, _REW_, bee---, zed |
+| 2026-07-15 | The Third Eye | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -263.9 | Oogy, Qwickie, _REW_, bee---, zed |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -3,11 +3,11 @@ Team Name: put a shirt on
 Roster: tender272, micro, viz, sathsea, zephy1
 NARS Rank: 196 of 494
 
-Final Rating: 1502.9
+Final Rating: 1502.8
 Seeded Start: 1258.3
-H2H Adjustment: +244.6
+H2H Adjustment: +244.5
 
-Final Rating (1502.9) = Seeded Start (1258.3) + H2H Adjustment (+244.6)
+Final Rating (1502.8) = Seeded Start (1258.3) + H2H Adjustment (+244.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-10 | Paradox | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -67.6 | -niche-, 1brightz, Jibby-, SQK_, micro, zephy1 |
-| 2026-12-09 | Regain Academy | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +110.3 | -niche-, SQK_, micro, viz, zephy1 |
+| 2026-12-09 | Regain Academy | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +110.4 | -niche-, SQK_, micro, viz, zephy1 |
 | 2026-12-07 | Eggonomics | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +97.4 | -niche-, 1brightz, SQK_, micro, viz, zephy1 |
 | 2026-12-05 | Courage | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.07 | 1.04 | +110.0 | -niche-, 1brightz, Jibby-, SQK_, micro, tubesockk, viz |
 | 2026-12-01 | AMG | L | 1-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -265.6 | -niche-, 1brightz, SQK_, micro, viz |

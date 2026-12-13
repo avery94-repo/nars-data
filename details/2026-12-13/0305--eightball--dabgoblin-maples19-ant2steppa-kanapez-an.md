@@ -3,15 +3,15 @@ Team Name: Eightball
 Roster: dabgoblin, maples19, Ant2steppa, Kanapez, andrew-OwO
 NARS Rank: 305 of 494
 
-Final Rating: 1289.3
-Seeded Start: 1368.3
+Final Rating: 1289.2
+Seeded Start: 1368.2
 H2H Adjustment: -79.0
 
-Final Rating (1289.3) = Seeded Start (1368.3) + H2H Adjustment (-79.0)
+Final Rating (1289.2) = Seeded Start (1368.2) + H2H Adjustment (-79.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.192 x 1400 = 1368.3
+                = 1100 + 0.192 x 1400 = 1368.2
 
 seed_factor 0.192 = 0.25 x Tier Exposure (0.077) + 0.50 x Quality Wins (0.047) + 0.25 x Opponent Network (0.596)
 
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-20 | mokey mokey | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -44.9 | Ant2steppa, F0ur-, dabgoblin, fumaan, maples19 |
 | 2026-11-18 | RH Help Desk | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -59.0 | F0ur-, andrew-OwO, dabgoblin, fumaan, maples19 |
 | 2026-11-13 | Boop Boop Gang | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.13 | 1.06 | +87.7 | Ant2steppa, F0ur-, dabgoblin, fumaan, maples19 |
-| 2026-11-11 | MONARCH | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -163.1 | Ant2steppa, andrew-OwO, dabgoblin, diamondtest, maples19 |
+| 2026-11-11 | MONARCH | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -163.2 | Ant2steppa, andrew-OwO, dabgoblin, diamondtest, maples19 |
 | 2026-11-06 | Kodaks Lettuce | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.08 | 1.01 | +41.3 | Kanapez, andrew-OwO, diamondtest, fumaan, maples19 |
 | 2026-11-05 | The Kerbins | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.01 | 0.13 | 1.01 | +76.2 | Ant2steppa, F0ur-, andrew-OwO, diamondtest, maples19 |
 | 2026-11-04 | Line Steppers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.07 | 1.00 | +12.9 | Ant2steppa, F0ur-, andrew-OwO, dabgoblin, maples19 |
@@ -42,6 +42,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-12 | CLUE IN | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.58 | 1.07 | 1.00 | 0.62 | 0.05 | 0.62 | +143.8 | Ant2steppa, Kanapez, andrew-OwO, dabgoblin, maples19 |
 | 2026-09-06 | fast8 | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.00 | 0.00 | -218.1 | Ant2steppa, Kanapez, andrew-OwO, dabgoblin, maples19 |
 | 2026-09-04 | Fated | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.01 | 0.57 | +128.7 | Ant2steppa, Kanapez, andrew-OwO, dabgoblin, maples19 |
-| 2026-09-02 | Bona Fide Boys | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.01 | 0.55 | +87.9 | Ant2steppa, Kanapez, andrew-OwO, dabgoblin, maples19 |
+| 2026-09-02 | Bona Fide Boys | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.01 | 0.55 | +88.0 | Ant2steppa, Kanapez, andrew-OwO, dabgoblin, maples19 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

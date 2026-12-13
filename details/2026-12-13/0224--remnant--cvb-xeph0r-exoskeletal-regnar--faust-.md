@@ -3,15 +3,15 @@ Team Name: Remnant
 Roster: cvb, Xeph0r, Exoskeletal, Regnar, -Faust-
 NARS Rank: 224 of 494
 
-Final Rating: 1448.3
-Seeded Start: 1373.5
-H2H Adjustment: +74.8
+Final Rating: 1448.2
+Seeded Start: 1373.3
+H2H Adjustment: +74.9
 
-Final Rating (1448.3) = Seeded Start (1373.5) + H2H Adjustment (+74.8)
+Final Rating (1448.2) = Seeded Start (1373.3) + H2H Adjustment (+74.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.195 x 1400 = 1373.5
+                = 1100 + 0.195 x 1400 = 1373.3
 
 seed_factor 0.195 = 0.25 x Tier Exposure (0.121) + 0.50 x Quality Wins (0.052) + 0.25 x Opponent Network (0.557)
 
@@ -44,7 +44,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | Muncle | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -184.8 | -Faust-, 1LunariaCS, Exoskeletal, Gettooled, Regnar |
 | 2026-08-14 | Shaq Diesel | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.01 | 0.39 | +9.7 | -Faust-, Exoskeletal, Gettooled, Regnar, cvb |
 | 2026-08-12 | The Sweepers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -163.0 | 1LunariaCS, Exoskeletal, Gettooled, Regnar, cvb |
-| 2026-08-07 | monitor off | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +179.9 | -Faust-, Exoskeletal, Gettooled, Regnar, cvb |
+| 2026-08-07 | monitor off | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +180.0 | -Faust-, Exoskeletal, Gettooled, Regnar, cvb |
 | 2026-08-05 | DadDick Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -31.9 | -Faust-, 1LunariaCS, Exoskeletal, Regnar, cvb |
 | 2026-07-31 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -129.7 | -Faust-, 1LunariaCS, Exoskeletal, Regnar, cvb |
 | 2026-07-29 | FLying PiGs | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -78.3 | -Faust-, 1LunariaCS, Exoskeletal, Regnar, cvb |

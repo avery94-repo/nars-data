@@ -3,15 +3,15 @@ Team Name: Team Auspex
 Roster: _Stuffy, Kirel, Gnat, Boyller, SHLiZZarD
 NARS Rank: 198 of 494
 
-Final Rating: 1498.9
-Seeded Start: 1233.7
+Final Rating: 1498.8
+Seeded Start: 1233.6
 H2H Adjustment: +265.2
 
-Final Rating (1498.9) = Seeded Start (1233.7) + H2H Adjustment (+265.2)
+Final Rating (1498.8) = Seeded Start (1233.6) + H2H Adjustment (+265.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.095 x 1400 = 1233.7
+                = 1100 + 0.095 x 1400 = 1233.6
 
 seed_factor 0.095 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.025) + 0.25 x Opponent Network (0.284)
 
@@ -31,13 +31,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | katzwitgunz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.02 | 0.48 | +1.1 | Boyller, Eryyie, Gnat, SHLiZZarD, _Stuffy |
 | 2026-08-26 | JPG | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +17.4 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-19 | Sharp | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.07 | 0.42 | +254.4 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
-| 2026-08-14 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -178.8 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
+| 2026-08-14 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -178.9 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-12 | Firstwave | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.07 | 0.38 | +1.8 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-08-07 | D1NK Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.03 | 0.34 | +147.7 | Boyller, Carter, Gnat, _Stuffy, hoogs |
 | 2026-08-05 | Midwest Farmers | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.03 | 0.33 | +43.3 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-07-29 | Kevin James Fan Club | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +332.1 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-07-29 | Anchors Anonymous | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -262.0 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
-| 2026-07-24 | UltimateDarklordWizardz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.05 | 0.25 | +53.6 | Carter, Gnat, Kirel, SHLiZZarD, _Stuffy |
+| 2026-07-24 | UltimateDarklordWizardz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.05 | 0.25 | +53.5 | Carter, Gnat, Kirel, SHLiZZarD, _Stuffy |
 | 2026-07-22 | Atlantis eSports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.24 | +192.8 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 | 2026-07-15 | Big Kahuna Gaming | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.19 | +171.0 | Gnat, Kirel, SHLiZZarD, _Stuffy, hoogs |
 

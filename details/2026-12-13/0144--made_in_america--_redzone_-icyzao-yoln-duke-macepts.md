@@ -3,15 +3,15 @@ Team Name: Made In America
 Roster: _RedZone_, Icyzao, Yoln, duke, macepts
 NARS Rank: 144 of 494
 
-Final Rating: 1596.9
-Seeded Start: 1225.2
+Final Rating: 1596.8
+Seeded Start: 1225.1
 H2H Adjustment: +371.7
 
-Final Rating (1596.9) = Seeded Start (1225.2) + H2H Adjustment (+371.7)
+Final Rating (1596.8) = Seeded Start (1225.1) + H2H Adjustment (+371.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.089 x 1400 = 1225.2
+                = 1100 + 0.089 x 1400 = 1225.1
 
 seed_factor 0.089 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.015) + 0.25 x Opponent Network (0.282)
 

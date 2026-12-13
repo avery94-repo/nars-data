@@ -3,15 +3,15 @@ Team Name: Sultans of Swing
 Roster: mcDEAZY, starshockey6, wishywashy, JMD1, devN
 NARS Rank: 265 of 494
 
-Final Rating: 1382.6
-Seeded Start: 1241.1
+Final Rating: 1382.5
+Seeded Start: 1241.0
 H2H Adjustment: +141.5
 
-Final Rating (1382.6) = Seeded Start (1241.1) + H2H Adjustment (+141.5)
+Final Rating (1382.5) = Seeded Start (1241.0) + H2H Adjustment (+141.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.101 x 1400 = 1241.1
+                = 1100 + 0.101 x 1400 = 1241.0
 
 seed_factor 0.101 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.017) + 0.25 x Opponent Network (0.297)
 

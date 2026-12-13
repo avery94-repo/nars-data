@@ -3,11 +3,11 @@ Team Name: Solar Gravity
 Roster: Pognu, _bIitz, C4M, _Matrix, Dudley__
 NARS Rank: 388 of 494
 
-Final Rating: 1084.2
+Final Rating: 1084.0
 Seeded Start: 1174.3
-H2H Adjustment: -90.1
+H2H Adjustment: -90.3
 
-Final Rating (1084.2) = Seeded Start (1174.3) + H2H Adjustment (-90.1)
+Final Rating (1084.0) = Seeded Start (1174.3) + H2H Adjustment (-90.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | PASSION | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -4.6 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-07-29 | Fortis Fortuna Adiuvat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -9.6 | C4M, Dudley__, Virifucx, _Matrix, _bIitz |
 | 2026-07-28 | Quality | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -0.3 | C4M, Dudley__, Virifucx, _Matrix, _bIitz |
-| 2026-07-24 | Pro Lapse | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -300.0 | C4M, Dudley__, Virifucx, _Matrix, _bIitz |
+| 2026-07-24 | Pro Lapse | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -300.1 | C4M, Dudley__, Virifucx, _Matrix, _bIitz |
 | 2026-07-17 | Les Ptis Jus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -304.0 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 | 2026-07-15 | in for Blood | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.01 | 0.21 | +229.4 | C4M, Dudley__, Pognu, _Matrix, _bIitz |
 

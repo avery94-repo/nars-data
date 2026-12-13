@@ -3,15 +3,15 @@ Team Name: Sound of Arthritis
 Roster: f0bless, zig-, DeKa_, xirtaM2, fabiaN407
 NARS Rank: 56 of 494
 
-Final Rating: 1836.1
-Seeded Start: 1230.1
-H2H Adjustment: +606.0
+Final Rating: 1835.9
+Seeded Start: 1230.0
+H2H Adjustment: +605.9 (capped at +-300, raw +606.0)
 
-Final Rating (1836.1) = Seeded Start (1230.1) + H2H Adjustment (+606.0)
+Final Rating (1835.9) = Seeded Start (1230.0) + H2H Adjustment (+605.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.093 x 1400 = 1230.1
+                = 1100 + 0.093 x 1400 = 1230.0
 
 seed_factor 0.093 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.022) + 0.25 x Opponent Network (0.279)
 

@@ -3,11 +3,11 @@ Team Name: strawberry poptarts
 Roster: -sharp, 1soprano, Lucy, quacks, applecat
 NARS Rank: 348 of 494
 
-Final Rating: 1188.6
+Final Rating: 1188.4
 Seeded Start: 1191.5
-H2H Adjustment: -2.9
+H2H Adjustment: -3.1
 
-Final Rating (1188.6) = Seeded Start (1191.5) + H2H Adjustment (-2.9)
+Final Rating (1188.4) = Seeded Start (1191.5) + H2H Adjustment (-3.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -30,11 +30,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-27 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.09 | 1.00 | 0.52 | 0.05 | 0.52 | +140.8 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-21 | Saviors United | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.09 | 1.00 | 0.48 | 0.00 | 0.00 | -100.8 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-19 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.09 | 1.00 | 0.46 | 0.00 | 0.00 | -127.9 | -sharp, 1soprano, Lucy, applecat, quacks |
-| 2026-08-14 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.43 | 0.00 | 0.00 | -163.7 | -sharp, 1soprano, Lucy, applecat, quacks |
+| 2026-08-14 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.43 | 0.00 | 0.00 | -163.8 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-12 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.08 | 0.41 | +158.2 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-07 | Binky | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.04 | 0.38 | +92.6 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-05 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.01 | 0.36 | +3.8 | -sharp, 1soprano, Lucy, applecat, quacks |
-| 2026-07-31 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.04 | 0.33 | +83.2 | -sharp, 1soprano, Lucy, applecat, quacks |
+| 2026-07-31 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.32 | 0.04 | 0.32 | +83.3 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-07-29 | penazoid | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.00 | 0.00 | -145.6 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-07-24 | TheMotherLovers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.04 | 0.27 | +303.1 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-07-23 | Kinetic | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.27 | 0.00 | 0.00 | -2.5 | -sharp, 1soprano, Lucy, applecat, quacks |

@@ -3,17 +3,17 @@ Team Name: LAF
 Roster: AIdzn, rwdtooly, sweet_R, ---Cocku---, WheezyT
 NARS Rank: 206 of 494
 
-Final Rating: 1484.5
-Seeded Start: 1345.1
-H2H Adjustment: +139.4
+Final Rating: 1484.4
+Seeded Start: 1344.9
+H2H Adjustment: +139.5
 
-Final Rating (1484.5) = Seeded Start (1345.1) + H2H Adjustment (+139.4)
+Final Rating (1484.4) = Seeded Start (1344.9) + H2H Adjustment (+139.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.175 x 1400 = 1345.1
+                = 1100 + 0.175 x 1400 = 1344.9
 
-seed_factor 0.175 = 0.25 x Tier Exposure (0.126) + 0.50 x Quality Wins (0.046) + 0.25 x Opponent Network (0.484)
+seed_factor 0.175 = 0.25 x Tier Exposure (0.125) + 0.50 x Quality Wins (0.045) + 0.25 x Opponent Network (0.484)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -26,10 +26,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Defaulting | L | 0-2 | S59 NA Intermediate Central - Playoffs | B | faceit-league | 1.00 | 1.12 | 1.00 | 1.12 | 0.00 | 0.00 | -93.4 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
 | 2026-11-29 | Vlandian knights | L | 1-2 | S59 NA Intermediate Central - Playoffs | B | faceit-league | 1.00 | 1.12 | 1.00 | 1.12 | 0.00 | 0.00 | -15.5 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
-| 2026-11-25 | Cortex Jellies | W | 2-0 | S59 NA Intermediate Central - Playoffs | B | faceit-league | 1.00 | 1.12 | 1.00 | 1.12 | 0.14 | 1.12 | +48.0 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
+| 2026-11-25 | Cortex Jellies | W | 2-0 | S59 NA Intermediate Central - Playoffs | B | faceit-league | 1.00 | 1.12 | 1.00 | 1.12 | 0.14 | 1.12 | +48.1 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
 | 2026-11-20 | MONARCH | W | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-19 | Biggie Cheese Fan Club | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.16 | 1.06 | +122.2 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
-| 2026-11-18 | crazy minecraft hangover | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -48.4 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
+| 2026-11-18 | crazy minecraft hangover | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -48.5 | AIdzn, Little-E, ameli777, rwdtooly, sweet_R |
 | 2026-11-11 | PBP | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -4.1 | AIdzn, JUKE666, ameli777, rwdtooly, sweet_R |
 | 2026-11-06 | Guangzhou Loong Lions | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -60.0 | AIdzn, JUKE666, ameli777, rwdtooly, sweet_R |
 | 2026-11-04 | Climbers | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.07 | 1.00 | +82.7 | AIdzn, JUKE666, Little-E, rwdtooly, sweet_R |
@@ -41,7 +41,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Sodium | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.10 | 0.80 | +232.4 | AIdzn, JUKE666, ameli777, rwdtooly, sweet_R |
 | 2026-09-12 | deez | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.59 | 0.00 | 0.00 | -119.9 | ---Cocku---, AIdzn, WheezyT, rwdtooly, sweet_R |
 | 2026-09-10 | Will of Dih | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.04 | 0.58 | +61.7 | ---Cocku---, AIdzn, WheezyT, rwdtooly, sweet_R |
-| 2026-09-06 | Fourth Quarter | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.00 | 0.00 | -146.9 | ---Cocku---, Little-E, WheezyT, rwdtooly, sweet_R |
-| 2026-09-04 | FaZe  Up Next | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +195.2 | ---Cocku---, Little-E, WheezyT, rwdtooly, sweet_R |
+| 2026-09-06 | Fourth Quarter | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.00 | 0.00 | -146.8 | ---Cocku---, Little-E, WheezyT, rwdtooly, sweet_R |
+| 2026-09-04 | FaZe  Up Next | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.01 | 0.54 | +195.3 | ---Cocku---, Little-E, WheezyT, rwdtooly, sweet_R |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

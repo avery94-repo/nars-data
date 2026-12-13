@@ -3,17 +3,17 @@ Team Name: walkthemdown
 Roster: MiloPrime, eLok, Zaki, Yody, coffee
 NARS Rank: 194 of 494
 
-Final Rating: 1505.7
+Final Rating: 1505.6
 Seeded Start: 1185.6
-H2H Adjustment: +320.1
+H2H Adjustment: +320.0
 
-Final Rating (1505.7) = Seeded Start (1185.6) + H2H Adjustment (+320.1)
+Final Rating (1505.6) = Seeded Start (1185.6) + H2H Adjustment (+320.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.061 x 1400 = 1185.6
 
-seed_factor 0.061 = 0.25 x Tier Exposure (0.046) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.172)
+seed_factor 0.061 = 0.25 x Tier Exposure (0.046) + 0.50 x Quality Wins (0.013) + 0.25 x Opponent Network (0.172)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-06 | Flow Esports | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.54 | 1.00 | 1.00 | 0.54 | 0.08 | 0.54 | +53.7 | MiloPrime, Yody, Zaki, coffee, eLok |
 | 2026-09-04 | Tacos Tiramisu and Lies | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -69.9 | MiloPrime, Yody, Zaki, coffee, eLok |
 | 2026-09-02 | katzwitgunz | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.02 | 0.52 | +88.2 | MiloPrime, PRIMVL, Zaki, coffee, eLok |
-| 2026-08-26 | NOVAIR | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +183.5 | MiloPrime, Yody, Zaki, coffee, eLok |
+| 2026-08-26 | NOVAIR | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.02 | 0.47 | +183.6 | MiloPrime, Yody, Zaki, coffee, eLok |
 | 2026-08-21 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -139.7 | MiloPrime, Yody, Zaki, _Ajay, coffee |
 | 2026-08-19 | Midwest Farmers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -124.3 | MiloPrime, Yody, Zaki, coffee, eLok |
 | 2026-08-14 | Anchors Anonymous | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -162.8 | Mc-CooL, MiloPrime, Zaki, coffee, eLok |

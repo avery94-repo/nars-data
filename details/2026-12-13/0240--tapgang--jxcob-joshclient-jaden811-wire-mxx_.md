@@ -3,15 +3,15 @@ Team Name: tapgang
 Roster: jxcob, JoshClient, jaden811, wire, mxx_
 NARS Rank: 240 of 494
 
-Final Rating: 1419.0
-Seeded Start: 1192.6
+Final Rating: 1418.9
+Seeded Start: 1192.5
 H2H Adjustment: +226.4
 
-Final Rating (1419.0) = Seeded Start (1192.6) + H2H Adjustment (+226.4)
+Final Rating (1418.9) = Seeded Start (1192.5) + H2H Adjustment (+226.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.066 x 1400 = 1192.6
+                = 1100 + 0.066 x 1400 = 1192.5
 
 seed_factor 0.066 = 0.25 x Tier Exposure (0.069) + 0.50 x Quality Wins (0.009) + 0.25 x Opponent Network (0.178)
 

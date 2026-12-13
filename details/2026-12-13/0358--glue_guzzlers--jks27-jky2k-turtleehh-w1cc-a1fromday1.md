@@ -4,14 +4,14 @@ Roster: JKS27, JKy2K, Turtleehh, w1cc, A1fromDay1
 NARS Rank: 358 of 494
 
 Final Rating: 1159.4
-Seeded Start: 1164.7
-H2H Adjustment: -5.3
+Seeded Start: 1164.6
+H2H Adjustment: -5.2
 
-Final Rating (1159.4) = Seeded Start (1164.7) + H2H Adjustment (-5.3)
+Final Rating (1159.4) = Seeded Start (1164.6) + H2H Adjustment (-5.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.046 x 1400 = 1164.7
+                = 1100 + 0.046 x 1400 = 1164.6
 
 seed_factor 0.046 = 0.25 x Tier Exposure (0.069) + 0.50 x Quality Wins (0.004) + 0.25 x Opponent Network (0.108)
 

@@ -3,17 +3,17 @@ Team Name: Podular Robotics
 Roster: suds, wdog, Mezzi, BananaFishCS, slaneyy
 NARS Rank: 138 of 494
 
-Final Rating: 1607.6
-Seeded Start: 1524.5
-H2H Adjustment: +83.1
+Final Rating: 1607.2
+Seeded Start: 1524.0
+H2H Adjustment: +83.2
 
-Final Rating (1607.6) = Seeded Start (1524.5) + H2H Adjustment (+83.1)
+Final Rating (1607.2) = Seeded Start (1524.0) + H2H Adjustment (+83.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.303 x 1400 = 1524.5
+                = 1100 + 0.303 x 1400 = 1524.0
 
-seed_factor 0.303 = 0.25 x Tier Exposure (0.245) + 0.50 x Quality Wins (0.107) + 0.25 x Opponent Network (0.753)
+seed_factor 0.303 = 0.25 x Tier Exposure (0.244) + 0.50 x Quality Wins (0.107) + 0.25 x Opponent Network (0.753)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-20 | NXG Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.47 | 1.00 | 1.23 | 0.00 | 0.00 | -112.1 | BananaFishCS, kozume, slaneyy, suds, wdog |
 | 2026-10-15 | NineFlyeSports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.47 | 1.00 | 1.18 | 0.00 | 0.00 | -169.3 | BananaFishCS, kozume, slaneyy, suds, wdog |
 | 2026-10-14 | Sharp | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.47 | 1.00 | 1.17 | 0.19 | 1.17 | +137.5 | crazed, kozume, slaneyy, suds, wdog |
-| 2026-10-06 | Zomblers | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.74 | 1.47 | 1.00 | 1.09 | 0.00 | 0.00 | -106.4 | BananaFishCS, kozume, slaneyy, suds, wdog |
+| 2026-10-06 | Zomblers | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.74 | 1.47 | 1.00 | 1.09 | 0.00 | 0.00 | -106.5 | BananaFishCS, kozume, slaneyy, suds, wdog |
 | 2026-09-27 | FLOW STATE | L | 0-2 | NA Revival | C | faceit-tournament | 0.69 | 1.23 | 1.00 | 0.84 | 0.00 | 0.00 | -150.1 | BananaFishCS, TinNeR, kozume, slaneyy, wdog |
 | 2026-09-27 | Armored Talent | W | 0-0 | NA Revival | C | faceit-tournament | 0.68 | 1.23 | 1.00 | 0.84 | 0.12 | 0.84 | +2.9 | BananaFishCS, TinNeR, kozume, slaneyy, wdog |
 | 2026-09-27 | COGNITIVE | W | 0-0 | NA Revival | C | faceit-tournament | 0.68 | 1.23 | 1.00 | 0.84 | 0.19 | 0.84 | +6.7 | BananaFishCS, TinNeR, kozume, slaneyy, wdog |
@@ -60,10 +60,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-26 | FLOW STATE | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.07 | 0.30 | +16.9 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
 | 2026-07-26 | AML | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.03 | 0.30 | +108.5 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
 | 2026-07-26 | Conduit eSports | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.01 | 0.30 | +157.6 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
-| 2026-07-25 | VILLAGE | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.00 | 0.30 | +50.5 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
+| 2026-07-25 | VILLAGE | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.00 | 0.30 | +50.6 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
 | 2026-07-24 | In Our Prime | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +8.2 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
-| 2026-07-22 | Wealth Reduction | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +294.4 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
-| 2026-07-17 | Shadow Wizard Money Gang | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -277.0 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
-| 2026-07-15 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -143.4 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
+| 2026-07-22 | Wealth Reduction | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +294.5 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
+| 2026-07-17 | Shadow Wizard Money Gang | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.00 | -276.9 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
+| 2026-07-15 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -143.5 | BananaFishCS, Mezzi, slaneyy, suds, wdog |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -4,14 +4,14 @@ Roster: aim_exe112, laze0, 6IXTYEIGHT, Aexc1d7, zoenn
 NARS Rank: 217 of 494
 
 Final Rating: 1458.5
-Seeded Start: 1172.4
-H2H Adjustment: +286.1
+Seeded Start: 1172.3
+H2H Adjustment: +286.2
 
-Final Rating (1458.5) = Seeded Start (1172.4) + H2H Adjustment (+286.1)
+Final Rating (1458.5) = Seeded Start (1172.3) + H2H Adjustment (+286.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.052 x 1400 = 1172.4
+                = 1100 + 0.052 x 1400 = 1172.3
 
 seed_factor 0.052 = 0.25 x Tier Exposure (0.028) + 0.50 x Quality Wins (0.011) + 0.25 x Opponent Network (0.157)
 
@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-14 | APEX | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-10-09 | muntos minions | L | W/O | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-09-15 | Vibe Check | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.60 | 1.01 | 1.00 | 0.61 | 0.00 | 0.00 | -129.1 | 1ImagiNe116, 6IXTYEIGHT, Aexc1d7, laze0, zoenn |
-| 2026-09-11 | Kodaks Lettuce | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.58 | 0.04 | 0.58 | +144.6 | 1ImagiNe116, 6IXTYEIGHT, Aexc1d7, laze0, zoenn |
+| 2026-09-11 | Kodaks Lettuce | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.58 | 0.04 | 0.58 | +144.7 | 1ImagiNe116, 6IXTYEIGHT, Aexc1d7, laze0, zoenn |
 | 2026-09-10 | MONARCH | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.04 | 0.58 | +98.7 | 6IXTYEIGHT, Aexc1d7, clrrrr, laze0, zoenn |
 | 2026-09-05 | No Future Lifes Over | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.54 | 0.00 | 0.00 | -191.8 | 1ImagiNe116, 6IXTYEIGHT, Aexc1d7, flowzsq, laze0, zoenn |
 | 2026-09-04 | Sultans of Swing | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.04 | 0.54 | +190.4 | 1ImagiNe116, 6IXTYEIGHT, Aexc1d7, laze0, zoenn |

@@ -3,15 +3,15 @@ Team Name: ARRACHED
 Roster: -speshuL, Starixo, Karnagee__, Jodii, pinnut
 NARS Rank: 297 of 494
 
-Final Rating: 1316.1
-Seeded Start: 1197.2
+Final Rating: 1316.0
+Seeded Start: 1197.1
 H2H Adjustment: +118.9
 
-Final Rating (1316.1) = Seeded Start (1197.2) + H2H Adjustment (+118.9)
+Final Rating (1316.0) = Seeded Start (1197.1) + H2H Adjustment (+118.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.069 x 1400 = 1197.2
+                = 1100 + 0.069 x 1400 = 1197.1
 
 seed_factor 0.069 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.009) + 0.25 x Opponent Network (0.186)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Sultans of Swing | L | 1-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -88.1 | 0-G00N-0, Jodii, Karnagee__, Moonguer, Starixo, pinnut |
 | 2026-11-29 | STAGE-IV | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.07 | 1.04 | +154.7 | Jodii, Karnagee__, Moonguer, Starixo, mike481, pinnut |
-| 2026-11-25 | Rays Daycare | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +176.1 | 0-G00N-0, Jodii, Karnagee__, Starixo, pinnut |
+| 2026-11-25 | Rays Daycare | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +176.2 | 0-G00N-0, Jodii, Karnagee__, Starixo, pinnut |
 | 2026-09-08 | AscendentEsport | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.00 | 0.00 | -136.3 | -speshuL, Jodii, Karnagee__, Tense, pinnut |
 | 2026-09-06 | Eagles Nest | W | 2-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.01 | 0.55 | +231.3 | -speshuL, Jodii, Karnagee__, Starixo, pinnut |
 | 2026-09-02 | FaZe  Up Next | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.00 | 0.00 | -218.8 | -speshuL, Jodii, Karnagee__, Starixo, pinnut |

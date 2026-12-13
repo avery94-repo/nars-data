@@ -3,15 +3,15 @@ Team Name: TOP SHELF WHIFFERS
 Roster: ChipLeader, 3bru, bugass, Kaleezbihch, craps
 NARS Rank: 87 of 494
 
-Final Rating: 1741.0
-Seeded Start: 1217.5
+Final Rating: 1740.9
+Seeded Start: 1217.4
 H2H Adjustment: +523.5
 
-Final Rating (1741.0) = Seeded Start (1217.5) + H2H Adjustment (+523.5)
+Final Rating (1740.9) = Seeded Start (1217.4) + H2H Adjustment (+523.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.084 x 1400 = 1217.5
+                = 1100 + 0.084 x 1400 = 1217.4
 
 seed_factor 0.084 = 0.25 x Tier Exposure (0.032) + 0.50 x Quality Wins (0.020) + 0.25 x Opponent Network (0.264)
 

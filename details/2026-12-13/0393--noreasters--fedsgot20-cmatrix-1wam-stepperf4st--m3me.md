@@ -3,17 +3,17 @@ Team Name: NorEasters
 Roster: fedsgot20, CMatrix, 1wam, stepperF4ST, -M3mer-
 NARS Rank: 393 of 494
 
-Final Rating: 1077.9
-Seeded Start: 1179.2
+Final Rating: 1077.8
+Seeded Start: 1179.1
 H2H Adjustment: -101.3
 
-Final Rating (1077.9) = Seeded Start (1179.2) + H2H Adjustment (-101.3)
+Final Rating (1077.8) = Seeded Start (1179.1) + H2H Adjustment (-101.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.057 x 1400 = 1179.2
+                = 1100 + 0.056 x 1400 = 1179.1
 
-seed_factor 0.057 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.005) + 0.25 x Opponent Network (0.146)
+seed_factor 0.056 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.005) + 0.25 x Opponent Network (0.146)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

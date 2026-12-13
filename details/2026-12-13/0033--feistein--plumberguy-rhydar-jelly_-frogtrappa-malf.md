@@ -3,15 +3,15 @@ Team Name: Feistein
 Roster: PlumberGuy, RhyDaR, jelly_, FROGTRAPPA, malfik
 NARS Rank: 33 of 494
 
-Final Rating: 1962.6
-Seeded Start: 1803.2
-H2H Adjustment: +159.4
+Final Rating: 1962.3
+Seeded Start: 1802.6
+H2H Adjustment: +159.7
 
-Final Rating (1962.6) = Seeded Start (1803.2) + H2H Adjustment (+159.4)
+Final Rating (1962.3) = Seeded Start (1802.6) + H2H Adjustment (+159.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.502 x 1400 = 1803.2
+                = 1100 + 0.502 x 1400 = 1802.6
 
 seed_factor 0.502 = 0.25 x Tier Exposure (0.276) + 0.50 x Quality Wins (0.366) + 0.25 x Opponent Network (1.000)
 
@@ -39,11 +39,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-07 | Podular Robotics | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.96 | 1.47 | 1.00 | 1.40 | 0.34 | 1.40 | +77.7 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-11-05 | 027fam | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.47 | 1.00 | 1.38 | 0.14 | 1.38 | +2.0 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-11-05 | Xiaoma Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.47 | 1.00 | 1.38 | 0.19 | 1.38 | +139.2 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
-| 2026-11-04 | Fathom Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.47 | 1.00 | 1.37 | 0.51 | 1.37 | +94.7 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
+| 2026-11-04 | Fathom Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.47 | 1.00 | 1.37 | 0.51 | 1.37 | +94.8 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-11-02 | unreal nightmare | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.92 | 1.47 | 1.00 | 1.35 | 0.00 | 0.00 | -2.5 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-10-28 | Old Meta | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.47 | 1.00 | 1.31 | 0.16 | 1.31 | +177.2 | AH-1Z, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
 | 2026-10-15 | bye | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.81 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-14 | Elation | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.47 | 1.00 | 1.17 | 0.00 | 0.00 | -162.2 | Element28, FROGTRAPPA, Jelly-iwnl-, PlumberGuy, malfik |
-| 2026-10-07 | GRIT | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.75 | 1.47 | 1.00 | 1.10 | 0.00 | 0.00 | -335.9 | FROGTRAPPA, Jelly-iwnl-, PlumberGuy, RhyDaR, malfik |
+| 2026-10-07 | GRIT | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.75 | 1.47 | 1.00 | 1.10 | 0.00 | 0.00 | -335.8 | FROGTRAPPA, Jelly-iwnl-, PlumberGuy, RhyDaR, malfik |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

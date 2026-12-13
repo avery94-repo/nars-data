@@ -3,17 +3,17 @@ Team Name: Midwest Farmers
 Roster: exotic-, Bluely49, -MaC, MasterShifu, Kuahana
 NARS Rank: 375 of 494
 
-Final Rating: 1108.8
-Seeded Start: 1274.1
-H2H Adjustment: -165.3
+Final Rating: 1108.6
+Seeded Start: 1274.0
+H2H Adjustment: -165.4
 
-Final Rating (1108.8) = Seeded Start (1274.1) + H2H Adjustment (-165.3)
+Final Rating (1108.6) = Seeded Start (1274.0) + H2H Adjustment (-165.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.124 x 1400 = 1274.1
+                = 1100 + 0.124 x 1400 = 1274.0
 
-seed_factor 0.124 = 0.25 x Tier Exposure (0.094) + 0.50 x Quality Wins (0.029) + 0.25 x Opponent Network (0.346)
+seed_factor 0.124 = 0.25 x Tier Exposure (0.094) + 0.50 x Quality Wins (0.028) + 0.25 x Opponent Network (0.346)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -43,7 +43,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | JPG | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +136.1 | -MaC, Bezerker, Bluely49, MasterShifu, exotic- |
 | 2026-08-19 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.02 | 0.42 | +125.5 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-14 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -211.6 | Bezerker, Bluely49, Kuahana, MasterShifu, exotic- |
-| 2026-08-12 | UltimateDarklordWizardz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.08 | 0.38 | +78.7 | -MaC, Bluely49, Kuahana, MasterShifu, exotic- |
+| 2026-08-12 | UltimateDarklordWizardz | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.08 | 0.38 | +78.6 | -MaC, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-07 | Anchors Anonymous | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +274.3 | -MaC, Bluely49, Kuahana, MasterShifu, exotic- |
 | 2026-08-05 | Team Auspex | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -43.3 | -MaC, Bezerker, Bluely49, Kuahana, MasterShifu |
 | 2026-07-29 | Kevin James Fan Club | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -138.8 | -MaC, Bezerker, Bluely49, MasterShifu, exotic- |

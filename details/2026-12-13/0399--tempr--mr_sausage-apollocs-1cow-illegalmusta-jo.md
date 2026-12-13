@@ -3,11 +3,11 @@ Team Name: TEMPR
 Roster: Mr_Sausage, ApolloCS, 1cow, IllegalMusta, joebert999
 NARS Rank: 399 of 494
 
-Final Rating: 1062.8
+Final Rating: 1062.5
 Seeded Start: 1162.7
-H2H Adjustment: -99.9
+H2H Adjustment: -100.2
 
-Final Rating (1062.8) = Seeded Start (1162.7) + H2H Adjustment (-99.9)
+Final Rating (1062.5) = Seeded Start (1162.7) + H2H Adjustment (-100.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -37,6 +37,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-24 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -27.9 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-07-22 | BONK | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -290.7 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-07-17 | Wide Swinging Wizards | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.00 | 0.23 | +145.2 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
-| 2026-07-16 | FLOW STATE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.05 | 0.22 | +375.1 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
+| 2026-07-16 | FLOW STATE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.05 | 0.22 | +375.0 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -3,17 +3,17 @@ Team Name: CN Chill Boyz
 Roster: _Kotomi, Lochi, B1gboss-, BYKING_, s1zz
 NARS Rank: 276 of 494
 
-Final Rating: 1357.2
-Seeded Start: 1184.1
+Final Rating: 1357.1
+Seeded Start: 1184.0
 H2H Adjustment: +173.1
 
-Final Rating (1357.2) = Seeded Start (1184.1) + H2H Adjustment (+173.1)
+Final Rating (1357.1) = Seeded Start (1184.0) + H2H Adjustment (+173.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.060 x 1400 = 1184.1
+                = 1100 + 0.060 x 1400 = 1184.0
 
-seed_factor 0.060 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.143)
+seed_factor 0.060 = 0.25 x Tier Exposure (0.070) + 0.50 x Quality Wins (0.013) + 0.25 x Opponent Network (0.143)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

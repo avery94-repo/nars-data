@@ -3,11 +3,11 @@ Team Name: Evil Reunion
 Roster: Texzera, Bearv7, squidward_2, oweNra, wundyy
 NARS Rank: 170 of 494
 
-Final Rating: 1557.6
+Final Rating: 1557.4
 Seeded Start: 1188.7
-H2H Adjustment: +368.9 (capped at +-300, raw +368.8)
+H2H Adjustment: +368.7
 
-Final Rating (1557.6) = Seeded Start (1188.7) + H2H Adjustment (+368.9)
+Final Rating (1557.4) = Seeded Start (1188.7) + H2H Adjustment (+368.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

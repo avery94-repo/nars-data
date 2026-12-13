@@ -3,11 +3,11 @@ Team Name: Wide Swinging Wizards
 Roster: Frost, Ohjay, Lethality_, _ike, JGM
 NARS Rank: 374 of 494
 
-Final Rating: 1111.8
+Final Rating: 1111.6
 Seeded Start: 1156.6
-H2H Adjustment: -44.8
+H2H Adjustment: -45.0
 
-Final Rating (1111.8) = Seeded Start (1156.6) + H2H Adjustment (-44.8)
+Final Rating (1111.6) = Seeded Start (1156.6) + H2H Adjustment (-45.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,12 +24,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-21 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -7.9 | Frost, JGM, Lethality_, Ohjay, SaxyLlama |
+| 2026-08-21 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -7.8 | Frost, JGM, Lethality_, Ohjay, SaxyLlama |
 | 2026-08-19 | Meepins | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -144.9 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-08-14 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.09 | 0.43 | +33.8 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-08-12 | puggin4seb | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.03 | 0.42 | +99.7 | Frost, JGM, Lethality_, Ohjay, SaxyLlama |
 | 2026-08-07 | Real Hustle Club | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -16.1 | Frost, JGM, Lethality_, Ohjay, _ike |
-| 2026-08-05 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -196.1 | Frost, JGM, Lethality_, Ohjay, _ike |
+| 2026-08-05 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -196.3 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-07-31 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +0.6 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-07-29 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +310.2 | Frost, JGM, Ohjay, SaxyLlama, _ike |
 | 2026-07-22 | NYX | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -195.3 | Frost, JGM, Ohjay, SaxyLlama, _ike |

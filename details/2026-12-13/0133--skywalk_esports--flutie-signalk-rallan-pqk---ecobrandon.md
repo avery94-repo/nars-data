@@ -3,15 +3,15 @@ Team Name: Skywalk Esports
 Roster: flutie, signalk, Rallan, pqk--, ecobrandon
 NARS Rank: 133 of 494
 
-Final Rating: 1617.0
-Seeded Start: 1224.5
+Final Rating: 1616.9
+Seeded Start: 1224.4
 H2H Adjustment: +392.5
 
-Final Rating (1617.0) = Seeded Start (1224.5) + H2H Adjustment (+392.5)
+Final Rating (1616.9) = Seeded Start (1224.4) + H2H Adjustment (+392.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.089 x 1400 = 1224.5
+                = 1100 + 0.089 x 1400 = 1224.4
 
 seed_factor 0.089 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.282)
 

@@ -3,11 +3,11 @@ Team Name: PUCIDADs
 Roster: oni, Dendrologist, TyeRex, bsquared, Chuckles1313
 NARS Rank: 313 of 494
 
-Final Rating: 1273.3
+Final Rating: 1273.2
 Seeded Start: 1196.4
-H2H Adjustment: +76.9
+H2H Adjustment: +76.8
 
-Final Rating (1273.3) = Seeded Start (1196.4) + H2H Adjustment (+76.9)
+Final Rating (1273.2) = Seeded Start (1196.4) + H2H Adjustment (+76.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

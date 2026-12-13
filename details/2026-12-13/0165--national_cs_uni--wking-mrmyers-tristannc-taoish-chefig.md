@@ -1,17 +1,17 @@
 ### Roster Details
 Team Name: NATIONAL CS UNI
 Roster: wKING, MrMyers, tristanNC, taoish, Chefig
-NARS Rank: 164 of 494
+NARS Rank: 165 of 494
 
-Final Rating: 1561.6
-Seeded Start: 1417.6
-H2H Adjustment: +144.0
+Final Rating: 1561.5
+Seeded Start: 1417.4
+H2H Adjustment: +144.1
 
-Final Rating (1561.6) = Seeded Start (1417.6) + H2H Adjustment (+144.0)
+Final Rating (1561.5) = Seeded Start (1417.4) + H2H Adjustment (+144.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.227 x 1400 = 1417.6
+                = 1100 + 0.227 x 1400 = 1417.4
 
 seed_factor 0.227 = 0.25 x Tier Exposure (0.121) + 0.50 x Quality Wins (0.066) + 0.25 x Opponent Network (0.655)
 
@@ -46,6 +46,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | GoonAssOldheads | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -285.8 | MrMyers, StaticBubble, taoish, tristanNC, wKING |
 | 2026-07-22 | Torii | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -188.4 | Chefig, MrMyers, SoIaris, taoish, tristanNC |
 | 2026-07-17 | Kings Gambit | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.03 | 0.20 | +62.7 | Chefig, MrMyers, StaticBubble, tristanNC, wKING |
-| 2026-07-15 | wabbit2 | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.19 | +54.0 | Chefig, SoIaris, taoish, tristanNC, wKING |
+| 2026-07-15 | wabbit2 | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.19 | +54.1 | Chefig, SoIaris, taoish, tristanNC, wKING |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

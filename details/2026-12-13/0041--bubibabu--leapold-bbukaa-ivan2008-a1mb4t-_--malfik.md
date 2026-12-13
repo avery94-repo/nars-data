@@ -3,15 +3,15 @@ Team Name: bubibabu
 Roster: Leapold, bbukaa, ivan2008, a1mb4t-_-, malfik
 NARS Rank: 41 of 494
 
-Final Rating: 1913.4
-Seeded Start: 1205.9
-H2H Adjustment: +707.5
+Final Rating: 1913.2
+Seeded Start: 1205.8
+H2H Adjustment: +707.4
 
-Final Rating (1913.4) = Seeded Start (1205.9) + H2H Adjustment (+707.5)
+Final Rating (1913.2) = Seeded Start (1205.8) + H2H Adjustment (+707.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.076 x 1400 = 1205.9
+                = 1100 + 0.076 x 1400 = 1205.8
 
 seed_factor 0.076 = 0.25 x Tier Exposure (0.054) + 0.50 x Quality Wins (0.022) + 0.25 x Opponent Network (0.205)
 
@@ -30,7 +30,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | STFDYSAB | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.04 | 0.58 | +59.8 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-08-26 | Viral Pro | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.00 | 0.00 | -80.6 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-08-05 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.13 | 0.36 | +180.1 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
-| 2026-07-24 | Backshot Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.01 | 0.27 | +141.0 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
+| 2026-07-24 | Backshot Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.01 | 0.27 | +140.9 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-07-17 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.01 | 0.22 | +97.1 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-07-15 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.21 | +177.3 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 

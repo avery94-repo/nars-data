@@ -3,17 +3,17 @@ Team Name: Furio Reloaded
 Roster: -Joe, Storyline, filth_, 5isyphus, Wompster
 NARS Rank: 452 of 494
 
-Final Rating: 904.4
-Seeded Start: 1139.4
+Final Rating: 904.3
+Seeded Start: 1139.3
 H2H Adjustment: -235.0
 
-Final Rating (904.4) = Seeded Start (1139.4) + H2H Adjustment (-235.0)
+Final Rating (904.3) = Seeded Start (1139.3) + H2H Adjustment (-235.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.028 x 1400 = 1139.4
+                = 1100 + 0.028 x 1400 = 1139.3
 
-seed_factor 0.028 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.001) + 0.25 x Opponent Network (0.039)
+seed_factor 0.028 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.001) + 0.25 x Opponent Network (0.039)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -28,6 +28,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-25 | AAA | L | 1-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -184.9 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
 | 2026-09-06 | 99 Thieves | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.54 | 1.07 | 1.00 | 0.58 | 0.00 | 0.00 | -104.9 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
 | 2026-09-04 | babaG | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.53 | 1.07 | 1.00 | 0.57 | 0.00 | 0.00 | -1.1 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
-| 2026-09-02 | ISU Varsity | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.01 | 0.55 | +179.9 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
+| 2026-09-02 | ISU Varsity | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.52 | 1.07 | 1.00 | 0.55 | 0.01 | 0.55 | +180.0 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

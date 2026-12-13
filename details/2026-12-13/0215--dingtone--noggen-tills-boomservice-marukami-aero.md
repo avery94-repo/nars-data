@@ -3,17 +3,17 @@ Team Name: DingTone
 Roster: noggen, Tills, BoomService, Marukami, aero
 NARS Rank: 215 of 494
 
-Final Rating: 1460.5
-Seeded Start: 1421.8
-H2H Adjustment: +38.7
+Final Rating: 1460.4
+Seeded Start: 1421.6
+H2H Adjustment: +38.8
 
-Final Rating (1460.5) = Seeded Start (1421.8) + H2H Adjustment (+38.7)
+Final Rating (1460.4) = Seeded Start (1421.6) + H2H Adjustment (+38.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.230 x 1400 = 1421.8
+                = 1100 + 0.230 x 1400 = 1421.6
 
-seed_factor 0.230 = 0.25 x Tier Exposure (0.126) + 0.50 x Quality Wins (0.067) + 0.25 x Opponent Network (0.660)
+seed_factor 0.230 = 0.25 x Tier Exposure (0.125) + 0.50 x Quality Wins (0.067) + 0.25 x Opponent Network (0.660)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -37,12 +37,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | WhiteBoyWinter | W | 1-0 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.12 | 0.95 | +300.0 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-10-14 | OnThaGear | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -94.1 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-10-09 | Mud Wizards | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -139.5 | BoomService, Marukami, Tills, aero, noggen |
-| 2026-10-07 | Bad Jawn | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -222.1 | BoomService, Marukami, Tills, aero, noggen |
+| 2026-10-07 | Bad Jawn | L | 0-1 | S59 NA Intermediate A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -222.2 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-12 | KIS | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.01 | 1.00 | 0.59 | 0.00 | 0.00 | -213.1 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-10 | RAZED | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.01 | 1.00 | 0.58 | 0.01 | 0.58 | +126.6 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-08 | T Shirt Material | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.01 | 0.56 | +102.7 | BoomService, Marukami, Tills, aero, noggen |
 | 2026-09-06 | Symbiose | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.54 | 1.01 | 1.00 | 0.55 | 0.04 | 0.55 | +119.2 | Marukami, Tills, aero, noggen, s4bre |
 | 2026-09-04 | fiveB | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.53 | 1.01 | 1.00 | 0.54 | 0.00 | 0.00 | -194.1 | BoomService, Marukami, Tills, aero, noggen, signifcnt |
-| 2026-09-02 | Duality Gaming | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.01 | 0.52 | +55.6 | BoomService, Marukami, Tills, aero, signifcnt |
+| 2026-09-02 | Duality Gaming | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.52 | 1.01 | 1.00 | 0.52 | 0.01 | 0.52 | +55.7 | BoomService, Marukami, Tills, aero, signifcnt |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

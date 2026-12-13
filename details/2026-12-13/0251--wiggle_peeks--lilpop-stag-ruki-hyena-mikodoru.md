@@ -3,15 +3,15 @@ Team Name: Wiggle Peeks
 Roster: lilpop, stag, ruki, hyena, Mikodoru
 NARS Rank: 251 of 494
 
-Final Rating: 1398.9
-Seeded Start: 1418.9
+Final Rating: 1398.7
+Seeded Start: 1418.7
 H2H Adjustment: -20.0
 
-Final Rating (1398.9) = Seeded Start (1418.9) + H2H Adjustment (-20.0)
+Final Rating (1398.7) = Seeded Start (1418.7) + H2H Adjustment (-20.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.228 x 1400 = 1418.9
+                = 1100 + 0.228 x 1400 = 1418.7
 
 seed_factor 0.228 = 0.25 x Tier Exposure (0.150) + 0.50 x Quality Wins (0.073) + 0.25 x Opponent Network (0.614)
 
@@ -37,7 +37,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | 1NT | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -107.1 | Mikodoru, hyena, lilpop, ruki, stag |
 | 2026-10-14 | Kevin James Fan Club | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -41.5 | Mikodoru, hyena, lilpop, ruki, stag |
 | 2026-10-09 | Shadow Wizard Money Gang | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.10 | 0.81 | +169.8 | Blackknightz, Mikodoru, hyena, lilpop, ruki |
-| 2026-10-07 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.80 | +112.9 | Mikodoru, hyena, lilpop, ruki, stag |
+| 2026-10-07 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.80 | +113.0 | Mikodoru, hyena, lilpop, ruki, stag |
 | 2026-09-06 | teamington | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.54 | 1.16 | 1.00 | 0.63 | 0.00 | 0.00 | -39.2 | ChickenKing2, hyena, lilpop, ruki, stag |
 | 2026-09-02 | Read You Like a Kindle | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.16 | 1.00 | 0.60 | 0.00 | 0.00 | -8.3 | Mikodoru, hyena, lilpop, ruki, stag |
 | 2026-08-26 | Hack-A-Shaq | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.47 | 1.10 | 1.00 | 0.52 | 0.01 | 0.52 | +115.4 | Mikodoru, hyena, lilpop, ruki, stag |
@@ -50,8 +50,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | puggin4seb | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -211.6 | ChickenKing2, Mikodoru, hyena, lilpop, stag |
 | 2026-07-29 | MINDTRIP | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -192.5 | Mikodoru, hyena, lilpop, ruki, stag |
 | 2026-07-24 | ThirdSite | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.05 | 0.28 | +349.0 | Mikodoru, hyena, lilpop, ruki, stag |
-| 2026-07-22 | Distinguished Ducks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -304.6 | Mikodoru, hyena, lilpop, ruki, stag |
-| 2026-07-17 | Specter Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +89.3 | Mikodoru, breb-, hyena, lilpop, ruki |
-| 2026-07-15 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -202.0 | ChickenKing2, Mikodoru, hyena, lilpop, ruki |
+| 2026-07-22 | Distinguished Ducks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -304.7 | Mikodoru, hyena, lilpop, ruki, stag |
+| 2026-07-17 | Specter Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +89.4 | Mikodoru, breb-, hyena, lilpop, ruki |
+| 2026-07-15 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -202.1 | ChickenKing2, Mikodoru, hyena, lilpop, ruki |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

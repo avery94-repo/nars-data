@@ -3,15 +3,15 @@ Team Name: Kevin James Fan Club
 Roster: GORMANGO, ADIL-, CH3A9, zequate, SpartanShock
 NARS Rank: 252 of 494
 
-Final Rating: 1398.0
-Seeded Start: 1339.5
+Final Rating: 1397.8
+Seeded Start: 1339.3
 H2H Adjustment: +58.5
 
-Final Rating (1398.0) = Seeded Start (1339.5) + H2H Adjustment (+58.5)
+Final Rating (1397.8) = Seeded Start (1339.3) + H2H Adjustment (+58.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.171 x 1400 = 1339.5
+                = 1100 + 0.171 x 1400 = 1339.3
 
 seed_factor 0.171 = 0.25 x Tier Exposure (0.096) + 0.50 x Quality Wins (0.061) + 0.25 x Opponent Network (0.466)
 

@@ -3,15 +3,15 @@ Team Name: The Jits
 Roster: TheLootGod, JoshyD_, Sconez, notblu33, ScrappyScrew
 NARS Rank: 296 of 494
 
-Final Rating: 1318.0
-Seeded Start: 1179.3
+Final Rating: 1317.9
+Seeded Start: 1179.2
 H2H Adjustment: +138.7
 
-Final Rating (1318.0) = Seeded Start (1179.3) + H2H Adjustment (+138.7)
+Final Rating (1317.9) = Seeded Start (1179.2) + H2H Adjustment (+138.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.057 x 1400 = 1179.3
+                = 1100 + 0.057 x 1400 = 1179.2
 
 seed_factor 0.057 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.006) + 0.25 x Opponent Network (0.145)
 

@@ -3,17 +3,17 @@ Team Name: Shaboing Boing Bandits
 Roster: h0NEYz, TOY-, brinbran, You-A-QT, pr-
 NARS Rank: 284 of 494
 
-Final Rating: 1342.2
-Seeded Start: 1340.2
+Final Rating: 1342.0
+Seeded Start: 1340.0
 H2H Adjustment: +2.0
 
-Final Rating (1342.2) = Seeded Start (1340.2) + H2H Adjustment (+2.0)
+Final Rating (1342.0) = Seeded Start (1340.0) + H2H Adjustment (+2.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.172 x 1400 = 1340.2
+                = 1100 + 0.171 x 1400 = 1340.0
 
-seed_factor 0.172 = 0.25 x Tier Exposure (0.100) + 0.50 x Quality Wins (0.069) + 0.25 x Opponent Network (0.448)
+seed_factor 0.171 = 0.25 x Tier Exposure (0.099) + 0.50 x Quality Wins (0.069) + 0.25 x Opponent Network (0.448)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | Crimson Vortex | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -19.1 | Donut, TOY-, You-A-QT, brinbran, h0NEYz |
 | 2026-10-16 | Lynnsanity | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.81 | 1.06 | 1.00 | 0.86 | 0.00 | 0.00 | -180.2 | Donut, bird____, brinbran, h0NEYz, pr- |
 | 2026-10-09 | TheMotherLovers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -43.0 | You-A-QT, bird____, brinbran, h0NEYz, pr- |
-| 2026-10-07 | DeathMark E-Sports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.08 | 0.80 | +111.6 | Donut, You-A-QT, brinbran, h0NEYz, pr- |
+| 2026-10-07 | DeathMark E-Sports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.07 | 0.80 | +111.6 | Donut, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-09-08 | DESPAIR | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -65.1 | TOY-, brinbran, h0NEYz, pr-, thraz |
 | 2026-09-06 | Aers Money Crew | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.06 | 0.60 | +74.8 | NOTNICK-, TOY-, You-A-QT, brinbran, pr- |
 | 2026-09-04 | Viral Pro | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.00 | 0.00 | -0.4 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
@@ -49,7 +49,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-29 | F1lthy Puggers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.02 | 0.31 | +172.6 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-07-24 | YHTR | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.05 | 0.27 | +226.5 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 | 2026-07-22 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -226.0 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
-| 2026-07-17 | Diamond Mental | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.01 | 0.22 | +39.8 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
-| 2026-07-15 | Evil Space Wizards | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.21 | +141.5 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
+| 2026-07-17 | Diamond Mental | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.01 | 0.22 | +39.7 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
+| 2026-07-15 | Evil Space Wizards | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.00 | 0.21 | +141.6 | TOY-, You-A-QT, brinbran, h0NEYz, pr- |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

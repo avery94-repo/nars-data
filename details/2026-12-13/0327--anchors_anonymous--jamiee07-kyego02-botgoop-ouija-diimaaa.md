@@ -3,17 +3,17 @@ Team Name: Anchors Anonymous
 Roster: Jamiee07, KyeGo02, BotGoop, Ouija, diimaaa
 NARS Rank: 327 of 494
 
-Final Rating: 1247.0
+Final Rating: 1246.8
 Seeded Start: 1188.8
-H2H Adjustment: +58.2
+H2H Adjustment: +58.0
 
-Final Rating (1247.0) = Seeded Start (1188.8) + H2H Adjustment (+58.2)
+Final Rating (1246.8) = Seeded Start (1188.8) + H2H Adjustment (+58.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.063 x 1400 = 1188.8
 
-seed_factor 0.063 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.010) + 0.25 x Opponent Network (0.186)
+seed_factor 0.063 = 0.25 x Tier Exposure (0.046) + 0.50 x Quality Wins (0.010) + 0.25 x Opponent Network (0.186)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-07 | Midwest Farmers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -265.8 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
 | 2026-08-05 | VeryBigDoogoos | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.01 | 0.33 | +14.8 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |
 | 2026-07-31 | Big Fish | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.03 | 0.30 | +107.7 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
-| 2026-07-29 | Team Auspex | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.01 | 0.28 | +256.2 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
+| 2026-07-29 | Team Auspex | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.01 | 0.28 | +256.3 | Jamiee07, KyeGo02, M4NUP, Ouija, Steezy_ |
 | 2026-07-24 | D1NK Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -173.9 | Jamiee07, KyeGo02, Steezy_, TsportyA, hierro |
 | 2026-07-22 | Costco Family | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +285.7 | Jamiee07, KyeGo02, M4NUP, Steezy_, hierro |
 | 2026-07-17 | Big Kahuna Gaming | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.20 | +93.5 | Jamiee07, KyeGo02, M4NUP, Ouija, hierro |

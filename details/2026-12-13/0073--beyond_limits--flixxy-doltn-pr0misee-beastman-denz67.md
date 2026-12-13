@@ -3,17 +3,17 @@ Team Name: Beyond Limits
 Roster: flixxy, doltn, Pr0misee, Beastman, denz67
 NARS Rank: 73 of 494
 
-Final Rating: 1771.7
-Seeded Start: 1845.7
-H2H Adjustment: -74.0
+Final Rating: 1771.4
+Seeded Start: 1843.9
+H2H Adjustment: -72.5
 
-Final Rating (1771.7) = Seeded Start (1845.7) + H2H Adjustment (-74.0)
+Final Rating (1771.4) = Seeded Start (1843.9) + H2H Adjustment (-72.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.533 x 1400 = 1845.7
+                = 1100 + 0.531 x 1400 = 1843.9
 
-seed_factor 0.533 = 0.25 x Tier Exposure (0.524) + 0.50 x Quality Wins (0.396) + 0.25 x Opponent Network (0.815)
+seed_factor 0.531 = 0.25 x Tier Exposure (0.523) + 0.50 x Quality Wins (0.394) + 0.25 x Opponent Network (0.815)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -36,15 +36,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | NZ Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.47 | 1.00 | 1.24 | 0.11 | 1.24 | +152.9 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-10-20 | Celestial Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.47 | 1.00 | 1.23 | 0.00 | 0.00 | -228.7 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-10-20 | counterstrike Team | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.47 | 1.00 | 1.23 | 0.24 | 1.23 | +84.3 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-10-14 | Viral Pro | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.47 | 1.00 | 1.17 | 0.00 | 0.00 | -21.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-10-14 | Viral Pro | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.47 | 1.00 | 1.17 | 0.00 | 0.00 | -20.9 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-20 | my life be like | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.64 | 1.56 | 1.00 | 1.00 | 0.00 | 0.00 | -18.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-17 | North Forge | W | 2-1 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.62 | 1.56 | 1.00 | 0.96 | 0.27 | 0.96 | +92.1 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-15 | Without a Roof | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.60 | 1.56 | 1.00 | 0.94 | 0.00 | 0.00 | -0.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-09-11 | Omen Esports | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.54 | 1.00 | 0.89 | 0.00 | 0.00 | -202.1 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-09-11 | Omen Esports | L | 1-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.58 | 1.54 | 1.00 | 0.89 | 0.00 | 0.00 | -202.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-10 | Olympus | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.57 | 1.37 | 1.00 | 0.78 | 0.00 | 0.00 | -251.1 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-08 | dice | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.56 | 1.37 | 1.00 | 0.76 | 0.08 | 0.76 | +0.9 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-09-07 | FarmVille | L | 1-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.55 | 1.59 | 1.00 | 0.88 | 0.00 | 0.00 | -160.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-09-06 | Tractors | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.55 | 1.37 | 1.00 | 0.75 | 0.15 | 0.75 | +0.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-09-07 | FarmVille | L | 1-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.55 | 1.59 | 1.00 | 0.88 | 0.00 | 0.00 | -160.6 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-09-06 | Tractors | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.54 | 1.37 | 1.00 | 0.75 | 0.15 | 0.75 | +0.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-06 | Without a Roof | W | 2-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.54 | 1.59 | 1.00 | 0.87 | 0.81 | 0.87 | +91.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-06 | FarmVille | L | 1-2 | VRS-tracked 2026-09 | A | vrs | 0.54 | 1.60 | 1.00 | 0.87 | 0.00 | 0.00 | -101.9 | core 3/5 |
 | 2026-09-06 | Iowa Stormboar | L | 0-2 | VRS-tracked 2026-09 | A | vrs | 0.54 | 1.60 | 1.00 | 0.87 | 0.00 | 0.00 | -78.3 | core 3/5 |
@@ -53,30 +53,30 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-04 | DETONATE | L | 0-2 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.53 | 1.54 | 1.00 | 0.82 | 0.00 | 0.00 | -118.1 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-04 | LAG Gaming | L | 0-1 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.53 | 1.59 | 1.00 | 0.85 | 0.00 | 0.00 | -12.1 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-04 | NuTorious | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.53 | 1.60 | 1.00 | 0.85 | 0.78 | 0.00 | +13.0 | core 3/5 |
-| 2026-09-03 | Desi Boyz | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.53 | 1.52 | 1.00 | 0.80 | 0.60 | 0.80 | +81.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-09-03 | Desi Boyz | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.53 | 1.51 | 1.00 | 0.79 | 0.60 | 0.79 | +81.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-03 | Celestial Esports | W | 2-0 | S58 NA Advanced Central - Playoffs | A | faceit-league | 0.52 | 1.54 | 1.00 | 0.81 | 0.29 | 0.81 | +0.4 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-09-03 | LAG Gaming | L |  | VRS-tracked 2026-09 | A | vrs | 0.52 | 1.60 | 1.00 | 0.84 | 0.00 | 0.00 | -5.8 | core 3/5 |
-| 2026-09-02 | Desi Boyz | W | 2-1 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.52 | 1.52 | 1.00 | 0.79 | 0.60 | 0.00 | +90.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-09-02 | counterstrike Team | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.52 | 1.52 | 1.00 | 0.79 | 0.15 | 0.00 | +1.6 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-09-02 | Desi Boyz | W | 2-1 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.52 | 1.51 | 1.00 | 0.78 | 0.59 | 0.00 | +90.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-09-02 | counterstrike Team | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group B | B | faceit-tournament | 0.52 | 1.51 | 1.00 | 0.78 | 0.15 | 0.00 | +1.6 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-08-28 | Holy Squid Empire | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.48 | 1.46 | 1.00 | 0.71 | 0.15 | 0.71 | +48.3 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-27 | Fathom Gaming | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.65 | 0.24 | 0.00 | +59.6 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-27 | Fathom Gaming | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.64 | 0.24 | 0.00 | +59.6 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-08-26 | Brahmas | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.47 | 1.46 | 1.00 | 0.69 | 0.14 | 0.69 | +1.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-25 | Xiaoma Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.46 | 1.00 | 0.68 | 0.09 | 0.68 | +111.4 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-24 | Swole Patrol | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.35 | 1.00 | 0.62 | 0.15 | 0.62 | +27.2 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-25 | Xiaoma Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.46 | 1.46 | 1.00 | 0.68 | 0.09 | 0.68 | +111.3 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-24 | Swole Patrol | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.35 | 1.00 | 0.62 | 0.15 | 0.62 | +27.3 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-08-24 | Shimmer | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.46 | 1.35 | 1.00 | 0.62 | 0.13 | 0.62 | +86.9 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-08-19 | NuTorious | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.46 | 1.00 | 0.62 | 0.00 | 0.00 | -9.2 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-18 | SquadUp | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.35 | 1.00 | 0.57 | 0.07 | 0.57 | +46.7 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-14 | Fathom Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.46 | 1.00 | 0.57 | 0.21 | 0.57 | +41.8 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-18 | SquadUp | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.35 | 1.00 | 0.56 | 0.07 | 0.56 | +46.8 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-14 | Fathom Gaming | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.46 | 1.00 | 0.57 | 0.21 | 0.57 | +41.7 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-08-13 | Knox Esports | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.35 | 1.00 | 0.52 | 0.03 | 0.52 | +1.8 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-08-13 | Firstwave | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.35 | 1.00 | 0.52 | 0.00 | 0.00 | -335.7 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-11 | FlyQuest RED | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.37 | 1.46 | 1.00 | 0.54 | 0.27 | 0.54 | +135.7 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-08-05 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.46 | 1.00 | 0.48 | 0.06 | 0.48 | +76.9 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-07-31 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.46 | 1.00 | 0.43 | 0.00 | 0.00 | -422.7 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-07-29 | Villainous | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.42 | 0.42 | +247.2 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-07-24 | Chicken Coop | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.46 | 1.00 | 0.37 | 0.28 | 0.37 | +349.2 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-11 | FlyQuest RED | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.37 | 1.46 | 1.00 | 0.54 | 0.27 | 0.54 | +135.6 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-08-05 | Demolition | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.46 | 1.00 | 0.48 | 0.06 | 0.48 | +76.8 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-07-31 | Celestial Esports | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.46 | 1.00 | 0.44 | 0.00 | 0.00 | -422.8 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-07-29 | Villainous | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.46 | 1.00 | 0.42 | 0.42 | 0.42 | +247.0 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-07-24 | Chicken Coop | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.46 | 1.00 | 0.37 | 0.28 | 0.37 | +349.3 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-07-22 | Team Hyper | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.46 | 1.00 | 0.35 | 0.03 | 0.35 | +0.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-07-17 | Overtake Sector | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.46 | 1.00 | 0.30 | 0.00 | 0.00 | -95.9 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
+| 2026-07-17 | Overtake Sector | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.46 | 1.00 | 0.30 | 0.00 | 0.00 | -94.8 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
 | 2026-07-15 | regain | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.46 | 1.00 | 0.28 | 0.00 | 0.00 | -3.5 | Beastman, DENZPRIME, Pr0misee, doltn, flixxy |
-| 2026-06-29 | Club 333 | L | 1-2 | VRS-tracked 2026-06 | A | vrs | 0.08 | 1.56 | 1.00 | 0.13 | 0.00 | 0.00 | -49.2 | core 3/5 |
+| 2026-06-29 | Club 333 | L | 1-2 | VRS-tracked 2026-06 | A | vrs | 0.08 | 1.56 | 1.00 | 0.13 | 0.00 | 0.00 | -48.4 | core 3/5 |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

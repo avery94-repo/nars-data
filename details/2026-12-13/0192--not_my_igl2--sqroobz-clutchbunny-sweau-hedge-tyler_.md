@@ -3,15 +3,15 @@ Team Name: Not My IGL2
 Roster: sqroobz, ClutchBunny, Sweau, Hedge, tyler_
 NARS Rank: 192 of 494
 
-Final Rating: 1513.0
-Seeded Start: 1252.6
+Final Rating: 1512.9
+Seeded Start: 1252.5
 H2H Adjustment: +260.4
 
-Final Rating (1513.0) = Seeded Start (1252.6) + H2H Adjustment (+260.4)
+Final Rating (1512.9) = Seeded Start (1252.5) + H2H Adjustment (+260.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.109 x 1400 = 1252.6
+                = 1100 + 0.109 x 1400 = 1252.5
 
 seed_factor 0.109 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.353)
 

@@ -3,17 +3,17 @@ Team Name: VOID ALUNE
 Roster: -lnsane-, Znorux, Don_therian, -Tacho-, sum_ke
 NARS Rank: 72 of 494
 
-Final Rating: 1773.9
-Seeded Start: 1457.8
-H2H Adjustment: +316.1
+Final Rating: 1773.8
+Seeded Start: 1457.4
+H2H Adjustment: +316.4
 
-Final Rating (1773.9) = Seeded Start (1457.8) + H2H Adjustment (+316.1)
+Final Rating (1773.8) = Seeded Start (1457.4) + H2H Adjustment (+316.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.256 x 1400 = 1457.8
+                = 1100 + 0.255 x 1400 = 1457.4
 
-seed_factor 0.256 = 0.25 x Tier Exposure (0.188) + 0.50 x Quality Wins (0.110) + 0.25 x Opponent Network (0.614)
+seed_factor 0.255 = 0.25 x Tier Exposure (0.187) + 0.50 x Quality Wins (0.110) + 0.25 x Opponent Network (0.614)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -48,7 +48,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-08 | DOFUS | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.10 | 1.00 | 0.61 | 0.00 | 0.00 | -99.5 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-09-06 | Crimson Vortex | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.54 | 1.10 | 1.00 | 0.60 | 0.13 | 0.60 | +26.7 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-09-04 | penazoid | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.53 | 1.10 | 1.00 | 0.58 | 0.09 | 0.58 | +0.4 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
-| 2026-08-28 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.09 | 1.00 | 0.53 | 0.05 | 0.53 | +59.6 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
+| 2026-08-28 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.09 | 1.00 | 0.53 | 0.04 | 0.53 | +59.6 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-26 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.19 | 0.51 | +214.9 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-21 | Kinetic | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.09 | 1.00 | 0.48 | 0.07 | 0.48 | +7.7 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-19 | YHTR | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.09 | 1.00 | 0.46 | 0.08 | 0.46 | +92.4 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
@@ -59,11 +59,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-07 | Temple of Swing | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.09 | 1.00 | 0.38 | 0.05 | 0.38 | +9.1 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-08-05 | crescent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.09 | 1.00 | 0.36 | 0.02 | 0.36 | +128.1 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-31 | WhalersOnDaMoon | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.09 | 1.00 | 0.33 | 0.05 | 0.33 | +319.1 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
-| 2026-07-29 | Binky | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.00 | 0.00 | -150.8 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
+| 2026-07-29 | Binky | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.09 | 1.00 | 0.31 | 0.00 | 0.00 | -150.9 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-26 | Appalachian Apes | W | 1-0 | Mayhem ( conseq of the jinn ak giveaway LIVE ON STREAM) | C | faceit-tournament | 0.26 | 1.15 | 1.00 | 0.30 | 0.03 | 0.30 | +257.1 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-24 | gooshedd | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.09 | 1.00 | 0.27 | 0.00 | 0.00 | -237.5 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-22 | penazoid | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.09 | 1.00 | 0.26 | 0.00 | 0.00 | -396.5 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 | 2026-07-17 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.09 | 1.00 | 0.22 | 0.01 | 0.22 | +3.0 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
-| 2026-07-15 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.02 | 0.21 | +148.9 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
+| 2026-07-15 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.09 | 1.00 | 0.21 | 0.02 | 0.21 | +149.0 | -Tacho-, -lnsane-, Don_therian, Znorux, sum_ke |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

@@ -4,14 +4,14 @@ Roster: -pdr, Zorky5k, olek-_-, JgRC0N3, reformedk
 NARS Rank: 135 of 494
 
 Final Rating: 1615.3
-Seeded Start: 1251.3
-H2H Adjustment: +364.0
+Seeded Start: 1251.2
+H2H Adjustment: +364.1 (capped at +-300, raw +364.0)
 
-Final Rating (1615.3) = Seeded Start (1251.3) + H2H Adjustment (+364.0)
+Final Rating (1615.3) = Seeded Start (1251.2) + H2H Adjustment (+364.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.108 x 1400 = 1251.3
+                = 1100 + 0.108 x 1400 = 1251.2
 
 seed_factor 0.108 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.017) + 0.25 x Opponent Network (0.353)
 

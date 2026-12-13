@@ -3,11 +3,11 @@ Team Name: Knight Owls
 Roster: tydy3, vertsie, c0de, S-O-L-A-C-E, OogybeAr
 NARS Rank: 490 of 494
 
-Final Rating: 613.8
+Final Rating: 613.6
 Seeded Start: 1137.7
-H2H Adjustment: -523.9 (capped at +-300, raw -524.0)
+H2H Adjustment: -524.1 (capped at +-300, raw -524.0)
 
-Final Rating (613.8) = Seeded Start (1137.7) + H2H Adjustment (-523.9)
+Final Rating (613.6) = Seeded Start (1137.7) + H2H Adjustment (-524.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -38,7 +38,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Benadryl Abusers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -60.0 | OogybeAr, androsserye, c0de, tydy3, vertsie |
 | 2026-08-26 | ROBO SQUAD | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.03 | 0.47 | +278.0 | OogybeAr, c0de, cohen, tydy3, vertsie |
 | 2026-08-12 | Aetheris | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -1.1 | Jayden, OogybeAr, S-O-L-A-C-E, c0de, tydy3 |
-| 2026-08-05 | de_throne | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -324.9 | Jayden, OogybeAr, c0de, cohen, tydy3 |
+| 2026-08-05 | de_throne | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -325.0 | Jayden, OogybeAr, c0de, cohen, tydy3 |
 | 2026-07-24 | Mach 10 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -169.3 | Jayden, OogybeAr, S-O-L-A-C-E, c0de, tydy3 |
 | 2026-07-22 | Flow Esports | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -15.5 | OogybeAr, S-O-L-A-C-E, c0de, cohen, tydy3 |
 | 2026-07-17 | NOVAIR | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -21.3 | Jayden, OogybeAr, S-O-L-A-C-E, c0de, tydy3 |

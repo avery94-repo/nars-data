@@ -3,15 +3,15 @@ Team Name: PPWesports
 Roster: -NexusW7-, DayfuZera, JrxSa, korelZizIziZ, alonez
 NARS Rank: 347 of 494
 
-Final Rating: 1189.0
-Seeded Start: 1158.3
+Final Rating: 1188.9
+Seeded Start: 1158.2
 H2H Adjustment: +30.7
 
-Final Rating (1189.0) = Seeded Start (1158.3) + H2H Adjustment (+30.7)
+Final Rating (1188.9) = Seeded Start (1158.2) + H2H Adjustment (+30.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.042 x 1400 = 1158.3
+                = 1100 + 0.042 x 1400 = 1158.2
 
 seed_factor 0.042 = 0.25 x Tier Exposure (0.063) + 0.50 x Quality Wins (0.003) + 0.25 x Opponent Network (0.097)
 

@@ -3,11 +3,11 @@ Team Name: Wealth Reduction
 Roster: MikkoDude, fredfuckston, bwom, baporedd, ChiefTiger
 NARS Rank: 364 of 494
 
-Final Rating: 1127.5
+Final Rating: 1127.3
 Seeded Start: 1162.9
-H2H Adjustment: -35.4
+H2H Adjustment: -35.6
 
-Final Rating (1127.5) = Seeded Start (1162.9) + H2H Adjustment (-35.4)
+Final Rating (1127.3) = Seeded Start (1162.9) + H2H Adjustment (-35.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-05 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -122.7 | ChiefTiger, alexpappas, baporedd, bwom, fredfuckston |
 | 2026-07-31 | Kurrupted Mindz | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +153.8 | POOFYz, alexpappas, baporedd, bwom, fredfuckston |
 | 2026-07-29 | Resurgence | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -89.7 | POOFYz, alexpappas, baporedd, bwom, fredfuckston |
-| 2026-07-22 | Podular Robotics | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -300.5 | MikkoDude, POOFYz, baporedd, bwom, fredfuckston |
+| 2026-07-22 | Podular Robotics | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -300.7 | MikkoDude, POOFYz, baporedd, bwom, fredfuckston |
 | 2026-07-17 | juked | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +226.4 | ChiefTiger, MikkoDude, baporedd, bwom, fredfuckston |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

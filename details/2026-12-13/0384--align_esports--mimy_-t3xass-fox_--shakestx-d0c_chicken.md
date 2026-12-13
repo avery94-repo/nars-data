@@ -4,16 +4,16 @@ Roster: mimy_, t3xass, Fox_-, shakestx, D0c_Chicken
 NARS Rank: 384 of 494
 
 Final Rating: 1093.7
-Seeded Start: 1194.4
-H2H Adjustment: -100.7
+Seeded Start: 1194.3
+H2H Adjustment: -100.6
 
-Final Rating (1093.7) = Seeded Start (1194.4) + H2H Adjustment (-100.7)
+Final Rating (1093.7) = Seeded Start (1194.3) + H2H Adjustment (-100.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.067 x 1400 = 1194.4
+                = 1100 + 0.067 x 1400 = 1194.3
 
-seed_factor 0.067 = 0.25 x Tier Exposure (0.072) + 0.50 x Quality Wins (0.009) + 0.25 x Opponent Network (0.180)
+seed_factor 0.067 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.009) + 0.25 x Opponent Network (0.180)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)

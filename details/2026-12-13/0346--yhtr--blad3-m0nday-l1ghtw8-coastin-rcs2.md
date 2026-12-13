@@ -1,19 +1,19 @@
 ### Roster Details
 Team Name: YHTR
 Roster: Blad3, m0NDAY, L1ghtw8, coastin, RCS2
-NARS Rank: 345 of 494
+NARS Rank: 346 of 494
 
-Final Rating: 1190.8
-Seeded Start: 1431.2
-H2H Adjustment: -240.4
+Final Rating: 1190.6
+Seeded Start: 1430.9
+H2H Adjustment: -240.3
 
-Final Rating (1190.8) = Seeded Start (1431.2) + H2H Adjustment (-240.4)
+Final Rating (1190.6) = Seeded Start (1430.9) + H2H Adjustment (-240.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.237 x 1400 = 1431.2
+                = 1100 + 0.236 x 1400 = 1430.9
 
-seed_factor 0.237 = 0.25 x Tier Exposure (0.175) + 0.50 x Quality Wins (0.074) + 0.25 x Opponent Network (0.623)
+seed_factor 0.236 = 0.25 x Tier Exposure (0.175) + 0.50 x Quality Wins (0.074) + 0.25 x Opponent Network (0.623)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -27,13 +27,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-20 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.08 | 1.06 | +28.4 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-11-18 | Saltcrew | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.11 | 1.06 | +47.7 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-11-16 | Sassy Sunshines | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -59.0 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
-| 2026-11-13 | Resurgence | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.11 | 1.06 | +106.7 | Blad3, L1ghtw8, Madbeetle, coastin, m0NDAY |
+| 2026-11-13 | Resurgence | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.10 | 1.06 | +106.7 | Blad3, L1ghtw8, Madbeetle, coastin, m0NDAY |
 | 2026-11-11 | DadDick Esports | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-06 | PASSION | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -92.5 | Blad3, L1ghtw8, RCS2, coastin, shlenny |
 | 2026-11-04 | MakeYouSayLate | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 0.99 | 0.09 | 0.99 | +82.6 | Blad3, L1ghtw8, RCS2, coastin, shlenny |
 | 2026-10-31 | Sutti's Money Crew | L | 0-2 | NSTLGA Texas Open 2026 | B | tosheet | 0.92 | 1.42 | 1.00 | 1.30 | 0.00 | 0.00 | -25.1 | Blad3, L1ghtw8, Madbeetle, RCS2, coastin |
 | 2026-10-31 | COGNITIVE | W | 2-0 | NSTLGA Texas Open 2026 | B | tosheet | 0.91 | 1.42 | 1.00 | 1.30 | 0.29 | 1.30 | +148.9 | Blad3, L1ghtw8, Madbeetle, RCS2, coastin |
-| 2026-10-30 | Sutti's Money Crew | L | 0-2 | NSTLGA Texas Open 2026 | B | tosheet | 0.91 | 1.42 | 1.00 | 1.29 | 0.00 | 0.00 | -142.8 | Blad3, L1ghtw8, Madbeetle, RCS2, coastin |
+| 2026-10-30 | Sutti's Money Crew | L | 0-2 | NSTLGA Texas Open 2026 | B | tosheet | 0.91 | 1.42 | 1.00 | 1.30 | 0.00 | 0.00 | -142.8 | Blad3, L1ghtw8, Madbeetle, RCS2, coastin |
 | 2026-10-29 | dogwater | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.95 | 0.09 | 0.95 | +85.8 | Blad3, L1ghtw8, RCS2, coastin, shlenny |
 | 2026-10-28 | GoonAssOldheads | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.94 | 0.00 | 0.00 | -97.1 | Blad3, L1ghtw8, Madbeetle, RCS2, coastin |
 | 2026-10-21 | Sleepers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -153.0 | Blad3, L1ghtw8, RCS2, coastin, shlenny |
@@ -47,7 +47,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-02 | Exnitas | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.52 | 1.10 | 1.00 | 0.57 | 0.06 | 0.57 | +73.8 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-08-28 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.48 | 1.09 | 1.00 | 0.53 | 0.06 | 0.53 | +6.9 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-08-26 | ALL IN | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.01 | 0.51 | +145.7 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
-| 2026-08-21 | Nomadic Tactics | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.09 | 1.00 | 0.48 | 0.00 | 0.00 | -156.8 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
+| 2026-08-21 | Nomadic Tactics | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.09 | 1.00 | 0.48 | 0.00 | 0.00 | -156.9 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-08-19 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.09 | 1.00 | 0.46 | 0.00 | 0.00 | -91.1 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-08-14 | Yogaball Frags | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.09 | 1.00 | 0.43 | 0.02 | 0.43 | +126.8 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |
 | 2026-08-12 | Entertainment Cheese | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.09 | 1.00 | 0.41 | 0.07 | 0.41 | +248.4 | Blad3, L1ghtw8, RCS2, coastin, m0NDAY |

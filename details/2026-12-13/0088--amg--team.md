@@ -3,15 +3,15 @@ Team Name: AMG
 Roster: (unknown)
 NARS Rank: 88 of 494
 
-Final Rating: 1737.2
-Seeded Start: 1229.1
-H2H Adjustment: +508.1
+Final Rating: 1737.1
+Seeded Start: 1229.0
+H2H Adjustment: +508.1 (capped at +-300, raw +508.0)
 
-Final Rating (1737.2) = Seeded Start (1229.1) + H2H Adjustment (+508.1)
+Final Rating (1737.1) = Seeded Start (1229.0) + H2H Adjustment (+508.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.092 x 1400 = 1229.1
+                = 1100 + 0.092 x 1400 = 1229.0
 
 seed_factor 0.092 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.014) + 0.25 x Opponent Network (0.295)
 

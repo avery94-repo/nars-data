@@ -3,15 +3,15 @@ Team Name: Grandpa Berets
 Roster: MoocHjr, zEtti, cique_, pinekone, bojanglez
 NARS Rank: 289 of 494
 
-Final Rating: 1329.0
-Seeded Start: 1404.0
-H2H Adjustment: -75.0
+Final Rating: 1328.8
+Seeded Start: 1403.7
+H2H Adjustment: -74.9
 
-Final Rating (1329.0) = Seeded Start (1404.0) + H2H Adjustment (-75.0)
+Final Rating (1328.8) = Seeded Start (1403.7) + H2H Adjustment (-74.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.217 x 1400 = 1404.0
+                = 1100 + 0.217 x 1400 = 1403.7
 
 seed_factor 0.217 = 0.25 x Tier Exposure (0.123) + 0.50 x Quality Wins (0.064) + 0.25 x Opponent Network (0.618)
 
@@ -48,9 +48,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-10 | UnitedStatesArmy Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.36 | 1.10 | 1.00 | 0.40 | 0.00 | 0.00 | -0.5 | Sh0ts, cique_, kGAULT, pinekone, zEtti |
 | 2026-08-07 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.01 | 0.38 | +203.5 | MoocHjr, Sh0ts, cique_, pinekone, zEtti |
 | 2026-08-05 | Courage | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -215.0 | MoocHjr, cique_, kGAULT, pinekone, zEtti |
-| 2026-07-29 | Meepins | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -45.4 | bleek, cique_, frank_4, pinekone, zEtti |
+| 2026-07-29 | Meepins | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -45.3 | bleek, cique_, frank_4, pinekone, zEtti |
 | 2026-07-24 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -28.1 | cique_, frank_4, kGAULT, pinekone, zEtti |
-| 2026-07-22 | Braindead | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -267.8 | Sh0ts, cique_, kGAULT, pinekone, zEtti |
-| 2026-07-15 | Bird Lickers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -301.3 | Sh0ts, cique_, kGAULT, pinekone, zEtti |
+| 2026-07-22 | Braindead | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -267.9 | Sh0ts, cique_, kGAULT, pinekone, zEtti |
+| 2026-07-15 | Bird Lickers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -301.2 | Sh0ts, cique_, kGAULT, pinekone, zEtti |
 
 _Snapshot 2026-12-13 | NARS v2 | CC BY-SA 4.0_

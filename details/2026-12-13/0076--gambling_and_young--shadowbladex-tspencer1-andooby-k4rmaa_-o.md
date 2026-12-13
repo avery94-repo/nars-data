@@ -4,14 +4,14 @@ Roster: Shadowbladex, Tspencer1, Andooby, k4rmaa_, ObMmM
 NARS Rank: 76 of 494
 
 Final Rating: 1768.1
-Seeded Start: 1252.4
-H2H Adjustment: +515.7
+Seeded Start: 1252.3
+H2H Adjustment: +515.8 (capped at +-300, raw +515.7)
 
-Final Rating (1768.1) = Seeded Start (1252.4) + H2H Adjustment (+515.7)
+Final Rating (1768.1) = Seeded Start (1252.3) + H2H Adjustment (+515.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.109 x 1400 = 1252.4
+                = 1100 + 0.109 x 1400 = 1252.3
 
 seed_factor 0.109 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.353)
 

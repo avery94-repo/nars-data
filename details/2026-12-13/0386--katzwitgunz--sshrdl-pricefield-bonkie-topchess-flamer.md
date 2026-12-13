@@ -3,15 +3,15 @@ Team Name: katzwitgunz
 Roster: sshrdl, pricefield, bonkie, Topchess, FlameReject
 NARS Rank: 386 of 494
 
-Final Rating: 1092.1
-Seeded Start: 1177.6
+Final Rating: 1092.0
+Seeded Start: 1177.5
 H2H Adjustment: -85.5
 
-Final Rating (1092.1) = Seeded Start (1177.6) + H2H Adjustment (-85.5)
+Final Rating (1092.0) = Seeded Start (1177.5) + H2H Adjustment (-85.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.055 x 1400 = 1177.6
+                = 1100 + 0.055 x 1400 = 1177.5
 
 seed_factor 0.055 = 0.25 x Tier Exposure (0.046) + 0.50 x Quality Wins (0.013) + 0.25 x Opponent Network (0.150)
 
@@ -33,9 +33,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | DeathMark E-Sports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.04 | 0.39 | +34.0 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 | 2026-08-12 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.05 | 0.38 | +23.1 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 | 2026-08-07 | NOVAIR | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.02 | 0.34 | +312.5 | FlameReject, bashington, bonkie, pricefield, sshrdl |
-| 2026-08-05 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -128.9 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
-| 2026-07-31 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.04 | 0.30 | +132.3 | FlameReject, JulianCLR, Topchess, pricefield, sshrdl |
-| 2026-07-29 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +158.6 | FlameReject, JulianCLR, Topchess, bonkie, sshrdl |
+| 2026-08-05 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -129.0 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
+| 2026-07-31 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.04 | 0.30 | +132.4 | FlameReject, JulianCLR, Topchess, pricefield, sshrdl |
+| 2026-07-29 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +158.7 | FlameReject, JulianCLR, Topchess, bonkie, sshrdl |
 | 2026-07-17 | Costco Family | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -10.7 | FlameReject, JulianCLR, bonkie, pricefield, sshrdl |
 | 2026-07-15 | Kevin James Fan Club | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -152.7 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 

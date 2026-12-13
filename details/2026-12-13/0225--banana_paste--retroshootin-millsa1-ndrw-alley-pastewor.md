@@ -4,14 +4,14 @@ Roster: RetroShootin, millsa1, nDrw, alley, PasteWorthy
 NARS Rank: 225 of 494
 
 Final Rating: 1447.0
-Seeded Start: 1250.3
-H2H Adjustment: +196.7
+Seeded Start: 1250.2
+H2H Adjustment: +196.8
 
-Final Rating (1447.0) = Seeded Start (1250.3) + H2H Adjustment (+196.7)
+Final Rating (1447.0) = Seeded Start (1250.2) + H2H Adjustment (+196.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.107 x 1400 = 1250.3
+                = 1100 + 0.107 x 1400 = 1250.2
 
 seed_factor 0.107 = 0.25 x Tier Exposure (0.071) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.322)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-05 | Spot Up | W | 2-1 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +84.6 | PasteWorthy, RetroShootin, deadsy, legltboyy, mournfu1, nDrw |
 | 2026-12-03 | Bad Jawn | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.09 | 1.00 | +93.5 | PasteWorthy, RetroShootin, deadsy, legltboyy, mournfu1, nDrw |
-| 2026-12-01 | AIDS | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +94.1 | PasteWorthy, RetroShootin, legltboyy, mournfu1, nDrw |
+| 2026-12-01 | AIDS | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +94.2 | PasteWorthy, RetroShootin, legltboyy, mournfu1, nDrw |
 | 2026-11-29 | Virginia Tech Maroon | W | 2-1 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +118.8 | PasteWorthy, RetroShootin, legltboyy, mournfu1, sandbagging |
 | 2026-11-25 | Align Esports | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -265.9 | PasteWorthy, RetroShootin, legltboyy, mournfu1, sandbagging |
 | 2026-09-07 | Will of Dih | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.01 | 1.00 | 0.56 | 0.04 | 0.56 | +154.9 | RetroShootin, alley, feevuhr, millsa1, nDrw |
