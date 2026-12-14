@@ -1,5 +1,38 @@
 [
  {
+  "match_id": "hltv:2401275",
+  "date": "2026-12-14",
+  "competition": "CROSSFIRE Season 7",
+  "team_a": "regain",
+  "team_b": "Marsborne",
+  "winner": "b",
+  "score": "2-3",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401284",
+  "date": "2026-12-14",
+  "competition": "ESEA Advanced Season 59 North America",
+  "team_a": "EMPIRE",
+  "team_b": "Overtake Sector",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401283",
+  "date": "2026-12-14",
+  "competition": "ESEA Advanced Season 59 North America",
+  "team_a": "Desi Boyz",
+  "team_b": "LAG Gaming",
+  "winner": "b",
+  "score": "0-1",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401282",
   "date": "2026-12-13",
   "competition": "ESEA Advanced Season 59 North America",
@@ -63,6 +96,83 @@
   "winner": "a",
   "score": "2-0",
   "tier": "A",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-27db0a8c-c556-49aa-8082-08520f0b484b",
+  "date": "2026-12-12",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "LotionDrnkrs23",
+  "team_b": "CGS Esports",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-4bb2f1f6-994f-4fe6-82e4-4108a5a8ec02",
+  "date": "2026-12-12",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "CRN Gaming",
+  "team_b": "Made In America",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-5273761b-e028-47a4-9b85-135ee3828bd7",
+  "date": "2026-12-12",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "La Pat Patrouille",
+  "team_b": "Gambling and Young",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-6daed119-0f79-4444-a2b6-1c187a35d573",
+  "date": "2026-12-12",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "WhalersOnDaMoon",
+  "team_b": "Read You Like a Kindle",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-72c916e6-60a4-4014-8aab-88b6fafcca08",
+  "date": "2026-12-12",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "crazy minecraft hangover",
+  "team_b": "Afterimage",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-a64a48bb-4879-4272-a289-e94436af2dba",
+  "date": "2026-12-12",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "PBP",
+  "team_b": "The ESEA Clout Tokens",
+  "winner": "b",
+  "score": "1-2",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-c33fce57-7236-4094-8011-0bd4dbc1fad5",
+  "date": "2026-12-12",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "keep talking",
+  "team_b": "TQDGAMING",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
   "source": "faceit-league"
  },
  {
