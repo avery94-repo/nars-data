@@ -1,5 +1,71 @@
 [
  {
+  "match_id": "1-40da34f9-0a3d-44a2-b959-aa6bcb98e9fd",
+  "date": "2026-12-14",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "The Milkmen",
+  "team_b": "inevitable Loyalty",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-6ecb02e4-2cb6-4920-b561-95eeaed20878",
+  "date": "2026-12-14",
+  "competition": "S59 NA Advanced Central - Playoffs",
+  "team_a": "Overtake Sector",
+  "team_b": "EMPIRE",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "A",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-8b4ff1ad-0f54-4401-ae79-5cd0499237d6",
+  "date": "2026-12-14",
+  "competition": "S59 NA Main Playoffs A - Playoffs",
+  "team_a": "FLOW STATE",
+  "team_b": "noname",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-987e8db9-19e6-4fca-a297-240427079efc",
+  "date": "2026-12-14",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "Riot Act",
+  "team_b": "keep talking",
+  "winner": "b",
+  "score": "0-3",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-c306cc5b-d051-4894-80f7-23da0a2df9e5",
+  "date": "2026-12-14",
+  "competition": "S59 NA Open9-10 East A - Playoffs",
+  "team_a": "Milk Esports",
+  "team_b": "BOM E NOVO",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-d948ee27-ac51-47a2-9ca1-c2b0a7d29cf1",
+  "date": "2026-12-14",
+  "competition": "S59 NA Open1-8 Central - Playoffs",
+  "team_a": "La Pat Patrouille",
+  "team_b": "CGS Esports",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
   "match_id": "hltv:2401275",
   "date": "2026-12-14",
   "competition": "CROSSFIRE Season 7",
@@ -7,17 +73,6 @@
   "team_b": "Marsborne",
   "winner": "b",
   "score": "2-3",
-  "tier": "B",
-  "source": "hltv"
- },
- {
-  "match_id": "hltv:2401284",
-  "date": "2026-12-14",
-  "competition": "ESEA Advanced Season 59 North America",
-  "team_a": "EMPIRE",
-  "team_b": "Overtake Sector",
-  "winner": "b",
-  "score": "0-2",
   "tier": "B",
   "source": "hltv"
  },
@@ -33,15 +88,70 @@
   "source": "hltv"
  },
  {
-  "match_id": "hltv:2401282",
+  "match_id": "1-0457b65a-cd03-4164-b569-b85fa1898ebb",
   "date": "2026-12-13",
-  "competition": "ESEA Advanced Season 59 North America",
-  "team_a": "Overtake Sector",
-  "team_b": "Olympus",
+  "competition": "S59 NA Advanced Central - Playoffs",
+  "team_a": "LAG Gaming",
+  "team_b": "Hairy Scary Bandits",
   "winner": "a",
   "score": "2-0",
+  "tier": "A",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-0e362652-3e3c-46c0-9a9e-607804a8e4c3",
+  "date": "2026-12-13",
+  "competition": "S59 NA Advanced Central - Playoffs",
+  "team_a": "Olympus",
+  "team_b": "Overtake Sector",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "A",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-6c40cc4b-48f5-4b10-b6ea-c83c2d81acbf",
+  "date": "2026-12-13",
+  "competition": "S59 NA Open9-10 West - Playoffs",
+  "team_a": "inevitable Loyalty",
+  "team_b": "Made In America",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-824eab97-90f3-42f6-93c9-28bbf91a38de",
+  "date": "2026-12-13",
+  "competition": "S59 NA Open9-10 East C - Playoffs",
+  "team_a": "YHUBEPCAM",
+  "team_b": "keep talking",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "C",
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-c96123be-3625-4f88-810f-692050ec0039",
+  "date": "2026-12-13",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "ODIN",
+  "team_b": "The ESEA Clout Tokens",
+  "winner": "b",
+  "score": "1-2",
   "tier": "B",
-  "source": "hltv"
+  "source": "faceit-league"
+ },
+ {
+  "match_id": "1-d690fb63-e2e6-4d99-ab89-1e7498605908",
+  "date": "2026-12-13",
+  "competition": "S59 NA Intermediate Central - Playoffs",
+  "team_a": "KIS",
+  "team_b": "crazy minecraft hangover",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "faceit-league"
  },
  {
   "match_id": "1-4873e1c0-b794-46ae-b24f-8f05a2d10724",
@@ -17174,7 +17284,7 @@
   "match_id": "hltv:2399861",
   "date": "2026-11-02",
   "competition": "IEM Beijing 2026",
-  "team_a": "Aurora",
+  "team_a": "aurora",
   "team_b": "Liquid",
   "winner": "b",
   "score": "0-2",
@@ -20189,7 +20299,7 @@
   "date": "2026-10-27",
   "competition": "PGL Masters Bucharest 2026",
   "team_a": "Liquid",
-  "team_b": "Aurora",
+  "team_b": "aurora",
   "winner": "b",
   "score": "1-2",
   "tier": "A",
@@ -28681,7 +28791,7 @@
   "date": "2026-09-18",
   "competition": "VRS-tracked 2026-09",
   "team_a": "NRG",
-  "team_b": "Aurora",
+  "team_b": "aurora",
   "winner": "b",
   "score": "0-2",
   "tier": "A",
@@ -40044,7 +40154,7 @@
   "date": "2026-08-30",
   "competition": "VRS-tracked 2026-08",
   "team_a": "M80",
-  "team_b": "Aurora",
+  "team_b": "aurora",
   "winner": "b",
   "score": "0-2",
   "tier": "A",
@@ -43476,7 +43586,7 @@
   "date": "2026-08-26",
   "competition": "VRS-tracked 2026-08",
   "team_a": "M80",
-  "team_b": "NATUS VINCERE",
+  "team_b": "natus vincere",
   "winner": "a",
   "score": "",
   "tier": "A",
@@ -49482,7 +49592,7 @@
   "date": "2026-08-13",
   "competition": "VRS-tracked 2026-08",
   "team_a": "M80",
-  "team_b": "Aurora",
+  "team_b": "aurora",
   "winner": "b",
   "score": "0-2",
   "tier": "A",
@@ -63118,6 +63228,17 @@
   "source": "vrs"
  },
  {
+  "match_id": "lp:blast-open-2026-porto-north-america:a35fc053d0",
+  "date": "2026-07-11",
+  "competition": "BLAST Open Porto 2026: North American Qualifier",
+  "team_a": "regain",
+  "team_b": "Voca",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "liquipedia"
+ },
+ {
   "match_id": "vrs-2026-10-05-m80-2026-07-10-lag-W",
   "date": "2026-07-10",
   "competition": "VRS-tracked 2026-07",
@@ -63367,50 +63488,6 @@
   "team_b": "Club 333",
   "winner": "b",
   "score": "0-2",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-chicken coop-2026-06-19-dice-W",
-  "date": "2026-06-19",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Chicken Coop",
-  "team_b": "dice",
-  "winner": "a",
-  "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-club 333-2026-06-19-playing for fun-W",
-  "date": "2026-06-19",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Club 333",
-  "team_b": "Playing for fun",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-detonate-2026-06-19-villainous-L",
-  "date": "2026-06-19",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "DETONATE",
-  "team_b": "Villainous",
-  "winner": "b",
-  "score": "0-2",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-overtake sector-2026-06-19-brahmas-W",
-  "date": "2026-06-19",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Overtake Sector",
-  "team_b": "Brahmas",
-  "winner": "a",
-  "score": "2-0",
   "tier": "A",
   "source": "vrs"
  }
