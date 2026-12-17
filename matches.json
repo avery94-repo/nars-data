@@ -1,5 +1,38 @@
 [
  {
+  "match_id": "hltv:2401387",
+  "date": "2026-12-17",
+  "competition": "NSTLGA Black Pearl Cup 2026",
+  "team_a": "Marsborne",
+  "team_b": "Iowa Stormboar",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401335",
+  "date": "2026-12-17",
+  "competition": "ESL Challenger League Season 52 North America Finals",
+  "team_a": "Voca",
+  "team_b": "Chicken Coop",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401386",
+  "date": "2026-12-17",
+  "competition": "NSTLGA Black Pearl Cup 2026",
+  "team_a": "Without a Roof",
+  "team_b": "DETONATE",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "1-40da34f9-0a3d-44a2-b959-aa6bcb98e9fd",
   "date": "2026-12-14",
   "competition": "S59 NA Open9-10 West - Playoffs",
@@ -63466,28 +63499,6 @@
   "team_b": "Club 333",
   "winner": "a",
   "score": "2-0",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-overtake sector-2026-06-20-chicken coop-L",
-  "date": "2026-06-20",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Overtake Sector",
-  "team_b": "Chicken Coop",
-  "winner": "b",
-  "score": "1-2",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-villainous-2026-06-20-club 333-L",
-  "date": "2026-06-20",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Villainous",
-  "team_b": "Club 333",
-  "winner": "b",
-  "score": "0-2",
   "tier": "A",
   "source": "vrs"
  }
