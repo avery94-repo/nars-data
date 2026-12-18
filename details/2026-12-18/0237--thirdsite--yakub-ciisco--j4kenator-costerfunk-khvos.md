@@ -1,0 +1,52 @@
+### Roster Details
+Team Name: ThirdSite
+Roster: Yakub, ciisco-, J4kenator, Costerfunk, khvostov
+NARS Rank: 237 of 495
+
+Final Rating: 1431.4
+Seeded Start: 1306.1
+H2H Adjustment: +125.3
+
+Final Rating (1431.4) = Seeded Start (1306.1) + H2H Adjustment (+125.3)
+
+#### Seeded Start
+Starting rating = 1100 + seed_factor x 1400
+                = 1100 + 0.147 x 1400 = 1306.1
+
+seed_factor 0.147 = 0.25 x Tier Exposure (0.177) + 0.50 x Quality Wins (0.055) + 0.25 x Opponent Network (0.302)
+
+- Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
+- Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
+- Opponent Network: distinct opponents beaten, age x event weighted
+
+#### Matches (24 qualifying)
+Per-match values are raw inputs before best-10 filtering and normalization. H2H +/- is the Glicko-2 rating change from that match (age-weighted only).
+
+| Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
+| :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
+| 2026-09-26 | F5 Esports | W | W/O | SOFLO SLAM 3 | C | faceit-tournament | 0.65 | 1.35 | 1.00 | 0.87 | 0.22 | 0.87 | +153.5 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-09-08 | unreal nightmare | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.52 | 1.35 | 1.00 | 0.71 | 0.00 | 0.00 | -5.2 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-09-06 | Dude Picks | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.51 | 1.16 | 1.00 | 0.59 | 0.00 | 0.00 | -111.0 | Costerfunk, J4kenator, Yakub, budflyy_, khvostov |
+| 2026-09-03 | Without a Roof | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.49 | 1.35 | 1.00 | 0.66 | 0.00 | 0.00 | -0.0 | Costerfunk, J4kenator, Yakub, budflyy_, khvostov |
+| 2026-09-02 | Team Amplus | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.16 | 1.00 | 0.56 | 0.00 | 0.00 | -126.2 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-09-01 | Holly Molly | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.65 | 0.00 | 0.00 | -99.8 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-28 | SquadUp | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.45 | 1.10 | 1.00 | 0.50 | 0.06 | 0.50 | +166.5 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-27 | Olympus | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.44 | 1.34 | 1.00 | 0.59 | 0.00 | 0.00 | -0.3 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-27 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.49 | 0.00 | 0.00 | -23.6 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-26 | GeneticDiff | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -156.0 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-26 | Axial | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.44 | 1.34 | 1.00 | 0.58 | 0.00 | 0.00 | -174.6 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-25 | Salsas Mazzin Crew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.03 | 0.47 | +8.1 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-23 | F5 Esports | W | W/O | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.34 | 1.00 | 0.56 | 0.14 | 0.00 | +257.3 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-20 | Epochal Esports | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.40 | 1.34 | 1.00 | 0.53 | 0.07 | 0.53 | +57.3 | Costerfunk, J4kenator, Yakub, budflyy_, khvostov |
+| 2026-08-19 | Texas Orange | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.05 | 0.43 | +103.2 | Costerfunk, J4kenator, Yakub, budflyy_, khvostov |
+| 2026-08-15 | NuTorious | L | 1-2 | True North X CounterStrat Summer Clash Series | C | faceit-tournament | 0.37 | 1.31 | 1.00 | 0.48 | 0.00 | 0.00 | -1.2 | Costerfunk, J4kenator, budflyy_, ciisco-, khvostov |
+| 2026-08-13 | Elusive | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.35 | 1.34 | 1.00 | 0.47 | 0.00 | 0.00 | -8.7 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-13 | Entertainment Cheese | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.35 | 1.34 | 1.00 | 0.47 | 0.08 | 0.47 | +138.2 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-12 | in for Blood | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.02 | 0.38 | +86.5 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-08-10 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.07 | 0.36 | +217.4 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+| 2026-07-31 | Solace | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.26 | 1.10 | 1.00 | 0.29 | 0.00 | 0.00 | -299.8 | Costerfunk, J4kenator, Yakub, budflyy_, ciisco-, khvostov |
+| 2026-07-29 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -1.3 | J4kenator, Yakub, budflyy_, ciisco-, khvostov |
+| 2026-07-24 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.22 | 1.10 | 1.00 | 0.24 | 0.00 | 0.00 | -378.0 | J4kenator, Yakub, budflyy_, ciisco-, khvostov |
+| 2026-07-17 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.17 | 1.10 | 1.00 | 0.19 | 0.05 | 0.19 | +323.0 | Costerfunk, J4kenator, Yakub, ciisco-, khvostov |
+
+_Snapshot 2026-12-18 | NARS v2 | CC BY-SA 4.0_

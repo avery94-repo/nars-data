@@ -1,0 +1,44 @@
+### Roster Details
+Team Name: UnitedStatesArmy Esports
+Roster: 1KJS, PWNDe, _-LOGIC-_, -Pandaa, f2405
+NARS Rank: 262 of 495
+
+Final Rating: 1385.5
+Seeded Start: 1190.9
+H2H Adjustment: +194.6
+
+Final Rating (1385.5) = Seeded Start (1190.9) + H2H Adjustment (+194.6)
+
+#### Seeded Start
+Starting rating = 1100 + seed_factor x 1400
+                = 1100 + 0.065 x 1400 = 1190.9
+
+seed_factor 0.065 = 0.25 x Tier Exposure (0.053) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.168)
+
+- Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
+- Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
+- Opponent Network: distinct opponents beaten, age x event weighted
+
+#### Matches (16 qualifying)
+Per-match values are raw inputs before best-10 filtering and normalization. H2H +/- is the Glicko-2 rating change from that match (age-weighted only).
+
+| Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
+| :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
+| 2026-09-12 | absolute cinema | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.55 | 1.16 | 1.00 | 0.64 | 0.00 | 0.00 | -77.3 | -Pandaa, PWNDe, _-LOGIC-_, f2405, nova-A- |
+| 2026-09-08 | Meepins | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.16 | 1.00 | 0.61 | 0.03 | 0.00 | +97.0 | -Pandaa, 1KJS, PWNDe, f2405, nova-A- |
+| 2026-09-02 | PASSION | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.16 | 1.00 | 0.56 | 0.00 | 0.00 | -171.8 | -Pandaa, 1KJS, PWNDe, f2405, nova-A- |
+| 2026-08-27 | Team Amplus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.49 | 0.09 | 0.49 | +132.3 | -Pandaa, 1KJS, PWNDe, f2405, nova-A- |
+| 2026-08-21 | my life be like | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.40 | 1.10 | 1.00 | 0.44 | 0.00 | 0.00 | -2.3 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-19 | Podular Robotics | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -28.0 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-19 | butt | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -162.7 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, nova-A- |
+| 2026-08-12 | Les Ptis Jus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.02 | 0.38 | +101.3 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-10 | Grandpa Berets | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.05 | 0.36 | +0.5 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-07 | Meepins | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.31 | 1.10 | 1.00 | 0.34 | 0.02 | 0.34 | +42.7 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-08-05 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.04 | 0.33 | +109.9 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-29 | Hack-A-Shaq | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +243.1 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-24 | Full White | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.22 | 1.10 | 1.00 | 0.24 | 0.00 | 0.00 | -32.8 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-22 | Wolves | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -141.3 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-17 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.17 | 1.10 | 1.00 | 0.19 | 0.00 | 0.00 | -217.9 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+| 2026-07-15 | Sleepers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.02 | 0.17 | +302.0 | 1KJS, PWNDe, _-LOGIC-_, ampEd--, f2405 |
+
+_Snapshot 2026-12-18 | NARS v2 | CC BY-SA 4.0_

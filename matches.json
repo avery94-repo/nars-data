@@ -1,5 +1,27 @@
 [
  {
+  "match_id": "hltv:2401336",
+  "date": "2026-12-18",
+  "competition": "ESL Challenger League Season 52 North America Finals",
+  "team_a": "Marsborne",
+  "team_b": "LAG Gaming",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
+  "match_id": "hltv:2401389",
+  "date": "2026-12-18",
+  "competition": "NSTLGA Black Pearl Cup 2026",
+  "team_a": "DETONATE",
+  "team_b": "Iowa Stormboar",
+  "winner": "b",
+  "score": "0-2",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401387",
   "date": "2026-12-17",
   "competition": "NSTLGA Black Pearl Cup 2026",
@@ -63488,17 +63510,6 @@
   "team_b": "ATRIX",
   "winner": "a",
   "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-chicken coop-2026-06-21-club 333-W",
-  "date": "2026-06-21",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Chicken Coop",
-  "team_b": "Club 333",
-  "winner": "a",
-  "score": "2-0",
   "tier": "A",
   "source": "vrs"
  }

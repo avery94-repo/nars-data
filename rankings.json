@@ -4,7 +4,7 @@
   "team": "Liquid",
   "team_id": "pro:liquid",
   "rating": 2971.6,
-  "rd": 147.0,
+  "rd": 147.1,
   "matches": 46,
   "wins": 28,
   "seed_factor": 0.818
@@ -13,7 +13,7 @@
   "rank": 2,
   "team": "M80",
   "team_id": "pro:m80",
-  "rating": 2814.3,
+  "rating": 2814.5,
   "rd": 169.3,
   "matches": 34,
   "wins": 18,
@@ -23,7 +23,7 @@
   "rank": 3,
   "team": "Voca",
   "team_id": "pro:voca",
-  "rating": 2651.6,
+  "rating": 2653.1,
   "rd": 187.7,
   "matches": 40,
   "wins": 29,
@@ -33,138 +33,138 @@
   "rank": 4,
   "team": "Wildcard",
   "team_id": "pro:wildcard",
-  "rating": 2636.7,
-  "rd": 152.4,
+  "rating": 2636.1,
+  "rd": 152.5,
   "matches": 34,
   "wins": 16,
   "seed_factor": 0.745
  },
  {
   "rank": 5,
-  "team": "Marsborne",
-  "team_id": "8121d96b-2094-4bf7-970d-22765b8b4779",
-  "rating": 2619.5,
-  "rd": 234.0,
+  "team": "Lifes A Game",
+  "team_id": "053839e3-d2ff-40a1-998b-cd6c5c1e9083",
+  "rating": 2601.2,
+  "rd": 209.2,
   "matches": 96,
-  "wins": 77,
-  "seed_factor": 1.0
+  "wins": 73,
+  "seed_factor": 0.999
  },
  {
   "rank": 6,
   "team": "SportsBetExpert",
   "team_id": "1c6fdb1b-5d10-4c66-8d59-be8d6b70d781",
-  "rating": 2593.4,
-  "rd": 209.5,
+  "rating": 2594.3,
+  "rd": 210.6,
   "matches": 65,
   "wins": 52,
-  "seed_factor": 0.73
+  "seed_factor": 0.728
  },
  {
   "rank": 7,
   "team": "NRG",
   "team_id": "pro:nrg",
-  "rating": 2520.8,
-  "rd": 160.5,
+  "rating": 2518.4,
+  "rd": 161.0,
   "matches": 30,
   "wins": 19,
-  "seed_factor": 0.594
+  "seed_factor": 0.592
  },
  {
   "rank": 8,
-  "team": "Lifes A Game",
-  "team_id": "053839e3-d2ff-40a1-998b-cd6c5c1e9083",
-  "rating": 2463.6,
-  "rd": 164.1,
-  "matches": 95,
-  "wins": 72,
-  "seed_factor": 0.982
+  "team": "Marsborne",
+  "team_id": "8121d96b-2094-4bf7-970d-22765b8b4779",
+  "rating": 2473.8,
+  "rd": 205.4,
+  "matches": 97,
+  "wins": 77,
+  "seed_factor": 1.0
  },
  {
   "rank": 9,
   "team": "Without a Roof",
   "team_id": "e59c9c49-907d-43db-a6b9-ed0ee7bb21e6",
-  "rating": 2380.6,
-  "rd": 173.0,
+  "rating": 2382.6,
+  "rd": 173.1,
   "matches": 68,
   "wins": 48,
-  "seed_factor": 0.859
+  "seed_factor": 0.86
  },
  {
   "rank": 10,
   "team": "Overtake Sector",
   "team_id": "7bd0482d-c2e4-4347-bb66-d3b958754486",
-  "rating": 2367.9,
-  "rd": 143.1,
-  "matches": 87,
+  "rating": 2370.5,
+  "rd": 143.3,
+  "matches": 86,
   "wins": 61,
-  "seed_factor": 0.916
+  "seed_factor": 0.917
  },
  {
   "rank": 11,
   "team": "Swole Patrol",
   "team_id": "c2ee5f3e-09a6-4466-8876-a5a9533255e0",
-  "rating": 2335.5,
-  "rd": 127.4,
+  "rating": 2338.8,
+  "rd": 127.7,
   "matches": 33,
   "wins": 29,
-  "seed_factor": 0.421
+  "seed_factor": 0.424
  },
  {
   "rank": 12,
   "team": "DOFUS",
   "team_id": "lp:qcclan",
-  "rating": 2293.6,
-  "rd": 195.5,
+  "rating": 2301.6,
+  "rd": 196.9,
   "matches": 19,
   "wins": 15,
-  "seed_factor": 0.12
+  "seed_factor": 0.119
  },
  {
   "rank": 13,
   "team": "Chicken Coop",
   "team_id": "pro:chicken_coop",
-  "rating": 2289.5,
-  "rd": 186.5,
-  "matches": 52,
-  "wins": 27,
-  "seed_factor": 0.721
+  "rating": 2292.7,
+  "rd": 186.4,
+  "matches": 51,
+  "wins": 26,
+  "seed_factor": 0.726
  },
  {
   "rank": 14,
   "team": "regain",
   "team_id": "3523360c-7235-452a-b9d9-e587e97ba4b5",
-  "rating": 2280.5,
-  "rd": 234.3,
+  "rating": 2281.6,
+  "rd": 234.6,
   "matches": 49,
   "wins": 24,
-  "seed_factor": 0.671
+  "seed_factor": 0.669
  },
  {
   "rank": 15,
   "team": "EMPIRE",
   "team_id": "0baf728d-ddf0-4773-8064-77e96285aabf",
-  "rating": 2242.4,
-  "rd": 141.4,
+  "rating": 2244.8,
+  "rd": 141.6,
   "matches": 63,
   "wins": 39,
-  "seed_factor": 0.823
+  "seed_factor": 0.825
  },
  {
   "rank": 16,
   "team": "FLOW STATE",
   "team_id": "52b90eea-0e55-42f7-a0d2-4567af691934",
-  "rating": 2223.0,
-  "rd": 178.6,
+  "rating": 2227.0,
+  "rd": 179.1,
   "matches": 41,
   "wins": 34,
-  "seed_factor": 0.296
+  "seed_factor": 0.297
  },
  {
   "rank": 17,
   "team": "EXODIA",
   "team_id": "d238f3f5-0fa1-4de0-b75c-f8dd3e9d662d",
-  "rating": 2201.5,
-  "rd": 125.3,
+  "rating": 2204.0,
+  "rd": 125.6,
   "matches": 46,
   "wins": 23,
   "seed_factor": 0.701
@@ -173,39 +173,39 @@
   "rank": 18,
   "team": "Olympus",
   "team_id": "a128039e-1e53-4b66-bc8c-4d7a3c8853be",
-  "rating": 2151.6,
-  "rd": 151.7,
+  "rating": 2154.0,
+  "rd": 152.0,
   "matches": 59,
   "wins": 41,
-  "seed_factor": 0.715
+  "seed_factor": 0.714
  },
  {
   "rank": 19,
   "team": "Kairo",
   "team_id": "ab8d6f20-2f29-4c68-a0c3-638b23d0f4e0",
-  "rating": 2150.5,
-  "rd": 144.1,
+  "rating": 2153.6,
+  "rd": 144.6,
   "matches": 39,
   "wins": 31,
-  "seed_factor": 0.29
+  "seed_factor": 0.292
  },
  {
   "rank": 20,
   "team": "duck crew",
   "team_id": "6b0c4956-249e-41c2-96d7-276bba25f679",
-  "rating": 2142.3,
-  "rd": 268.1,
+  "rating": 2147.1,
+  "rd": 269.8,
   "matches": 8,
   "wins": 7,
-  "seed_factor": 0.042
+  "seed_factor": 0.041
  },
  {
   "rank": 21,
   "team": "Villainous",
   "team_id": "6ac763db-3c3e-412b-b9ff-dda0eac49648",
-  "rating": 2117.3,
+  "rating": 2119.5,
   "rd": 179.2,
-  "matches": 67,
+  "matches": 66,
   "wins": 33,
   "seed_factor": 0.829
  },
@@ -213,148 +213,148 @@
   "rank": 22,
   "team": "Orbit",
   "team_id": "a741797c-889f-4854-a502-351cf4d95d59",
-  "rating": 2116.7,
-  "rd": 227.6,
+  "rating": 2119.3,
+  "rd": 227.8,
   "matches": 23,
   "wins": 14,
-  "seed_factor": 0.319
+  "seed_factor": 0.318
  },
  {
   "rank": 23,
   "team": "North Forge",
   "team_id": "fb61b498-0b5d-482f-ae52-da4af6aa97e4",
-  "rating": 2114.8,
-  "rd": 126.9,
+  "rating": 2117.9,
+  "rd": 127.1,
   "matches": 39,
   "wins": 24,
-  "seed_factor": 0.563
+  "seed_factor": 0.564
  },
  {
   "rank": 24,
   "team": "Hairy Scary Bandits",
   "team_id": "00f479bc-67d4-440d-8169-5fb62ee1d321",
-  "rating": 2108.7,
+  "rating": 2110.8,
   "rd": 169.8,
   "matches": 40,
   "wins": 27,
-  "seed_factor": 0.43
+  "seed_factor": 0.431
  },
  {
   "rank": 25,
   "team": "Desi Boyz",
   "team_id": "acb17a55-f9a7-44e7-ac2f-1da565da409a",
-  "rating": 2105.6,
-  "rd": 125.6,
+  "rating": 2107.1,
+  "rd": 125.9,
   "matches": 60,
   "wins": 36,
-  "seed_factor": 0.681
+  "seed_factor": 0.68
  },
  {
   "rank": 26,
   "team": "Zomblers",
   "team_id": "e605128f-9bcb-4f30-b58c-a8d0af337870",
-  "rating": 2098.5,
-  "rd": 128.9,
+  "rating": 2100.4,
+  "rd": 129.6,
   "matches": 44,
   "wins": 25,
-  "seed_factor": 0.533
+  "seed_factor": 0.53
  },
  {
   "rank": 27,
   "team": "Elusive",
   "team_id": "f325c1ed-13d5-4f8c-b5e2-c53de50193c8",
-  "rating": 2093.7,
-  "rd": 127.1,
+  "rating": 2095.7,
+  "rd": 127.4,
   "matches": 49,
   "wins": 24,
   "seed_factor": 0.675
  },
  {
   "rank": 28,
-  "team": "DETONATE",
-  "team_id": "15275e07-c906-4014-990a-0ed58dbf86d2",
-  "rating": 2089.1,
-  "rd": 172.8,
-  "matches": 75,
-  "wins": 45,
-  "seed_factor": 0.828
+  "team": "FarmVille",
+  "team_id": "d62a3cb4-d998-4461-a8a6-a38189b8da15",
+  "rating": 2053.3,
+  "rd": 121.8,
+  "matches": 68,
+  "wins": 42,
+  "seed_factor": 0.719
  },
  {
   "rank": 29,
-  "team": "FarmVille",
-  "team_id": "d62a3cb4-d998-4461-a8a6-a38189b8da15",
-  "rating": 2051.1,
-  "rd": 121.6,
-  "matches": 68,
-  "wins": 42,
-  "seed_factor": 0.72
- },
- {
-  "rank": 30,
   "team": "feet67",
   "team_id": "c3782764-92da-4a9e-b46b-8af05a0efa37",
-  "rating": 2014.4,
-  "rd": 132.8,
+  "rating": 2019.7,
+  "rd": 133.8,
   "matches": 7,
   "wins": 6,
   "seed_factor": 0.1
  },
  {
-  "rank": 31,
-  "team": "Iowa Stormboar",
-  "team_id": "7c162f95-c40c-425f-94d5-4dff61e3ac62",
-  "rating": 2001.5,
-  "rd": 151.2,
-  "matches": 23,
-  "wins": 10,
-  "seed_factor": 0.488
+  "rank": 30,
+  "team": "DETONATE",
+  "team_id": "15275e07-c906-4014-990a-0ed58dbf86d2",
+  "rating": 2017.4,
+  "rd": 157.3,
+  "matches": 76,
+  "wins": 45,
+  "seed_factor": 0.828
  },
  {
-  "rank": 32,
+  "rank": 31,
   "team": "my life be like",
   "team_id": "lp:my_life_be_like",
-  "rating": 2000.6,
-  "rd": 166.2,
+  "rating": 2002.3,
+  "rd": 166.6,
   "matches": 45,
   "wins": 29,
   "seed_factor": 0.551
  },
  {
+  "rank": 32,
+  "team": "Iowa Stormboar",
+  "team_id": "7c162f95-c40c-425f-94d5-4dff61e3ac62",
+  "rating": 2001.5,
+  "rd": 151.7,
+  "matches": 23,
+  "wins": 10,
+  "seed_factor": 0.486
+ },
+ {
   "rank": 33,
   "team": "OnlyFans",
   "team_id": "4a21e366-941d-4ab3-9af6-116c6f35ce85",
-  "rating": 1965.2,
-  "rd": 192.0,
+  "rating": 1969.7,
+  "rd": 193.5,
   "matches": 19,
   "wins": 13,
-  "seed_factor": 0.133
+  "seed_factor": 0.132
  },
  {
   "rank": 34,
   "team": "Feistein",
   "team_id": "28d146c6-17f4-4d97-863d-6ff3aad5e46a",
-  "rating": 1960.3,
-  "rd": 121.3,
+  "rating": 1962.0,
+  "rd": 121.5,
   "matches": 21,
   "wins": 13,
-  "seed_factor": 0.499
+  "seed_factor": 0.498
  },
  {
   "rank": 35,
   "team": "NuTorious",
   "team_id": "6e30925c-b959-401b-a64b-571bd81da2f7",
-  "rating": 1947.2,
-  "rd": 177.0,
+  "rating": 1948.8,
+  "rd": 177.4,
   "matches": 73,
   "wins": 41,
-  "seed_factor": 0.678
+  "seed_factor": 0.68
  },
  {
   "rank": 36,
   "team": "Bird Squishers",
   "team_id": "149cc46d-e87f-4ded-9dc7-b1571d8a3a97",
-  "rating": 1934.4,
-  "rd": 231.6,
+  "rating": 1939.3,
+  "rd": 233.2,
   "matches": 21,
   "wins": 14,
   "seed_factor": 0.128
@@ -363,48 +363,48 @@
   "rank": 37,
   "team": "barry pickers",
   "team_id": "d4bde47d-a7b2-4aff-a659-9cb177c23388",
-  "rating": 1934.3,
-  "rd": 156.9,
+  "rating": 1936.6,
+  "rd": 157.4,
   "matches": 18,
   "wins": 15,
-  "seed_factor": 0.243
+  "seed_factor": 0.244
  },
  {
   "rank": 38,
   "team": "crazy minecraft hangover",
   "team_id": "7ca0b152-59bb-4c56-9bdf-71296706937a",
-  "rating": 1933.6,
-  "rd": 137.8,
+  "rating": 1936.0,
+  "rd": 138.0,
   "matches": 24,
   "wins": 18,
-  "seed_factor": 0.268
+  "seed_factor": 0.27
  },
  {
   "rank": 39,
-  "team": "La Pat Patrouille",
-  "team_id": "bf901468-c73a-4536-9409-f217da4824e2",
-  "rating": 1926.7,
-  "rd": 154.2,
-  "matches": 8,
-  "wins": 8,
-  "seed_factor": 0.15
- },
- {
-  "rank": 40,
   "team": "bubibabu",
   "team_id": "5ae01ba2-47d0-4eda-a8ef-7c280c58dda7",
-  "rating": 1925.0,
-  "rd": 217.3,
+  "rating": 1930.0,
+  "rd": 218.8,
   "matches": 9,
   "wins": 7,
   "seed_factor": 0.071
  },
  {
+  "rank": 40,
+  "team": "La Pat Patrouille",
+  "team_id": "bf901468-c73a-4536-9409-f217da4824e2",
+  "rating": 1927.8,
+  "rd": 154.3,
+  "matches": 8,
+  "wins": 8,
+  "seed_factor": 0.151
+ },
+ {
   "rank": 41,
   "team": "Veniversum",
   "team_id": "6eb43701-e872-40c4-9169-8d1d6f54f13f",
-  "rating": 1923.5,
-  "rd": 188.8,
+  "rating": 1926.8,
+  "rd": 189.5,
   "matches": 10,
   "wins": 8,
   "seed_factor": 0.145
@@ -413,8 +413,8 @@
   "rank": 42,
   "team": "Diggers",
   "team_id": "aef3a526-ddcf-4fa5-ac37-5d737e2eb159",
-  "rating": 1920.7,
-  "rd": 124.8,
+  "rating": 1922.5,
+  "rd": 125.0,
   "matches": 26,
   "wins": 16,
   "seed_factor": 0.356
@@ -423,8 +423,8 @@
   "rank": 43,
   "team": "New Legends",
   "team_id": "a5819ab2-de3e-4dde-92f5-c0f89a292ac1",
-  "rating": 1904.4,
-  "rd": 163.8,
+  "rating": 1906.5,
+  "rd": 164.1,
   "matches": 46,
   "wins": 24,
   "seed_factor": 0.488
@@ -433,8 +433,8 @@
   "rank": 44,
   "team": "Arnes Wit Attitudes",
   "team_id": "13b810e1-0a9d-46f2-a023-10d0ab5032c7",
-  "rating": 1903.5,
-  "rd": 161.5,
+  "rating": 1905.7,
+  "rd": 162.1,
   "matches": 10,
   "wins": 9,
   "seed_factor": 0.129
@@ -443,8 +443,8 @@
   "rank": 45,
   "team": "Over 30",
   "team_id": "83327956-c278-4646-a15f-399e1d2359ff",
-  "rating": 1901.7,
-  "rd": 206.6,
+  "rating": 1904.8,
+  "rd": 207.5,
   "matches": 6,
   "wins": 5,
   "seed_factor": 0.063
@@ -453,88 +453,88 @@
   "rank": 46,
   "team": "Read You Like a Kindle",
   "team_id": "b31275e7-1e6b-4376-8330-9471fe2421ed",
-  "rating": 1898.5,
-  "rd": 128.0,
+  "rating": 1901.2,
+  "rd": 128.3,
   "matches": 34,
   "wins": 23,
-  "seed_factor": 0.267
+  "seed_factor": 0.268
  },
  {
   "rank": 47,
   "team": "Wanted Goons",
   "team_id": "7af80a64-d762-46c8-8e4c-73cb1a8c2919",
-  "rating": 1898.1,
-  "rd": 197.8,
+  "rating": 1899.5,
+  "rd": 197.9,
   "matches": 60,
   "wins": 29,
-  "seed_factor": 0.731
+  "seed_factor": 0.73
  },
  {
   "rank": 48,
   "team": "keep talking",
   "team_id": "e3d598d0-ba0b-47d0-be8c-82e5434bcf0f",
-  "rating": 1897.9,
-  "rd": 195.8,
+  "rating": 1898.9,
+  "rd": 195.9,
   "matches": 11,
   "wins": 9,
-  "seed_factor": 0.206
+  "seed_factor": 0.207
  },
  {
   "rank": 49,
   "team": "babaG",
   "team_id": "1e8b7495-2e2e-45cd-8937-1a811032d596",
   "rating": 1892.2,
-  "rd": 134.5,
+  "rd": 135.5,
   "matches": 26,
   "wins": 18,
-  "seed_factor": 0.299
+  "seed_factor": 0.297
  },
  {
   "rank": 50,
-  "team": "Brahmas",
-  "team_id": "aa28a2c3-b16c-47a6-a286-3215b8f49732",
-  "rating": 1888.8,
-  "rd": 131.2,
-  "matches": 28,
-  "wins": 16,
-  "seed_factor": 0.381
+  "team": "KIS",
+  "team_id": "aacaf68a-962f-4080-80fd-45541bd11100",
+  "rating": 1890.5,
+  "rd": 138.3,
+  "matches": 21,
+  "wins": 14,
+  "seed_factor": 0.235
  },
  {
   "rank": 51,
-  "team": "KIS",
-  "team_id": "aacaf68a-962f-4080-80fd-45541bd11100",
-  "rating": 1887.6,
-  "rd": 138.1,
-  "matches": 21,
-  "wins": 14,
-  "seed_factor": 0.234
+  "team": "Brahmas",
+  "team_id": "aa28a2c3-b16c-47a6-a286-3215b8f49732",
+  "rating": 1889.9,
+  "rd": 131.4,
+  "matches": 28,
+  "wins": 16,
+  "seed_factor": 0.38
  },
  {
   "rank": 52,
   "team": "The ESEA Clout Tokens",
   "team_id": "02eabf43-2a9d-44fe-be80-2f83fd989250",
-  "rating": 1884.6,
-  "rd": 172.1,
+  "rating": 1886.7,
+  "rd": 172.3,
   "matches": 23,
   "wins": 17,
-  "seed_factor": 0.276
+  "seed_factor": 0.279
  },
  {
   "rank": 53,
   "team": "flat earth",
   "team_id": "b510fcd3-6496-41cc-a0ae-e2aa6f8debea",
-  "rating": 1883.9,
-  "rd": 168.5,
+  "rating": 1885.0,
+  "rd": 169.2,
   "matches": 26,
   "wins": 22,
-  "seed_factor": 0.23
+  "seed_factor": 0.229
  },
  {
   "rank": 54,
   "team": "AURA Esports",
   "team_id": "c7b45641-cc98-4377-88fa-09f3e577e997",
-  "rating": 1875.5,
-  "rd": 151.2,
+  "rating": 1877.0,
+  "rd": 151.7,
   "matches": 59,
   "wins": 34,
   "seed_factor": 0.379
@@ -543,158 +543,158 @@
   "rank": 55,
   "team": "Slimy Boogermen",
   "team_id": "7e55e4fe-6f1a-4002-9e92-b4bef0eb438b",
-  "rating": 1864.0,
-  "rd": 138.0,
+  "rating": 1863.0,
+  "rd": 139.0,
   "matches": 18,
   "wins": 10,
-  "seed_factor": 0.194
+  "seed_factor": 0.192
  },
  {
   "rank": 56,
   "team": "Down To Frag",
   "team_id": "468b5f66-b16f-4e18-8954-c0e60d99061e",
-  "rating": 1854.8,
-  "rd": 148.6,
+  "rating": 1856.7,
+  "rd": 149.0,
   "matches": 30,
   "wins": 19,
-  "seed_factor": 0.274
+  "seed_factor": 0.275
  },
  {
   "rank": 57,
   "team": "The Milkmen",
   "team_id": "51837a35-2c11-4806-ba1d-214b62c2cc78",
-  "rating": 1852.1,
+  "rating": 1853.0,
   "rd": 181.7,
   "matches": 6,
   "wins": 6,
-  "seed_factor": 0.091
+  "seed_factor": 0.092
  },
  {
   "rank": 58,
   "team": "Sound of Arthritis",
   "team_id": "4bf39b37-c10b-4208-a01c-fdee19c61a9d",
-  "rating": 1833.4,
-  "rd": 209.0,
+  "rating": 1833.7,
+  "rd": 210.6,
   "matches": 18,
   "wins": 14,
-  "seed_factor": 0.088
+  "seed_factor": 0.087
  },
  {
   "rank": 59,
   "team": "Celestial Esports",
   "team_id": "8a9c9fce-fcf3-404d-ac3b-42d750f875df",
-  "rating": 1831.7,
-  "rd": 142.3,
+  "rating": 1833.2,
+  "rd": 142.5,
   "matches": 39,
   "wins": 15,
-  "seed_factor": 0.386
+  "seed_factor": 0.385
  },
  {
   "rank": 60,
   "team": "noname",
   "team_id": "98769025-a80f-48e4-b785-b99c8a20851d",
-  "rating": 1826.4,
-  "rd": 178.8,
+  "rating": 1828.8,
+  "rd": 179.4,
   "matches": 36,
   "wins": 23,
-  "seed_factor": 0.257
+  "seed_factor": 0.258
  },
  {
   "rank": 61,
-  "team": "Holly Molly",
-  "team_id": "932eb89c-1db6-4529-9b9d-ff920477081d",
-  "rating": 1825.7,
-  "rd": 136.0,
-  "matches": 37,
-  "wins": 15,
-  "seed_factor": 0.373
- },
- {
-  "rank": 62,
-  "team": "PBP",
-  "team_id": "48ebde8c-dbd8-4d9f-b78c-249d348eb2da",
-  "rating": 1822.4,
-  "rd": 134.5,
-  "matches": 22,
-  "wins": 16,
-  "seed_factor": 0.234
- },
- {
-  "rank": 63,
-  "team": "CLUB 333",
-  "team_id": "2e54c309-0627-46c0-ab1a-77650a2b9a90",
-  "rating": 1822.1,
-  "rd": 160.7,
-  "matches": 55,
-  "wins": 31,
-  "seed_factor": 0.579
- },
- {
-  "rank": 64,
-  "team": "offBalance",
-  "team_id": "acbf7d49-3ec0-4c99-86b4-8c8d6f4d47bc",
-  "rating": 1821.4,
-  "rd": 147.2,
-  "matches": 28,
-  "wins": 19,
-  "seed_factor": 0.234
- },
- {
-  "rank": 65,
   "team": "makeSHIFT",
   "team_id": "baf6ffbe-7839-45d6-976b-e9246536b0b1",
-  "rating": 1820.6,
-  "rd": 178.1,
+  "rating": 1828.6,
+  "rd": 179.2,
   "matches": 15,
   "wins": 9,
   "seed_factor": 0.116
  },
  {
+  "rank": 62,
+  "team": "Holly Molly",
+  "team_id": "932eb89c-1db6-4529-9b9d-ff920477081d",
+  "rating": 1826.8,
+  "rd": 136.2,
+  "matches": 37,
+  "wins": 15,
+  "seed_factor": 0.374
+ },
+ {
+  "rank": 63,
+  "team": "PBP",
+  "team_id": "48ebde8c-dbd8-4d9f-b78c-249d348eb2da",
+  "rating": 1824.2,
+  "rd": 134.7,
+  "matches": 22,
+  "wins": 16,
+  "seed_factor": 0.235
+ },
+ {
+  "rank": 64,
+  "team": "offBalance",
+  "team_id": "acbf7d49-3ec0-4c99-86b4-8c8d6f4d47bc",
+  "rating": 1823.2,
+  "rd": 147.7,
+  "matches": 28,
+  "wins": 19,
+  "seed_factor": 0.235
+ },
+ {
+  "rank": 65,
+  "team": "CLUB 333",
+  "team_id": "2e54c309-0627-46c0-ab1a-77650a2b9a90",
+  "rating": 1822.8,
+  "rd": 161.2,
+  "matches": 54,
+  "wins": 30,
+  "seed_factor": 0.577
+ },
+ {
   "rank": 66,
   "team": "Milk Esports",
   "team_id": "de09b3cb-a891-4501-8e34-5e8d379e42e7",
-  "rating": 1818.6,
+  "rating": 1819.3,
   "rd": 180.8,
   "matches": 5,
   "wins": 5,
-  "seed_factor": 0.091
+  "seed_factor": 0.092
  },
  {
   "rank": 67,
   "team": "WhalersOnDaMoon",
   "team_id": "f742f888-082b-4bc6-9f52-0ab43c90af60",
-  "rating": 1813.5,
-  "rd": 128.8,
+  "rating": 1815.6,
+  "rd": 129.1,
   "matches": 35,
   "wins": 22,
-  "seed_factor": 0.271
+  "seed_factor": 0.272
  },
  {
   "rank": 68,
-  "team": "unreal nightmare",
-  "team_id": "lp:unreal_nightmare",
-  "rating": 1792.6,
-  "rd": 139.0,
-  "matches": 48,
-  "wins": 25,
-  "seed_factor": 0.52
+  "team": "Sedated",
+  "team_id": "a1c98555-07ac-44c2-b051-d231b2e6f8e3",
+  "rating": 1792.7,
+  "rd": 203.8,
+  "matches": 23,
+  "wins": 15,
+  "seed_factor": 0.145
  },
  {
   "rank": 69,
-  "team": "Sedated",
-  "team_id": "a1c98555-07ac-44c2-b051-d231b2e6f8e3",
-  "rating": 1789.9,
-  "rd": 201.8,
-  "matches": 23,
-  "wins": 15,
-  "seed_factor": 0.146
+  "team": "unreal nightmare",
+  "team_id": "lp:unreal_nightmare",
+  "rating": 1792.5,
+  "rd": 139.3,
+  "matches": 48,
+  "wins": 25,
+  "seed_factor": 0.518
  },
  {
   "rank": 70,
   "team": "House Platypus ESC",
   "team_id": "30dd56ee-d645-4cd7-a7ca-e2ce5b7eddd8",
-  "rating": 1788.3,
-  "rd": 158.8,
+  "rating": 1788.7,
+  "rd": 159.3,
   "matches": 18,
   "wins": 10,
   "seed_factor": 0.264
@@ -703,38 +703,38 @@
   "rank": 71,
   "team": "MommySports",
   "team_id": "a5cad615-68a7-4a9c-a611-25647f36f3a0",
-  "rating": 1783.4,
-  "rd": 213.3,
+  "rating": 1788.5,
+  "rd": 214.9,
   "matches": 16,
   "wins": 9,
-  "seed_factor": 0.073
+  "seed_factor": 0.072
  },
  {
   "rank": 72,
   "team": "Kinetic",
   "team_id": "df523561-29d9-40a1-9c3c-6cee69d726a2",
-  "rating": 1782.3,
-  "rd": 141.0,
+  "rating": 1784.6,
+  "rd": 141.5,
   "matches": 29,
   "wins": 16,
-  "seed_factor": 0.245
+  "seed_factor": 0.246
  },
  {
   "rank": 73,
   "team": "teamington",
   "team_id": "dae52217-785a-442e-87f0-5e95512af168",
-  "rating": 1782.0,
-  "rd": 135.5,
+  "rating": 1784.0,
+  "rd": 135.8,
   "matches": 32,
   "wins": 20,
-  "seed_factor": 0.267
+  "seed_factor": 0.268
  },
  {
   "rank": 74,
   "team": "FlyQuest RED",
   "team_id": "4ac11c02-1c6a-4b91-9ad7-2324cd776323",
-  "rating": 1780.8,
-  "rd": 139.1,
+  "rating": 1781.5,
+  "rd": 139.4,
   "matches": 40,
   "wins": 16,
   "seed_factor": 0.454
@@ -743,8 +743,8 @@
   "rank": 75,
   "team": "VOID ALUNE",
   "team_id": "b1afb56d-f8b7-4b0d-a940-d2280659d841",
-  "rating": 1775.5,
-  "rd": 156.5,
+  "rating": 1777.3,
+  "rd": 156.9,
   "matches": 41,
   "wins": 27,
   "seed_factor": 0.253
@@ -753,48 +753,48 @@
   "rank": 76,
   "team": "CGS Esports",
   "team_id": "b2a11085-f45a-4557-aca3-e1c51d4cc28f",
-  "rating": 1771.5,
+  "rating": 1772.0,
   "rd": 154.3,
   "matches": 11,
   "wins": 8,
-  "seed_factor": 0.166
+  "seed_factor": 0.168
  },
  {
   "rank": 77,
-  "team": "Beyond Limits",
-  "team_id": "ad5e40f9-ec10-4e32-b005-9f74705a93c5",
-  "rating": 1766.0,
-  "rd": 150.2,
-  "matches": 54,
-  "wins": 31,
-  "seed_factor": 0.514
- },
- {
-  "rank": 78,
   "team": "Vlandian knights",
   "team_id": "6bc42682-ba40-46d8-ac53-17651d59e53f",
-  "rating": 1765.5,
-  "rd": 155.7,
+  "rating": 1767.4,
+  "rd": 156.0,
   "matches": 26,
   "wins": 17,
   "seed_factor": 0.23
  },
  {
+  "rank": 78,
+  "team": "Beyond Limits",
+  "team_id": "ad5e40f9-ec10-4e32-b005-9f74705a93c5",
+  "rating": 1766.9,
+  "rd": 150.6,
+  "matches": 54,
+  "wins": 31,
+  "seed_factor": 0.512
+ },
+ {
   "rank": 79,
   "team": "Firstwave",
   "team_id": "7614a81f-347b-4946-96d9-fb84ccce4583",
-  "rating": 1761.0,
-  "rd": 163.0,
+  "rating": 1763.1,
+  "rd": 163.5,
   "matches": 33,
   "wins": 19,
-  "seed_factor": 0.261
+  "seed_factor": 0.262
  },
  {
   "rank": 80,
   "team": "Viral Pro",
   "team_id": "cb3818d1-d419-4e5e-a553-9df4aed65ea0",
-  "rating": 1760.2,
-  "rd": 150.4,
+  "rating": 1760.6,
+  "rd": 151.1,
   "matches": 32,
   "wins": 21,
   "seed_factor": 0.28
@@ -803,108 +803,108 @@
   "rank": 81,
   "team": "Team GREAT",
   "team_id": "c44c504d-4102-4b44-82d8-88cb8a9ce97c",
-  "rating": 1754.8,
-  "rd": 198.1,
+  "rating": 1756.6,
+  "rd": 198.9,
   "matches": 11,
   "wins": 8,
   "seed_factor": 0.14
  },
  {
   "rank": 82,
-  "team": "Paradox",
-  "team_id": "809c1ba7-70ba-445d-8e15-bd4f5ebc6525",
-  "rating": 1752.1,
-  "rd": 164.0,
-  "matches": 7,
-  "wins": 6,
-  "seed_factor": 0.137
+  "team": "unction",
+  "team_id": "a1ce259c-c9e1-4dd3-9f68-1bda3b7b0f6a",
+  "rating": 1755.5,
+  "rd": 185.2,
+  "matches": 19,
+  "wins": 9,
+  "seed_factor": 0.098
  },
  {
   "rank": 83,
   "team": "Asoka",
   "team_id": "d34be1b4-bbd1-4076-9e5e-fadcdbc70f51",
-  "rating": 1751.8,
-  "rd": 132.6,
+  "rating": 1753.6,
+  "rd": 132.8,
   "matches": 40,
   "wins": 25,
-  "seed_factor": 0.264
+  "seed_factor": 0.265
  },
  {
   "rank": 84,
-  "team": "unction",
-  "team_id": "a1ce259c-c9e1-4dd3-9f68-1bda3b7b0f6a",
-  "rating": 1750.3,
-  "rd": 183.7,
-  "matches": 19,
-  "wins": 9,
-  "seed_factor": 0.099
- },
- {
-  "rank": 85,
   "team": "TOP SHELF WHIFFERS",
   "team_id": "45e28958-8175-43b8-9176-82a4d49c1027",
-  "rating": 1750.2,
-  "rd": 190.8,
+  "rating": 1753.4,
+  "rd": 192.1,
   "matches": 8,
   "wins": 6,
   "seed_factor": 0.081
  },
  {
+  "rank": 85,
+  "team": "Paradox",
+  "team_id": "809c1ba7-70ba-445d-8e15-bd4f5ebc6525",
+  "rating": 1752.8,
+  "rd": 164.0,
+  "matches": 7,
+  "wins": 6,
+  "seed_factor": 0.138
+ },
+ {
   "rank": 86,
   "team": "Riot Act",
   "team_id": "0f5f87ab-eab3-416f-b57d-175c5c0ab18c",
-  "rating": 1747.3,
-  "rd": 194.2,
+  "rating": 1748.0,
+  "rd": 194.3,
   "matches": 6,
   "wins": 5,
-  "seed_factor": 0.111
+  "seed_factor": 0.112
  },
  {
   "rank": 87,
-  "team": "Pug Palace",
-  "team_id": "97e10221-fc3c-4c3a-9499-d4a01bd69b6b",
-  "rating": 1744.5,
-  "rd": 125.5,
+  "team": "Over Your Head",
+  "team_id": "27774140-ea00-4c62-86d6-a2e0257e9703",
+  "rating": 1745.5,
+  "rd": 242.5,
   "matches": 27,
-  "wins": 11,
-  "seed_factor": 0.226
+  "wins": 17,
+  "seed_factor": 0.152
  },
  {
   "rank": 88,
-  "team": "Over Your Head",
-  "team_id": "27774140-ea00-4c62-86d6-a2e0257e9703",
-  "rating": 1741.7,
-  "rd": 240.9,
+  "team": "Pug Palace",
+  "team_id": "97e10221-fc3c-4c3a-9499-d4a01bd69b6b",
+  "rating": 1745.3,
+  "rd": 125.8,
   "matches": 27,
-  "wins": 17,
-  "seed_factor": 0.153
+  "wins": 11,
+  "seed_factor": 0.225
  },
  {
   "rank": 89,
   "team": "Saviors United",
   "team_id": "bc2163da-b465-4ec7-b25b-a901c268e713",
-  "rating": 1738.6,
-  "rd": 201.1,
+  "rating": 1742.6,
+  "rd": 202.5,
   "matches": 19,
   "wins": 11,
-  "seed_factor": 0.098
+  "seed_factor": 0.097
  },
  {
   "rank": 90,
   "team": "AMG",
   "team_id": "306da830-eb2b-44b0-a473-806a7c2ff3de",
-  "rating": 1737.5,
-  "rd": 238.5,
+  "rating": 1738.5,
+  "rd": 238.7,
   "matches": 5,
   "wins": 4,
-  "seed_factor": 0.093
+  "seed_factor": 0.094
  },
  {
   "rank": 91,
   "team": "Trap Castle",
   "team_id": "c8931627-3d9c-45b0-a2a8-3a2c4a84418e",
-  "rating": 1731.1,
-  "rd": 178.8,
+  "rating": 1732.9,
+  "rd": 179.8,
   "matches": 7,
   "wins": 5,
   "seed_factor": 0.057
@@ -913,8 +913,8 @@
   "rank": 92,
   "team": "Endless Esports",
   "team_id": "f505d78c-61e6-4a0e-b1a4-5d8c0a02244a",
-  "rating": 1719.2,
-  "rd": 144.5,
+  "rating": 1719.7,
+  "rd": 144.7,
   "matches": 23,
   "wins": 10,
   "seed_factor": 0.231
@@ -923,80 +923,80 @@
   "rank": 93,
   "team": "Fathom Gaming",
   "team_id": "8946ac76-f2cf-4688-b2d6-0b7526d9db64",
-  "rating": 1710.1,
-  "rd": 132.3,
+  "rating": 1710.9,
+  "rd": 132.6,
   "matches": 36,
   "wins": 19,
-  "seed_factor": 0.394
+  "seed_factor": 0.393
  },
  {
   "rank": 94,
   "team": "Gambling and Young",
   "team_id": "0af8592d-1b9a-48f0-87bd-c4dc57109c25",
-  "rating": 1707.2,
-  "rd": 166.6,
+  "rating": 1707.9,
+  "rd": 166.7,
   "matches": 6,
   "wins": 5,
-  "seed_factor": 0.11
+  "seed_factor": 0.111
  },
  {
   "rank": 95,
+  "team": "The Burger People",
+  "team_id": "4c608244-0cc0-4c76-bd76-bbbe2b2ca7b5",
+  "rating": 1706.8,
+  "rd": 196.0,
+  "matches": 20,
+  "wins": 12,
+  "seed_factor": 0.116
+ },
+ {
+  "rank": 96,
   "team": "MASTER ONE",
   "team_id": "66814fcd-ae31-4091-b069-3efa89f43ca0",
-  "rating": 1705.0,
-  "rd": 161.2,
+  "rating": 1704.8,
+  "rd": 161.8,
   "matches": 35,
   "wins": 23,
   "seed_factor": 0.33
  },
  {
-  "rank": 96,
-  "team": "The Burger People",
-  "team_id": "4c608244-0cc0-4c76-bd76-bbbe2b2ca7b5",
-  "rating": 1703.0,
-  "rd": 194.6,
-  "matches": 20,
-  "wins": 12,
-  "seed_factor": 0.117
- },
- {
   "rank": 97,
   "team": "The Vicious Kitties",
   "team_id": "4dadeef0-9766-45b0-9168-b63cfce8ff70",
-  "rating": 1698.4,
-  "rd": 210.7,
+  "rating": 1699.1,
+  "rd": 212.2,
   "matches": 17,
   "wins": 13,
-  "seed_factor": 0.086
+  "seed_factor": 0.085
  },
  {
   "rank": 98,
   "team": "GOYPEEKING",
   "team_id": "72263c06-d38f-40a7-8e3d-b06fe30ceb5e",
-  "rating": 1692.2,
-  "rd": 191.3,
+  "rating": 1693.9,
+  "rd": 191.8,
   "matches": 17,
   "wins": 12,
-  "seed_factor": 0.227
+  "seed_factor": 0.228
  },
  {
   "rank": 99,
   "team": "Sharp",
   "team_id": "3129226c-42fc-48ac-9ce7-bf3c7191851b",
-  "rating": 1689.3,
-  "rd": 149.0,
+  "rating": 1689.8,
+  "rd": 149.6,
   "matches": 31,
   "wins": 22,
   "seed_factor": 0.203
  },
  {
   "rank": 100,
-  "team": "Holy Squid Empire",
-  "team_id": "7a06275f-dffa-4b95-b2e6-18972b79cb5e",
-  "rating": 1687.1,
-  "rd": 263.5,
-  "matches": 23,
-  "wins": 12,
-  "seed_factor": 0.308
+  "team": "ASCEND",
+  "team_id": "63057073-b1b1-4cee-9335-448893e828db",
+  "rating": 1688.5,
+  "rd": 145.8,
+  "matches": 24,
+  "wins": 13,
+  "seed_factor": 0.242
  }
 ]
