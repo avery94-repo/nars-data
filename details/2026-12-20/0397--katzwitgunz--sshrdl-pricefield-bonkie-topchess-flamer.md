@@ -1,17 +1,17 @@
 ### Roster Details
 Team Name: katzwitgunz
 Roster: sshrdl, pricefield, bonkie, Topchess, FlameReject
-NARS Rank: 397 of 495
+NARS Rank: 397 of 496
 
-Final Rating: 1057.4
-Seeded Start: 1170.2
-H2H Adjustment: -112.8
+Final Rating: 1057.8
+Seeded Start: 1170.5
+H2H Adjustment: -112.7
 
-Final Rating (1057.4) = Seeded Start (1170.2) + H2H Adjustment (-112.8)
+Final Rating (1057.8) = Seeded Start (1170.5) + H2H Adjustment (-112.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.050 x 1400 = 1170.2
+                = 1100 + 0.050 x 1400 = 1170.5
 
 seed_factor 0.050 = 0.25 x Tier Exposure (0.044) + 0.50 x Quality Wins (0.011) + 0.25 x Opponent Network (0.135)
 
@@ -29,14 +29,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Team Auspex | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -1.0 | FlameReject, Topchess, bashington, bonkie, sshrdl |
 | 2026-08-26 | Mach 5 | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.00 | 0.00 | -156.2 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 | 2026-08-21 | walkthemdown | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.02 | 0.39 | +152.6 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
-| 2026-08-19 | UltimateDarklordWizardz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -216.0 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
+| 2026-08-19 | UltimateDarklordWizardz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -216.1 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 | 2026-08-14 | DeathMark E-Sports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.03 | 0.34 | +28.1 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 | 2026-08-12 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.05 | 0.33 | +21.4 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 | 2026-08-07 | NOVAIR | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.01 | 0.30 | +330.6 | FlameReject, bashington, bonkie, pricefield, sshrdl |
 | 2026-08-05 | High-Tech Performance | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -137.5 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
-| 2026-07-31 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.03 | 0.25 | +139.5 | FlameReject, JulianCLR, Topchess, pricefield, sshrdl |
-| 2026-07-29 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +164.8 | FlameReject, JulianCLR, Topchess, bonkie, sshrdl |
+| 2026-07-31 | Remnant | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.03 | 0.25 | +139.4 | FlameReject, JulianCLR, Topchess, pricefield, sshrdl |
+| 2026-07-29 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +164.7 | FlameReject, JulianCLR, Topchess, bonkie, sshrdl |
 | 2026-07-17 | Costco Family | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.00 | 0.00 | -10.2 | FlameReject, JulianCLR, bonkie, pricefield, sshrdl |
-| 2026-07-15 | Kevin James Fan Club | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -156.0 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
+| 2026-07-15 | Kevin James Fan Club | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -155.8 | FlameReject, Topchess, bonkie, pricefield, sshrdl |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

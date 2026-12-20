@@ -1,19 +1,19 @@
 ### Roster Details
 Team Name: No Leaders Please
 Roster: Salamander-, asianmisc, -LoafCat-, CSStix, auti_
-NARS Rank: 259 of 495
+NARS Rank: 259 of 496
 
-Final Rating: 1388.0
-Seeded Start: 1396.6
-H2H Adjustment: -8.6
+Final Rating: 1387.4
+Seeded Start: 1397.3
+H2H Adjustment: -9.9
 
-Final Rating (1388.0) = Seeded Start (1396.6) + H2H Adjustment (-8.6)
+Final Rating (1387.4) = Seeded Start (1397.3) + H2H Adjustment (-9.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.212 x 1400 = 1396.6
+                = 1100 + 0.212 x 1400 = 1397.3
 
-seed_factor 0.212 = 0.25 x Tier Exposure (0.152) + 0.50 x Quality Wins (0.068) + 0.25 x Opponent Network (0.559)
+seed_factor 0.212 = 0.25 x Tier Exposure (0.152) + 0.50 x Quality Wins (0.068) + 0.25 x Opponent Network (0.561)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -24,33 +24,33 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-12-01 | Team Amplus | L | 1-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.00 | 0.00 | -62.4 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-12-01 | Team Amplus | L | 1-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.00 | 0.00 | -62.6 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
 | 2026-11-25 | bye | W | W/O | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-11-25 | Dude Picks | L | 1-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.00 | 0.00 | -74.3 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc, auti_ |
+| 2026-11-25 | Dude Picks | L | 1-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.00 | 0.00 | -74.4 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc, auti_ |
 | 2026-11-20 | Spin da block | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -64.9 | -LoafCat-, CSStix, DARKQ-1, Salamander-, auti_ |
-| 2026-11-13 | Crimson Vortex | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.22 | 1.01 | +65.4 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-11-11 | Read You Like a Kindle | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -43.9 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-11-06 | Kinetic | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.15 | 0.96 | +157.2 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-11-04 | penazoid | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -147.8 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-11-13 | Crimson Vortex | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.22 | 1.01 | +65.2 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-11-11 | Read You Like a Kindle | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -44.0 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-11-06 | Kinetic | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.15 | 0.96 | +157.1 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-11-04 | penazoid | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -148.0 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
 | 2026-10-30 | Resurgence | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.09 | 0.91 | +11.6 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-10-29 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.91 | 0.07 | 0.91 | +0.2 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-10-28 | DadDick Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.13 | 0.90 | +143.3 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-10-29 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.90 | 0.07 | 0.90 | +0.2 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-10-28 | DadDick Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.13 | 0.90 | +143.5 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
 | 2026-10-16 | MakeYouSayLate | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.08 | 0.81 | +1.4 | -LoafCat-, DARKQ-1, Salamander-, asianmisc, auti_ |
 | 2026-10-14 | Mach 5 | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-09 | DeathMark E-Sports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.07 | 0.76 | +49.9 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-10-07 | TheMotherLovers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -40.3 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
-| 2026-09-04 | Asoka | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.16 | 1.00 | 0.56 | 0.00 | 0.00 | -180.9 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-09-02 | juked | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.47 | 1.16 | 1.00 | 0.55 | 0.03 | 0.55 | +62.8 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-08-28 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -184.2 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-08-26 | MINDTRIP | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +81.5 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-08-19 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.01 | 0.42 | +92.1 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-10-09 | DeathMark E-Sports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.07 | 0.76 | +50.1 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-10-07 | TheMotherLovers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -40.1 | -LoafCat-, CSStix, DARKQ-1, Salamander-, asianmisc |
+| 2026-09-04 | Asoka | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.00 | 0.00 | -181.2 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-09-02 | juked | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.47 | 1.15 | 1.00 | 0.54 | 0.03 | 0.54 | +62.7 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-08-28 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -184.1 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-08-26 | MINDTRIP | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +81.4 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-08-19 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.01 | 0.41 | +92.1 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-08-14 | Abusement Park | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.02 | 0.38 | +289.6 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-08-12 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -305.3 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-08-05 | PASSION | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.03 | 0.31 | +151.5 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-07-31 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -326.2 | -LoafCat-, Battitz, Salamander-, asianmisc, auti_ |
-| 2026-07-29 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.07 | 0.26 | +25.2 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-07-24 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.23 | 0.01 | 0.23 | +171.4 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
-| 2026-07-17 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -117.5 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-08-05 | PASSION | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.03 | 0.31 | +151.6 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-07-31 | TEMPR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -326.0 | -LoafCat-, Battitz, Salamander-, asianmisc, auti_ |
+| 2026-07-29 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.07 | 0.26 | +25.4 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-07-24 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.01 | 0.22 | +172.0 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
+| 2026-07-17 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -119.6 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 | 2026-07-15 | Shadow Wizard Money Gang | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.02 | 0.16 | +233.2 | -LoafCat-, CSStix, Salamander-, asianmisc, auti_ |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_
