@@ -3,11 +3,11 @@ Team Name: Sedated
 Roster: Storm-X, Noccturnal, Kolsy, Ash_Red, s1lverNA
 NARS Rank: 70 of 496
 
-Final Rating: 1788.3
+Final Rating: 1788.7
 Seeded Start: 1298.3
-H2H Adjustment: +490.0
+H2H Adjustment: +490.4
 
-Final Rating (1788.3) = Seeded Start (1298.3) + H2H Adjustment (+490.0)
+Final Rating (1788.7) = Seeded Start (1298.3) + H2H Adjustment (+490.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,21 +25,21 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-19 | Podular Robotics | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.58 | 1.15 | 1.00 | 0.67 | 0.00 | 0.00 | -89.2 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-09-10 | AURA Esports | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.15 | 1.00 | 0.60 | 0.00 | 0.00 | -191.1 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-09-08 | Asoka | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.51 | 1.15 | 1.00 | 0.59 | 0.12 | 0.59 | +44.9 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-09-06 | GeneticDiff | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.09 | 0.00 | +29.9 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-09-04 | Saltcrew | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.06 | 0.56 | +23.6 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-08-27 | AURA Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.17 | 0.47 | +134.0 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
+| 2026-09-10 | AURA Esports | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.15 | 1.00 | 0.60 | 0.00 | 0.00 | -191.2 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-09-08 | Asoka | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.51 | 1.15 | 1.00 | 0.59 | 0.12 | 0.59 | +45.0 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-09-06 | GeneticDiff | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.09 | 0.00 | +29.7 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-09-04 | Saltcrew | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.06 | 0.56 | +23.5 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-08-27 | AURA Esports | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.17 | 0.47 | +134.4 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
 | 2026-08-27 | The Homies | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.32 | 1.00 | 0.57 | 0.11 | 0.57 | +0.2 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
-| 2026-08-26 | noname | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +207.7 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-08-26 | noname | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +207.8 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
 | 2026-08-25 | makeSHIFT | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.32 | 1.00 | 0.55 | 0.04 | 0.55 | +105.0 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-08-25 | Wanted Goons | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.32 | 1.00 | 0.55 | 0.00 | 0.00 | -172.0 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-08-25 | Wanted Goons | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.32 | 1.00 | 0.55 | 0.00 | 0.00 | -172.1 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
 | 2026-08-20 | Celestial Esports | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.32 | 1.00 | 0.51 | 0.18 | 0.51 | +107.8 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-08-19 | Hairy Scary Bandits | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.09 | 0.41 | +281.9 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-08-18 | counterstrike Team | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.37 | 1.32 | 1.00 | 0.49 | 0.00 | 0.00 | -224.9 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
-| 2026-08-14 | absolute cinema | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -7.8 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
-| 2026-08-13 | Playing for fun | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.34 | 1.32 | 1.00 | 0.45 | 0.00 | 0.00 | -284.3 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
-| 2026-08-07 | GeneticDiff | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.05 | 0.33 | +232.4 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-08-19 | Hairy Scary Bandits | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.09 | 0.41 | +282.2 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-08-18 | counterstrike Team | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.37 | 1.32 | 1.00 | 0.49 | 0.00 | 0.00 | -225.0 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
+| 2026-08-14 | absolute cinema | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -7.6 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
+| 2026-08-13 | Playing for fun | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.34 | 1.32 | 1.00 | 0.45 | 0.00 | 0.00 | -284.4 | Kolsy, Noccturnal, Storm-X, dogg_-, s1lverNA |
+| 2026-08-07 | GeneticDiff | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.05 | 0.33 | +232.5 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
 | 2026-08-05 | Salsas Mazzin Crew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +129.1 | Ash_Red, Kolsy, Noccturnal, Storm-X, s1lverNA |
 | 2026-07-31 | Read You Like a Kindle | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.04 | 0.28 | +376.3 | Kolsy, Noccturnal, Storm-X, SyykoNT, s1lverNA |
 | 2026-07-29 | juked | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -339.9 | Kolsy, Noccturnal, Storm-X, SyykoNT, s1lverNA |

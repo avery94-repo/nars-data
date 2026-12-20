@@ -3,11 +3,11 @@ Team Name: Sutti's Money Crew
 Roster: (unknown)
 NARS Rank: 282 of 496
 
-Final Rating: 1341.8
+Final Rating: 1341.9
 Seeded Start: 1171.0
-H2H Adjustment: +170.8
+H2H Adjustment: +170.9
 
-Final Rating (1341.8) = Seeded Start (1171.0) + H2H Adjustment (+170.8)
+Final Rating (1341.9) = Seeded Start (1171.0) + H2H Adjustment (+170.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

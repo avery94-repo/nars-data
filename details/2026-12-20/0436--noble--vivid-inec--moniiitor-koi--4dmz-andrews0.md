@@ -3,11 +3,11 @@ Team Name: Noble
 Roster: vivid-inec-, moniiitor, koi-, 4DmZ, AndrewS05
 NARS Rank: 436 of 496
 
-Final Rating: 969.4
+Final Rating: 969.5
 Seeded Start: 1154.8
-H2H Adjustment: -185.4
+H2H Adjustment: -185.3
 
-Final Rating (969.4) = Seeded Start (1154.8) + H2H Adjustment (-185.4)
+Final Rating (969.5) = Seeded Start (1154.8) + H2H Adjustment (-185.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,8 +26,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Shortbus Bosses | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -27.8 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
 | 2026-11-29 | Friendship Force | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +175.9 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
-| 2026-11-25 | FeFe Fan Club | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -67.8 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
-| 2026-09-04 | APEX | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -71.4 | -Pokas, AndrewS05, JayHP, koi-, vivid-inec- |
+| 2026-11-25 | FeFe Fan Club | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -67.9 | -Pokas, 1onetaps1, 4DmZ, AndrewS05, vivid-inec- |
+| 2026-09-04 | APEX | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -71.3 | -Pokas, AndrewS05, JayHP, koi-, vivid-inec- |
 | 2026-09-02 | fast8 | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.00 | 0.00 | -194.3 | -Pokas, AndrewS05, koi-, moniiitor, vivid-inec- |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

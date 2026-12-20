@@ -3,11 +3,11 @@ Team Name: Square1
 Roster: dr3w, 1webito, stormK, --BONG--, Vassoio
 NARS Rank: 475 of 496
 
-Final Rating: 717.0
+Final Rating: 716.9
 Seeded Start: 1145.4
-H2H Adjustment: -428.4 (capped at +-300, raw -428.5)
+H2H Adjustment: -428.5
 
-Final Rating (717.0) = Seeded Start (1145.4) + H2H Adjustment (-428.4)
+Final Rating (716.9) = Seeded Start (1145.4) + H2H Adjustment (-428.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,8 +27,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Feels MAIN Man | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.04 | 0.48 | +91.0 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |
 | 2026-08-26 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +26.9 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |
 | 2026-08-21 | 773Revival | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -5.8 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |
-| 2026-08-19 | Absent Minded | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -221.9 | --BONG--, Vassoio, dr3w, museifu, stormK |
-| 2026-08-14 | Cadillac F1 eSports Team | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.03 | 0.38 | +209.2 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |
+| 2026-08-19 | Absent Minded | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -222.0 | --BONG--, Vassoio, dr3w, museifu, stormK |
+| 2026-08-14 | Cadillac F1 eSports Team | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.03 | 0.38 | +209.3 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |
 | 2026-08-12 | Diamond Mental | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -45.7 | --BONG--, Vassoio, dr3w, museifu, stormK |
 | 2026-08-07 | Top One Percent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -96.8 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |
 | 2026-08-05 | strawberry poptarts | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -3.6 | --BONG--, Vassoio, Xpla1N-Iwnl-, dr3w, stormK |

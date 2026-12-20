@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-07 | GoofyGooberGaming | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -120.5 | Bjorkar, Connr, Grabblololo, awakenn_, sonar |
 | 2026-12-03 | Team Hide | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +138.9 | Bjorkar, Grabblololo, TheMayor, awakenn_, sonar |
 | 2026-12-01 | Clancy Clan | W | 2-1 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +113.4 | Bjorkar, Grabblololo, TheMayor, awakenn_, sonar |
-| 2026-11-30 | STALLOONS BALLOONS | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -137.2 | Bjorkar, Grabblololo, TheMayor, awakenn_, sonar |
+| 2026-11-30 | STALLOONS BALLOONS | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -137.1 | Bjorkar, Grabblololo, TheMayor, awakenn_, sonar |
 | 2026-11-25 | t-sided | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +136.5 | Bjorkar, Grabblololo, TheMayor, awakenn_, sonar |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

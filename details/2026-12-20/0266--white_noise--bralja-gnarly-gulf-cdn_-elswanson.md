@@ -3,11 +3,11 @@ Team Name: White Noise
 Roster: Bralja, gnarly, Gulf, CDN_, ElSwanson
 NARS Rank: 266 of 496
 
-Final Rating: 1382.4
+Final Rating: 1382.5
 Seeded Start: 1201.6
-H2H Adjustment: +180.8
+H2H Adjustment: +180.9
 
-Final Rating (1382.4) = Seeded Start (1201.6) + H2H Adjustment (+180.8)
+Final Rating (1382.5) = Seeded Start (1201.6) + H2H Adjustment (+180.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-12-09 | Squeegee | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -93.4 | Bralja, ElSwanson, Gulf, gnarly, zack |
+| 2026-12-09 | Squeegee | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -93.3 | Bralja, ElSwanson, Gulf, gnarly, zack |
 | 2026-12-03 | Washed at 30 | L | 1-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -117.1 | Bralja, CDN_, ElSwanson, Gulf, gnarly |
 | 2026-12-01 | SOFLO Esports | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +96.2 | Bralja, CDN_, ElSwanson, Gulf, gnarly |
 | 2026-11-29 | Nightfall | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +113.7 | Bralja, CDN_, ElSwanson, gnarly, zack |

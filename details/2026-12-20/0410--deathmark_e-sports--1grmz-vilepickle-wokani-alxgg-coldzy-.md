@@ -30,9 +30,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-30 | Epochal Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.11 | 0.91 | +108.2 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
 | 2026-10-28 | Costco Family | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.08 | 0.90 | +30.8 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
 | 2026-10-21 | Shadow Wizard Money Gang | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -17.1 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
-| 2026-10-16 | MadaNASCAR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -147.7 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
+| 2026-10-16 | MadaNASCAR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -147.6 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
 | 2026-10-14 | Aers Money Crew | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.08 | 0.80 | +113.8 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
-| 2026-10-09 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -50.1 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
+| 2026-10-09 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -50.0 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
 | 2026-10-07 | Shaboing Boing Bandits | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -115.5 | 1GRMZ, CoLdZy-, Tao_cs, VilePickle, donPepitoo |
 | 2026-09-06 | D1NK Esports | L | 0-1 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.00 | 0.00 | -56.1 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
 | 2026-09-04 | UltimateDarklordWizardz | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -9.9 | 1GRMZ, CoLdZy-, VilePickle, aLxGG, donPepitoo |
@@ -41,12 +41,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | Big Fish | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.00 | 0.00 | -188.2 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
 | 2026-08-14 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -28.0 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
 | 2026-08-12 | Anchors Anonymous | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -74.0 | CoLdZy-, SwiCH-, VilePickle, Wokani, aLxGG |
-| 2026-08-07 | JPG | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -245.0 | 1GRMZ, CoLdZy-, SwiCH-, Wokani, aLxGG |
+| 2026-08-07 | JPG | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -245.1 | 1GRMZ, CoLdZy-, SwiCH-, Wokani, aLxGG |
 | 2026-08-05 | ABG Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +168.0 | 1GRMZ, CoLdZy-, SwiCH-, Wokani, aLxGG |
 | 2026-07-31 | Tacos Tiramisu and Lies | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -3.4 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
-| 2026-07-29 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.04 | 0.24 | +38.5 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
+| 2026-07-29 | DadDick Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.04 | 0.24 | +38.4 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
 | 2026-07-22 | Shaq Diesel | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.19 | +8.3 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
-| 2026-07-17 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.01 | 0.16 | +297.6 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
+| 2026-07-17 | innerFire | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.01 | 0.16 | +297.7 | 1GRMZ, CoLdZy-, Wokani, aLxGG, donPepitoo |
 | 2026-07-15 | After Hours | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -290.3 | 1GRMZ, VilePickle, Wokani, aLxGG, donPepitoo |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

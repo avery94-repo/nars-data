@@ -3,11 +3,11 @@ Team Name: Knox Esports
 Roster: nave1, Ny3zn, Arch3r_, dmray, Tywz_
 NARS Rank: 432 of 496
 
-Final Rating: 978.2
+Final Rating: 978.3
 Seeded Start: 1130.5
-H2H Adjustment: -152.3
+H2H Adjustment: -152.2
 
-Final Rating (978.2) = Seeded Start (1130.5) + H2H Adjustment (-152.3)
+Final Rating (978.3) = Seeded Start (1130.5) + H2H Adjustment (-152.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,11 +24,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-05 | Kahoot Squad | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.49 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -100.2 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
+| 2026-09-05 | Kahoot Squad | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.49 | 1.00 | 1.00 | 0.49 | 0.00 | 0.00 | -100.1 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
 | 2026-09-04 | Brobies | L | 0-1 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -115.8 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
 | 2026-09-02 | The Wizards | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.01 | 0.47 | +105.6 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
 | 2026-08-29 | Swole Patrol | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.44 | 1.32 | 1.00 | 0.59 | 0.00 | 0.00 | -0.6 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
-| 2026-08-27 | Shimmer | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.32 | 1.00 | 0.57 | 0.00 | 0.00 | -28.8 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
+| 2026-08-27 | Shimmer | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.32 | 1.00 | 0.57 | 0.00 | 0.00 | -28.7 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
 | 2026-08-20 | Fathom Gaming | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.32 | 1.00 | 0.51 | 0.00 | 0.00 | -3.2 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
 | 2026-08-13 | Beyond Limits | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.34 | 1.32 | 1.00 | 0.45 | 0.00 | 0.00 | -3.5 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |
 | 2026-08-11 | SquadUp | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.32 | 1.32 | 1.00 | 0.43 | 0.00 | 0.00 | -5.8 | Arch3r_, Ny3zn, Tywz_, dmray, nave1 |

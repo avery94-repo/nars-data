@@ -3,11 +3,11 @@ Team Name: Absent Minded
 Roster: Pudie, -coNN, tRIPwire_, Kroney519, ViviD888
 NARS Rank: 438 of 496
 
-Final Rating: 964.6
+Final Rating: 964.7
 Seeded Start: 1239.6
-H2H Adjustment: -275.0
+H2H Adjustment: -274.9
 
-Final Rating (964.6) = Seeded Start (1239.6) + H2H Adjustment (-275.0)
+Final Rating (964.7) = Seeded Start (1239.6) + H2H Adjustment (-274.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -29,18 +29,18 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-11 | GoonAssOldheads | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.00 | 0.00 | -61.6 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-11-06 | SwagMonkeyHats | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.17 | 0.96 | +148.4 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-11-04 | Chopped | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -12.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
-| 2026-10-30 | Kaos | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.11 | 0.91 | +222.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-10-30 | Kaos | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.11 | 0.91 | +223.0 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-10-29 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -0.3 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-10-28 | THE GUILD | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -5.2 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-10-21 | Armored Talent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -1.1 | -coNN, Hercccc, Pudie, ViviD888, tRIPwire_ |
 | 2026-10-09 | Cadillac F1 eSports Team | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-10-07 | Wiggle Peeks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -118.0 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-10-07 | Wiggle Peeks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -117.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-28 | Parallax | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.06 | 0.48 | +62.0 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-26 | Friendly Fire | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +184.7 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
-| 2026-08-21 | Evil Space Wizards | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -138.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
-| 2026-08-19 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.01 | 0.41 | +221.8 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-08-21 | Evil Space Wizards | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -139.0 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-08-19 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.01 | 0.41 | +221.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-14 | Aers Money Crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -43.2 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
-| 2026-08-12 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -175.8 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
+| 2026-08-12 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -175.9 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-07 | Macs Snacks | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -18.7 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |
 | 2026-08-05 | NADIYA | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -43.8 | -coNN, Kroney519, ViviD888, YvnggDexx, tRIPwire_ |
 | 2026-07-31 | SwagMonkeyHats | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -263.5 | -coNN, Kroney519, Pudie, ViviD888, tRIPwire_ |

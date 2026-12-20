@@ -32,7 +32,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | Storm Surge | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -44.3 | DanGugly, Jase_797, Ludo67, Munchzorr, Wooziful |
 | 2026-08-05 | US Navy Esports | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -1.3 | DanGugly, Jase_797, Ludo67, Munchzorr, Wooziful |
 | 2026-07-31 | YHUBEPCAM | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -220.2 | DanGugly, Jase_797, Ludo67, Munchzorr, Wooziful |
-| 2026-07-24 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.04 | 0.22 | +246.6 | DanGugly, Jase_797, Ludo67, Munchzorr, Wooziful |
+| 2026-07-24 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.04 | 0.22 | +246.7 | DanGugly, Jase_797, Ludo67, Munchzorr, Wooziful |
 | 2026-07-22 | Saviors United | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -367.3 | DanGugly, Jase_797, Ludo67, Munchzorr, Wooziful |
 | 2026-07-15 | TheMotherLovers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.02 | 0.16 | +335.6 | Avoreon, Jase_797, Ludo67, Munchzorr, Wooziful |
 

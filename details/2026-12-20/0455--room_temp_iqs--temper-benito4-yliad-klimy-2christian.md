@@ -3,11 +3,11 @@ Team Name: Room Temp IQs
 Roster: TeMPeR, Benito4, yLiaD, klimy, 2christian
 NARS Rank: 455 of 496
 
-Final Rating: 885.8
+Final Rating: 885.9
 Seeded Start: 1142.8
-H2H Adjustment: -257.0
+H2H Adjustment: -256.9
 
-Final Rating (885.8) = Seeded Start (1142.8) + H2H Adjustment (-257.0)
+Final Rating (885.9) = Seeded Start (1142.8) + H2H Adjustment (-256.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | Team Hyper | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.43 | 1.00 | 0.47 | 0.00 | 0.00 | -345.8 | 2christian, Benito4, TOP50RIFLER, klimy, yLiaD |
 | 2026-08-07 | New Legends | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.30 | 1.43 | 1.00 | 0.43 | 0.23 | 0.43 | +171.7 | 2christian, Benito4, enN, klimy, yLiaD |
 | 2026-08-05 | Diggers | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.43 | 1.00 | 0.41 | 0.00 | 0.00 | -21.0 | 2christian, Benito4, enN, klimy, yLiaD |
-| 2026-07-31 | Pug Palace | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.43 | 1.00 | 0.36 | 0.06 | 0.36 | +418.2 | 2christian, Benito4, RhyDaR, klimy, yLiaD |
+| 2026-07-31 | Pug Palace | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.25 | 1.43 | 1.00 | 0.36 | 0.06 | 0.36 | +418.3 | 2christian, Benito4, RhyDaR, klimy, yLiaD |
 | 2026-07-29 | Axial | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.43 | 1.00 | 0.34 | 0.00 | 0.00 | -0.2 | 2christian, Benito4, RhyDaR, klimy, yLiaD |
 | 2026-07-22 | Demolition | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.43 | 1.00 | 0.27 | 0.00 | 0.00 | -147.6 | 2christian, Benito4, TeMPeR, klimy, yLiaD |
 | 2026-07-15 | Aspyre | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.14 | 1.43 | 1.00 | 0.21 | 0.00 | 0.00 | -202.6 | 2christian, Benito4, TOP50RIFLER, TeMPeR, yLiaD |

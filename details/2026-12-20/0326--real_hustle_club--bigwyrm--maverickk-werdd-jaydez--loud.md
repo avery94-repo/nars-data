@@ -31,10 +31,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -27.1 | -Maverickk, BIGwyrm, CarvedOut, jaydez, werdd |
 | 2026-08-19 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -125.3 | -Maverickk, BIGwyrm, CarvedOut, jaydez, werdd |
 | 2026-08-14 | Akatsuki | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -39.0 | -Maverickk, BIGwyrm, CarvedOut, jaydez, werdd |
-| 2026-08-12 | juked | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -266.9 | -Maverickk, BIGwyrm, CloudCS, jaydez, werdd |
+| 2026-08-12 | juked | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -267.0 | -Maverickk, BIGwyrm, CloudCS, jaydez, werdd |
 | 2026-08-07 | Wide Swinging Wizards | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +16.5 | -Maverickk, BIGwyrm, CloudCS, jaydez, mezcs_ |
-| 2026-08-05 | Braindead | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +224.4 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |
-| 2026-07-31 | SquadUp | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -213.3 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |
+| 2026-08-05 | Braindead | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +224.5 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |
+| 2026-07-31 | SquadUp | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -213.4 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |
 | 2026-07-29 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -239.9 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |
 | 2026-07-24 | BONK | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.01 | 0.22 | +296.8 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |
 | 2026-07-17 | The Homies | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.03 | 0.17 | +59.1 | -Maverickk, BIGwyrm, jaydez, mezcs_, werdd |

@@ -3,11 +3,11 @@ Team Name: For Fun Gamers
 Roster: turtillo, Props, -gABRIEL, boojerz, Yur_Mad
 NARS Rank: 129 of 496
 
-Final Rating: 1627.7
+Final Rating: 1628.0
 Seeded Start: 1171.3
-H2H Adjustment: +456.4
+H2H Adjustment: +456.7
 
-Final Rating (1627.7) = Seeded Start (1171.3) + H2H Adjustment (+456.4)
+Final Rating (1628.0) = Seeded Start (1171.3) + H2H Adjustment (+456.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-17 | ODIN | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.57 | 1.06 | 1.00 | 0.60 | 0.00 | 0.00 | -92.5 | -gABRIEL, Props, Yur_Mad, boojerz, turtillo |
 | 2026-09-15 | Eightball | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.56 | 1.06 | 1.00 | 0.59 | 0.05 | 0.59 | +97.0 | -gABRIEL, Props, Yur_Mad, boojerz, turtillo |
 | 2026-09-08 | Swole Patrol | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.51 | 1.06 | 1.00 | 0.54 | 0.00 | 0.00 | -73.5 | -gABRIEL, Props, boojerz, bryan, turtillo |
-| 2026-09-06 | GOYPEEKING | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.07 | 0.53 | +188.7 | -gABRIEL, Props, Yur_Mad, bryan, turtillo |
+| 2026-09-06 | GOYPEEKING | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.07 | 0.53 | +189.0 | -gABRIEL, Props, Yur_Mad, bryan, turtillo |
 | 2026-09-04 | NKBasketWeavers | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.01 | 0.51 | +165.3 | -gABRIEL, Props, Yur_Mad, boojerz, turtillo |
 | 2026-09-02 | Team Ascension | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.01 | 0.50 | +171.5 | -gABRIEL, Bmich, Props, boojerz, turtillo |
 

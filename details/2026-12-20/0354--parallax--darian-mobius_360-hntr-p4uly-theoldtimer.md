@@ -3,11 +3,11 @@ Team Name: Parallax
 Roster: Darian, MobiuS_360, HntR, P4uLy, theoldtimer
 NARS Rank: 354 of 496
 
-Final Rating: 1164.8
+Final Rating: 1164.9
 Seeded Start: 1324.5
-H2H Adjustment: -159.7
+H2H Adjustment: -159.6
 
-Final Rating (1164.8) = Seeded Start (1324.5) + H2H Adjustment (-159.7)
+Final Rating (1164.9) = Seeded Start (1324.5) + H2H Adjustment (-159.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -34,19 +34,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-04 | Top One Percent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -68.1 | MobiuS_360, NauwZ, P4uLy, n0cturne, theoldtimer |
 | 2026-10-30 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -136.0 | MobiuS_360, NauwZ, P4uLy, n0cturne, theoldtimer |
 | 2026-10-27 | THE GUILD | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.06 | 0.89 | +116.4 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
-| 2026-10-16 | Entertainment Cheese | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.14 | 0.81 | +144.4 | MobiuS_360, NauwZ, P4uLy, n0cturne, theoldtimer |
+| 2026-10-16 | Entertainment Cheese | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.14 | 0.81 | +144.5 | MobiuS_360, NauwZ, P4uLy, n0cturne, theoldtimer |
 | 2026-10-14 | DingTone | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.06 | 0.80 | +211.0 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-10-09 | BucketJonsBoys | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -3.5 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-10-07 | Resurgence | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.07 | 0.75 | +431.3 | MobiuS_360, NauwZ, P4uLy, theoldtimer, tsyanide |
 | 2026-08-28 | Absent Minded | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -62.0 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-21 | Cadillac F1 eSports Team | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -146.0 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
-| 2026-08-19 | Aers Money Crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -122.5 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
+| 2026-08-19 | Aers Money Crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -122.6 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-14 | Top One Percent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -53.1 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-12 | Binky | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -142.1 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-07 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -8.3 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-08-05 | Storm Surge | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -137.0 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-07-31 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +143.1 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
-| 2026-07-24 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -227.6 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
+| 2026-07-24 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -227.7 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-07-22 | Friendly Fire | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.21 | +125.9 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-07-17 | DESPAIR | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -69.3 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |
 | 2026-07-15 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -109.5 | Darian, HntR, MobiuS_360, P4uLy, theoldtimer |

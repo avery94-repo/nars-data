@@ -3,11 +3,11 @@ Team Name: BodyBuilderClub
 Roster: Trevvy, luck257, SOUHSIDE, anh, Defyer
 NARS Rank: 435 of 496
 
-Final Rating: 970.1
+Final Rating: 970.2
 Seeded Start: 1154.8
-H2H Adjustment: -184.7
+H2H Adjustment: -184.6
 
-Final Rating (970.1) = Seeded Start (1154.8) + H2H Adjustment (-184.7)
+Final Rating (970.2) = Seeded Start (1154.8) + H2H Adjustment (-184.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,8 +26,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | no mind | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -0.3 | Defyer, Iluulmfe, SOUHSIDE, anh, k0vi4_ |
 | 2026-11-30 | Lasgana Seniors | L | 1-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -131.6 | Defyer, Iluulmfe, SOUHSIDE, anh, k0vi4_ |
-| 2026-11-25 | Cheapsuits | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +296.2 | Defyer, Iluulmfe, SOUHSIDE, anh, k0vi4_ |
-| 2026-09-04 | Bona Fide Boys | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -142.7 | Defyer, SOUHSIDE, anh, luck257, tehders |
+| 2026-11-25 | Cheapsuits | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +296.1 | Defyer, Iluulmfe, SOUHSIDE, anh, k0vi4_ |
+| 2026-09-04 | Bona Fide Boys | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -142.5 | Defyer, SOUHSIDE, anh, luck257, tehders |
 | 2026-09-02 | Fated | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.00 | 0.00 | -206.4 | Defyer, SOUHSIDE, Trevvy, anh, luck257 |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

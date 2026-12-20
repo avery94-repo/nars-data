@@ -3,15 +3,15 @@ Team Name: NZ Gaming
 Roster: olkp666, Yonys1337-, GrapeM3n, INFIDEI, gojoo
 NARS Rank: 156 of 496
 
-Final Rating: 1575.6
-Seeded Start: 1265.4
-H2H Adjustment: +310.2
+Final Rating: 1575.9
+Seeded Start: 1265.3
+H2H Adjustment: +310.6
 
-Final Rating (1575.6) = Seeded Start (1265.4) + H2H Adjustment (+310.2)
+Final Rating (1575.9) = Seeded Start (1265.3) + H2H Adjustment (+310.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.118 x 1400 = 1265.4
+                = 1100 + 0.118 x 1400 = 1265.3
 
 seed_factor 0.118 = 0.25 x Tier Exposure (0.090) + 0.50 x Quality Wins (0.039) + 0.25 x Opponent Network (0.305)
 
@@ -34,10 +34,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | Beyond Limits | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.43 | 1.00 | 1.14 | 0.00 | 0.00 | -162.1 | 7aro, gojoo, k0nGbu, olkp666, vision-- |
 | 2026-10-20 | Zomblers | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.79 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-10-16 | 027fam | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.76 | 1.43 | 1.00 | 1.10 | 0.11 | 1.10 | +29.3 | 7aro, gojoo, k0nGbu, olkp666, vision-- |
-| 2026-10-09 | NuTorious | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.72 | 1.43 | 1.00 | 1.03 | 0.00 | 0.00 | -63.8 | 7aro, gojoo, k0nGbu, olkp666, vision-- |
+| 2026-10-09 | NuTorious | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.72 | 1.43 | 1.00 | 1.03 | 0.00 | 0.00 | -63.6 | 7aro, gojoo, k0nGbu, olkp666, vision-- |
 | 2026-10-07 | Slimy Boogermen | W | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.70 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-08-12 | Olympus | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.33 | 1.43 | 1.00 | 0.47 | 0.00 | 0.00 | -43.9 | INFIDEI, friscooo, gojoo, olkp666, vision-- |
-| 2026-07-29 | dice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.43 | 1.00 | 0.34 | 0.03 | 0.34 | +109.4 | AH-1Z, INFIDEI, gojoo, olkp666, vision-- |
-| 2026-07-16 | Imperium | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.15 | 1.43 | 1.00 | 0.22 | 0.00 | 0.22 | +299.2 | INFIDEI, friscooo, gojoo, olkp666, vision-- |
+| 2026-07-29 | dice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.43 | 1.00 | 0.34 | 0.03 | 0.34 | +109.6 | AH-1Z, INFIDEI, gojoo, olkp666, vision-- |
+| 2026-07-16 | Imperium | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.15 | 1.43 | 1.00 | 0.22 | 0.00 | 0.22 | +299.3 | INFIDEI, friscooo, gojoo, olkp666, vision-- |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

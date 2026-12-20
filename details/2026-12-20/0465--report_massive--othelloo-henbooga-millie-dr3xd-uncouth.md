@@ -28,9 +28,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | Wealth Reduction | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -135.4 | 1H3NRY, cortado, gnilia, millie, othelloo |
 | 2026-08-12 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -5.8 | 1H3NRY, cortado, gnilia, millie, othelloo |
 | 2026-08-07 | Spin da block | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -232.1 | 1H3NRY, cortado, gnilia, millie, othelloo |
-| 2026-08-05 | puggin4seb | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +237.2 | 1H3NRY, cortado, gnilia, millie, othelloo |
+| 2026-08-05 | puggin4seb | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +237.3 | 1H3NRY, cortado, gnilia, millie, othelloo |
 | 2026-07-31 | Hack-A-Shaq | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -261.1 | 1H3NRY, cortado, gnilia, millie, othelloo |
-| 2026-07-29 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -206.3 | 1H3NRY, 1noonzee, cortado, othelloo, uncouth |
+| 2026-07-29 | Abusement Park | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -206.4 | 1H3NRY, 1noonzee, cortado, othelloo, uncouth |
 | 2026-07-24 | Old Dads Banging | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.01 | 0.22 | +205.4 | 1H3NRY, 1noonzee, dr3xd, millie, othelloo |
 | 2026-07-22 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.21 | +166.4 | 1H3NRY, 1noonzee, dr3xd, millie, othelloo |
 | 2026-07-15 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -65.5 | 1H3NRY, dr3xd, millie, nucIear, othelloo |

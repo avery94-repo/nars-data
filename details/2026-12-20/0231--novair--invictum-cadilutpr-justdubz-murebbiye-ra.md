@@ -3,11 +3,11 @@ Team Name: NOVAIR
 Roster: invictum, CadiLutPR, JustDubz, murebbiye, Raykon
 NARS Rank: 231 of 496
 
-Final Rating: 1443.4
+Final Rating: 1443.5
 Seeded Start: 1182.0
-H2H Adjustment: +261.4
+H2H Adjustment: +261.5
 
-Final Rating (1443.4) = Seeded Start (1182.0) + H2H Adjustment (+261.4)
+Final Rating (1443.5) = Seeded Start (1182.0) + H2H Adjustment (+261.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -32,11 +32,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-19 | We Play Naked | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.04 | 0.38 | +59.5 | CadiLutPR, JustDubz, MANITOOKE-A-, Raxsew, Raykon |
 | 2026-08-14 | ABG Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.04 | 0.34 | +215.8 | CadiLutPR, MANITOOKE-A-, Raykon, invictum, sek- |
 | 2026-08-12 | The Ohio Meat Wagon | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -26.4 | CadiLutPR, JustDubz, Raxsew, Raykon, da11ama |
-| 2026-08-07 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -318.6 | CadiLutPR, MANITOOKE-A-, da11ama, invictum, sek- |
+| 2026-08-07 | katzwitgunz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -318.7 | CadiLutPR, MANITOOKE-A-, da11ama, invictum, sek- |
 | 2026-08-05 | JPG | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.01 | 0.28 | +250.7 | CadiLutPR, Raxsew, Raykon, invictum, sek- |
 | 2026-07-31 | Thrash | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.02 | 0.25 | +48.3 | B1AZERj, CadiLutPR, MANITOOKE-A-, da11ama, invictum |
 | 2026-07-29 | Flow Esports | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.04 | 0.24 | +189.3 | B1AZERj, CadiLutPR, JustDubz, Raxsew, da11ama |
-| 2026-07-22 | Remnant | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -294.2 | B1AZERj, CadiLutPR, Raxsew, Raykon, da11ama |
+| 2026-07-22 | Remnant | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -294.0 | B1AZERj, CadiLutPR, Raxsew, Raykon, da11ama |
 | 2026-07-17 | Knight Owls | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.01 | 0.16 | +20.8 | B1AZERj, CadiLutPR, MANITOOKE-A-, Raykon, da11ama |
 | 2026-07-15 | Kushtaka | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.14 | +188.2 | B1AZERj, CadiLutPR, Raxsew, Raykon, da11ama |
 

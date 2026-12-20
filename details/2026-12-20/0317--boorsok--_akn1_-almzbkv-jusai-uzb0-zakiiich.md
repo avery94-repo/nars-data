@@ -3,11 +3,11 @@ Team Name: Boorsok
 Roster: _akn1_, Almzbkv, jusai, Uzb0, Zakiiich
 NARS Rank: 317 of 496
 
-Final Rating: 1265.4
+Final Rating: 1265.5
 Seeded Start: 1202.1
-H2H Adjustment: +63.3
+H2H Adjustment: +63.4
 
-Final Rating (1265.4) = Seeded Start (1202.1) + H2H Adjustment (+63.3)
+Final Rating (1265.5) = Seeded Start (1202.1) + H2H Adjustment (+63.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-07 | Salmon Kings | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -95.3 | Almzbkv, Uzb0, _akn1_, dfuzz1, jusai |
 | 2026-12-05 | LUMA | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.08 | 1.00 | +92.4 | Almzbkv, Uzb0, _akn1_, b555m, dfuzz1 |
 | 2026-12-03 | 605 | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +55.1 | Almzbkv, Uzb0, _akn1_, b555m, dfuzz1 |
-| 2026-12-01 | Gooner eSports | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +71.7 | Almzbkv, Uzb0, _akn1_, b555m, dfuzz1 |
+| 2026-12-01 | Gooner eSports | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +71.6 | Almzbkv, Uzb0, _akn1_, b555m, dfuzz1 |
 | 2026-11-29 | Dashs Daddies | L | 1-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -62.0 | Almzbkv, KnowME1, Uzb0, _akn1_, dfuzz1 |
 | 2026-11-23 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 

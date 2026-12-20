@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-12 | CGS Esports | L | 0-2 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -65.6 | CJCasper, JOSCH, Shhiiiiii, YooLeroy, iorf |
 | 2026-12-10 | Midwest Maniacs | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +77.1 | JOSCH, Shhiiiiii, YooLeroy, iorf, m9s |
-| 2026-12-08 | No Name Bandits | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +68.4 | JOSCH, Shhiiiiii, Wowater, YooLeroy, iorf |
+| 2026-12-08 | No Name Bandits | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +68.3 | JOSCH, Shhiiiiii, Wowater, YooLeroy, iorf |
 | 2026-12-05 | tapgang | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +124.8 | JOSCH, Shhiiiiii, YooLeroy, iorf, m9s |
 | 2026-12-03 | Glue Guzzlers | W | 2-0 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +100.7 | JOSCH, Shhiiiiii, Wowater, YooLeroy, iorf |
 | 2026-12-01 | Pier Pressure | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +121.7 | JOSCH, Shhiiiiii, YooLeroy, iorf, m9s |

@@ -3,11 +3,11 @@ Team Name: BNZI Esports
 Roster: Bunzsteezy, YJK_, layquem, Genki_K, zeee--
 NARS Rank: 311 of 496
 
-Final Rating: 1273.3
+Final Rating: 1273.4
 Seeded Start: 1181.7
-H2H Adjustment: +91.6
+H2H Adjustment: +91.7
 
-Final Rating (1273.3) = Seeded Start (1181.7) + H2H Adjustment (+91.6)
+Final Rating (1273.4) = Seeded Start (1181.7) + H2H Adjustment (+91.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,9 +27,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-09 | Salmon Kings | L | 1-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -59.1 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
 | 2026-12-03 | Made In America | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -68.2 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
 | 2026-12-01 | For Nothing | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +174.1 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, VegetaSuprem |
-| 2026-11-29 | No Dweebs Allowed | W | 1-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +315.0 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, Talki9k-iwnl |
+| 2026-11-29 | No Dweebs Allowed | W | 1-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +315.1 | Bunzsteezy, GerZe, KIKOOOO1, Kosatka666, Talki9k-iwnl |
 | 2026-11-23 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-09-08 | TOP SHELF WHIFFERS | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.56 | 0.00 | 0.00 | -55.4 | Bunzsteezy, Genki_K, YJK_, layquem, zeee-- |
+| 2026-09-08 | TOP SHELF WHIFFERS | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.56 | 0.00 | 0.00 | -55.3 | Bunzsteezy, Genki_K, YJK_, layquem, zeee-- |
 | 2026-09-02 | washed | L | 1-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.00 | 0.00 | -216.3 | Bunzsteezy, Genki_K, YJK_, layquem, zeee-- |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

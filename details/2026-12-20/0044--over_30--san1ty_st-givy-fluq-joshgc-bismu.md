@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-21 | no mind | L | 1-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.60 | 1.00 | 1.00 | 0.60 | 0.00 | 0.00 | -117.7 | Bismu, Fluq, givy, joshgc, san1ty_st |
 | 2026-09-18 | Toomers | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.04 | 0.58 | +106.4 | Bismu, Fluq, givy, joshgc, san1ty_st |
-| 2026-09-16 | gunked | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.57 | 1.00 | 1.00 | 0.57 | 0.04 | 0.57 | +132.6 | Bismu, Fluq, givy, joshgc, san1ty_st |
+| 2026-09-16 | gunked | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.57 | 1.00 | 1.00 | 0.57 | 0.04 | 0.57 | +132.7 | Bismu, Fluq, givy, joshgc, san1ty_st |
 | 2026-09-11 | NEWAR | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.04 | 0.53 | +159.3 | Bismu, Fluq, givy, joshgc, san1ty_st |
 | 2026-09-10 | du bist gut genug | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.01 | 0.53 | +179.4 | Bismu, Fluq, givy, joshgc, san1ty_st |
 | 2026-09-04 | Glue Guzzlers | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.03 | 0.49 | +263.6 | Bismu, Fluq, givy, joshgc, san1ty_st |

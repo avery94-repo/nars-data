@@ -3,11 +3,11 @@ Team Name: DadDick Esports
 Roster: hurikaNe, HandleD_db, dMoted, DUZEBABY, TTNTiNY
 NARS Rank: 356 of 496
 
-Final Rating: 1162.3
+Final Rating: 1162.4
 Seeded Start: 1359.6
-H2H Adjustment: -197.3
+H2H Adjustment: -197.2
 
-Final Rating (1162.3) = Seeded Start (1359.6) + H2H Adjustment (-197.3)
+Final Rating (1162.4) = Seeded Start (1359.6) + H2H Adjustment (-197.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -31,14 +31,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-13 | THE GUILD | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.07 | 1.01 | +87.4 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, sha-kel |
 | 2026-11-11 | YHTR | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-06 | Kaos | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.91 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -41.6 | DUZEBABY, TTNTiNY, hurikaNe, scoutz, sha-kel |
-| 2026-11-04 | Aers Money Crew | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -190.5 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
+| 2026-11-04 | Aers Money Crew | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -190.6 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-10-30 | Armored Talent | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.13 | 0.91 | +128.1 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
-| 2026-10-29 | Crimson Vortex | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -22.5 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, sha-kel |
+| 2026-10-29 | Crimson Vortex | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -22.6 | DUZEBABY, HandleD_db, TTNTiNY, hurikaNe, sha-kel |
 | 2026-10-28 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -138.4 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-10-21 | FLOW STATE | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -14.4 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-10-16 | DingTone | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.06 | 0.81 | +11.7 | 1breid, DUZEBABY, HandleD_db, TTNTiNY, hurikaNe |
 | 2026-10-14 | Firstwave | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -108.4 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
-| 2026-10-09 | Chopped | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.12 | 0.76 | +229.6 | 1breid, DUZEBABY, HandleD_db, TTNTiNY, hurikaNe |
+| 2026-10-09 | Chopped | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.12 | 0.76 | +229.7 | 1breid, DUZEBABY, HandleD_db, TTNTiNY, hurikaNe |
 | 2026-10-07 | HUMA | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.05 | 0.75 | +8.1 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, hurikaNe |
 | 2026-09-06 | Aetheris | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.00 | 0.00 | -110.8 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, sha-kel |
 | 2026-09-04 | ABG Esports | L | 0-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -57.4 | DUZEBABY, HandleD_db, TTNTiNY, dMoted, scoutz |

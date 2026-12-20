@@ -4,14 +4,14 @@ Roster: infeKt, Volk, buckets, paxt0n, lawnmowr
 NARS Rank: 313 of 496
 
 Final Rating: 1271.5
-Seeded Start: 1201.5
-H2H Adjustment: +70.0
+Seeded Start: 1201.6
+H2H Adjustment: +69.9
 
-Final Rating (1271.5) = Seeded Start (1201.5) + H2H Adjustment (+70.0)
+Final Rating (1271.5) = Seeded Start (1201.6) + H2H Adjustment (+69.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.073 x 1400 = 1201.5
+                = 1100 + 0.073 x 1400 = 1201.6
 
 seed_factor 0.073 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.012) + 0.25 x Opponent Network (0.219)
 
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-07 | Junior Varsity Esports | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -57.1 | Volk, buckets, eMariM, lawnmowr, paxt0n |
 | 2026-12-03 | Mungy Inc | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +75.6 | Jenky_, Volk, buckets, lawnmowr, paxt0n |
 | 2026-12-01 | HellaBusty | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +110.9 | Jenky_, Volk, buckets, lawnmowr, paxt0n |
-| 2026-11-29 | BOM E NOVO | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -152.8 | Jenky_, Volk, buckets, infeKt, lawnmowr, paxt0n |
-| 2026-11-25 | EFFECTED GAMING | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +93.3 | Volk, eMariM, infeKt, lawnmowr, paxt0n |
+| 2026-11-29 | BOM E NOVO | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -152.9 | Jenky_, Volk, buckets, infeKt, lawnmowr, paxt0n |
+| 2026-11-25 | EFFECTED GAMING | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +93.4 | Volk, eMariM, infeKt, lawnmowr, paxt0n |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

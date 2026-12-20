@@ -3,11 +3,11 @@ Team Name: Lan Bears
 Roster: gm0ney, Nigh-T, Slattz, Sp00b, seans
 NARS Rank: 383 of 496
 
-Final Rating: 1083.3
+Final Rating: 1083.4
 Seeded Start: 1172.3
-H2H Adjustment: -89.0
+H2H Adjustment: -88.9
 
-Final Rating (1083.3) = Seeded Start (1172.3) + H2H Adjustment (-89.0)
+Final Rating (1083.4) = Seeded Start (1172.3) + H2H Adjustment (-88.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -36,8 +36,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-05 | Team TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.03 | 0.28 | +140.8 | Nigh-T, Sp00b, aam, glimpus-, seans |
 | 2026-07-31 | 929 Arrival Gang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +224.1 | Slattz, Sp00b, aam, glimpus-, seans |
 | 2026-07-29 | Brothers United | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.24 | +176.1 | Nigh-T, Sp00b, aam, glimpus-, seans |
-| 2026-07-22 | Conduit eSports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -328.8 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
-| 2026-07-17 | GOMI dot CLUB | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.00 | 0.16 | +269.2 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
+| 2026-07-22 | Conduit eSports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -328.9 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
+| 2026-07-17 | GOMI dot CLUB | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.00 | 0.16 | +269.3 | Nigh-T, Slattz, Sp00b, aam, glimpus- |
 | 2026-07-15 | unction | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -195.2 | Nigh-T, Sp00b, aam, glimpus-, seans |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

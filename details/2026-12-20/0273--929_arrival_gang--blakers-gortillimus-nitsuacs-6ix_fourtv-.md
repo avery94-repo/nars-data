@@ -3,11 +3,11 @@ Team Name: 929 Arrival Gang
 Roster: Blakers, Gortillimus, nitsuACS, 6ix_FourTV, -Or1x
 NARS Rank: 273 of 496
 
-Final Rating: 1363.2
+Final Rating: 1363.4
 Seeded Start: 1193.4
-H2H Adjustment: +169.8
+H2H Adjustment: +170.0
 
-Final Rating (1363.2) = Seeded Start (1193.4) + H2H Adjustment (+169.8)
+Final Rating (1363.4) = Seeded Start (1193.4) + H2H Adjustment (+170.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -35,9 +35,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-05 | Moniseum | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -45.7 | 6ix_FourTV, Blakers, Gortillimus, Iilo, nitsuACS |
 | 2026-07-31 | Lan Bears | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -225.4 | -Or1x, 6ix_FourTV, Blakers, Gortillimus, nitsuACS |
 | 2026-07-29 | Casipanther | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.24 | +56.3 | -Or1x, 6ix_FourTV, Blakers, Gortillimus, nitsuACS |
-| 2026-07-24 | Dynasty | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -93.1 | -Or1x, 6ix_FourTV, Blakers, Gortillimus, nitsuACS |
-| 2026-07-22 | Team TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.02 | 0.19 | +301.4 | -Or1x, -anby-, 6ix_FourTV, Gortillimus, nitsuACS |
-| 2026-07-18 | TahMeow | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.00 | 0.00 | -23.9 | -Or1x, -anby-, 6ix_FourTV, Gortillimus, nitsuACS |
+| 2026-07-24 | Dynasty | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -93.2 | -Or1x, 6ix_FourTV, Blakers, Gortillimus, nitsuACS |
+| 2026-07-22 | Team TahMeow | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.02 | 0.19 | +301.5 | -Or1x, -anby-, 6ix_FourTV, Gortillimus, nitsuACS |
+| 2026-07-18 | TahMeow | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.00 | 0.00 | -23.8 | -Or1x, -anby-, 6ix_FourTV, Gortillimus, nitsuACS |
 | 2026-07-15 | Rejects | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -197.4 | -Or1x, -anby-, 6ix_FourTV, Gortillimus, nitsuACS |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

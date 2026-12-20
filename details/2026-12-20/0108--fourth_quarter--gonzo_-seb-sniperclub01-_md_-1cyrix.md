@@ -3,11 +3,11 @@ Team Name: Fourth Quarter
 Roster: Gonzo_, Seb, sniperclub01, _MD_, 1Cyrix
 NARS Rank: 108 of 496
 
-Final Rating: 1677.1
+Final Rating: 1677.5
 Seeded Start: 1186.7
-H2H Adjustment: +490.4 (capped at +-300, raw +490.5)
+H2H Adjustment: +490.8
 
-Final Rating (1677.1) = Seeded Start (1186.7) + H2H Adjustment (+490.4)
+Final Rating (1677.5) = Seeded Start (1186.7) + H2H Adjustment (+490.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,12 +24,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-18 | fih hou | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -113.5 | 1Cyrix, Gonzo_, Perree, Seb, sniperclub01 |
-| 2026-09-17 | Vibe Check | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.00 | 1.00 | 0.57 | 0.04 | 0.57 | +113.5 | 1Cyrix, Gonzo_, Perree, Seb, sniperclub01 |
-| 2026-09-15 | KIS | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.07 | 0.56 | +152.4 | 1Cyrix, Gonzo_, Seb, _MD_, sniperclub01 |
+| 2026-09-18 | fih hou | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.58 | 1.00 | 1.00 | 0.58 | 0.00 | 0.00 | -113.4 | 1Cyrix, Gonzo_, Perree, Seb, sniperclub01 |
+| 2026-09-17 | Vibe Check | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.57 | 1.00 | 1.00 | 0.57 | 0.04 | 0.57 | +113.4 | 1Cyrix, Gonzo_, Perree, Seb, sniperclub01 |
+| 2026-09-15 | KIS | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.56 | 0.07 | 0.56 | +152.5 | 1Cyrix, Gonzo_, Seb, _MD_, sniperclub01 |
 | 2026-09-08 | Trap Castle | L | 1-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.51 | 1.00 | 1.00 | 0.51 | 0.00 | 0.00 | -164.2 | 1Cyrix, FurDaddy, Perree, _MD_, sniperclub01 |
-| 2026-09-06 | LAF | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.06 | 0.50 | +148.3 | 1Cyrix, DJF, FurDaddy, _MD_, sniperclub01 |
-| 2026-09-04 | Kodaks Lettuce | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.04 | 0.48 | +188.4 | 1Cyrix, FurDaddy, TheMrCleanup, _MD_, sniperclub01 |
+| 2026-09-06 | LAF | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.06 | 0.50 | +148.5 | 1Cyrix, DJF, FurDaddy, _MD_, sniperclub01 |
+| 2026-09-04 | Kodaks Lettuce | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.04 | 0.48 | +188.5 | 1Cyrix, FurDaddy, TheMrCleanup, _MD_, sniperclub01 |
 | 2026-09-03 | Propaniacs | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.01 | 0.48 | +165.5 | 1Cyrix, Gonzo_, Perree, _MD_, sniperclub01 |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

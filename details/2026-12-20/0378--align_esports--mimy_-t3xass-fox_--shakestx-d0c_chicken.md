@@ -25,11 +25,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-03 | 18adr | L | 1-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -158.6 | Ch00per, MIMY, RSama, SmoodAimder, fcx |
-| 2026-12-01 | TEAM FENG | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +73.0 | Ch00per, MIMY, RSama, SmoodAimder, fcx |
+| 2026-12-01 | TEAM FENG | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +72.9 | Ch00per, MIMY, RSama, SmoodAimder, fcx |
 | 2026-11-30 | LES VIEUX GARCONS | L | 1-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -114.7 | Ch00per, MIMY, RSama, SmoodAimder, fcx |
 | 2026-11-25 | BANANA PASTE | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +271.2 | Ch00per, MIMY, RSama, SmoodAimder, fcx |
 | 2026-09-06 | OnThaGear | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -201.0 | D0c_Chicken, MIMY, fcx, shakestx, stealthe |
-| 2026-09-04 | Green Grove Retirement | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -140.2 | D0c_Chicken, MIMY, fcx, shakestx, t3xass |
+| 2026-09-04 | Green Grove Retirement | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -140.0 | D0c_Chicken, MIMY, fcx, shakestx, t3xass |
 | 2026-09-02 | WannaBeMovement | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.01 | 0.50 | +167.8 | D0c_Chicken, MIMY, fcx, shakestx, t3xass |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

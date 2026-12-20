@@ -3,11 +3,11 @@ Team Name: MASTER ONE
 Roster: angekk, StaRRRRRk, mdoxSSJ, SADNIELy, haizakz921
 NARS Rank: 98 of 496
 
-Final Rating: 1696.7
+Final Rating: 1697.1
 Seeded Start: 1555.8
-H2H Adjustment: +140.9
+H2H Adjustment: +141.3
 
-Final Rating (1696.7) = Seeded Start (1555.8) + H2H Adjustment (+140.9)
+Final Rating (1697.1) = Seeded Start (1555.8) + H2H Adjustment (+141.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -28,26 +28,26 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-25 | Olympus | L | 0-2 | S59 NA Advanced Central - Playoffs | A | faceit-league | 1.00 | 1.51 | 1.00 | 1.51 | 0.00 | 0.00 | -2.1 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-11-20 | Holy Squid Empire | L | W/O | S59 NA Advanced Central - Regular Season | B | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-18 | Viral Pro | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.98 | 1.43 | 1.00 | 1.41 | 0.17 | 1.41 | +87.4 | 4TAYLOR, STARKGOD, kyoraku013, mdoxZ9, nexxo |
-| 2026-11-13 | AURA Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.95 | 1.43 | 1.00 | 1.36 | 0.00 | 0.00 | -114.3 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-11-13 | AURA Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.95 | 1.43 | 1.00 | 1.36 | 0.00 | 0.00 | -114.2 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-11-11 | firesale | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.94 | 1.43 | 1.00 | 1.34 | 0.13 | 1.34 | +13.8 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-11-06 | Omen Esports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.90 | 1.43 | 1.00 | 1.30 | 0.33 | 1.30 | +13.7 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
-| 2026-11-04 | NineFlyeSports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.43 | 1.00 | 1.28 | 0.17 | 1.28 | +82.0 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-11-04 | NineFlyeSports | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.89 | 1.43 | 1.00 | 1.28 | 0.17 | 1.28 | +82.1 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-10-29 | NuTorious | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.43 | 1.00 | 1.22 | 0.00 | 0.00 | -47.8 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
-| 2026-10-29 | Xiaoma Gaming | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.43 | 1.00 | 1.22 | 0.00 | 0.00 | -111.2 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-10-29 | Xiaoma Gaming | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.85 | 1.43 | 1.00 | 1.22 | 0.00 | 0.00 | -111.1 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-10-28 | Sharp | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.43 | 1.00 | 1.21 | 0.19 | 1.21 | +131.0 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
-| 2026-10-27 | Celestial Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.43 | 1.00 | 1.20 | 0.00 | 0.00 | -78.6 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
-| 2026-10-22 | counterstrike Team | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.43 | 1.00 | 1.15 | 0.22 | 1.15 | +17.4 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-10-27 | Celestial Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.84 | 1.43 | 1.00 | 1.20 | 0.00 | 0.00 | -78.5 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-10-22 | counterstrike Team | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.43 | 1.00 | 1.15 | 0.22 | 1.15 | +17.5 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-10-21 | Endless Esports | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.80 | 1.43 | 1.00 | 1.14 | 0.00 | 0.00 | -182.0 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9, sadnielyy |
-| 2026-10-18 | KODEX | L | 0-1 | NSTLGA Emerald Cup 2026 | B | hltv | 0.78 | 1.58 | 1.00 | 1.24 | 0.00 | 0.00 | -193.5 | core 3/5 |
+| 2026-10-18 | KODEX | L | 0-1 | NSTLGA Emerald Cup 2026 | B | hltv | 0.78 | 1.58 | 1.00 | 1.24 | 0.00 | 0.00 | -193.6 | core 3/5 |
 | 2026-10-16 | Fathom Gaming | W | 1-0 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.76 | 1.43 | 1.00 | 1.10 | 0.40 | 1.10 | +5.5 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-10-15 | Addice | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.76 | 1.43 | 1.00 | 1.09 | 0.00 | 0.00 | -169.2 | 4TAYLOR, STARKGOD, kyoraku013, mdoxZ9, sadnielyy |
-| 2026-09-16 | DOFUS | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.11 | 1.00 | 0.62 | 0.03 | 0.62 | +100.0 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-09-16 | DOFUS | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.11 | 1.00 | 0.62 | 0.03 | 0.62 | +100.1 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-09-12 | Old Meta | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.54 | 1.11 | 1.00 | 0.59 | 0.07 | 0.59 | +110.0 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-09-08 | Saviors United | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.51 | 1.11 | 1.00 | 0.57 | 0.03 | 0.57 | +74.4 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9, sadnielyy |
 | 2026-09-06 | ASYCS KITTENS | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.03 | 0.55 | +6.3 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, sadnielyy |
 | 2026-09-04 | Kinetic | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.54 | 0.08 | 0.54 | +0.2 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, sadnielyy |
 | 2026-08-26 | Down To Frag | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +92.0 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, sadnielyy |
-| 2026-08-21 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.04 | 0.43 | +122.1 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
+| 2026-08-21 | Over Your Head | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.04 | 0.43 | +122.3 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-08-19 | Crimson Vortex | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.09 | 0.41 | +185.8 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-08-14 | Conscious Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -238.9 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |
 | 2026-08-12 | FUELED BY HATE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.04 | 0.36 | +1.7 | 4TAYLOR, STARKGOD, haroldz9-21, kyoraku013, mdoxZ9 |

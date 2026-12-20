@@ -5,7 +5,7 @@ NARS Rank: 158 of 496
 
 Final Rating: 1568.2
 Seeded Start: 1196.3
-H2H Adjustment: +371.9 (capped at +-300, raw +371.8)
+H2H Adjustment: +371.9
 
 Final Rating (1568.2) = Seeded Start (1196.3) + H2H Adjustment (+371.9)
 
@@ -27,12 +27,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-08 | FUELED BY HATE | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.51 | 1.11 | 1.00 | 0.57 | 0.07 | 0.57 | +126.0 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-09-07 | US Navy Esports | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.56 | 0.03 | 0.56 | +227.4 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-08-27 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -122.7 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
-| 2026-08-26 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -118.7 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
-| 2026-08-19 | Exnitas | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.04 | 0.41 | +153.0 | D1m1_bot, Snow8, artinny0, clouwud_ttv, duhman258 |
+| 2026-08-26 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -118.8 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
+| 2026-08-19 | Exnitas | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.04 | 0.41 | +153.1 | D1m1_bot, Snow8, artinny0, clouwud_ttv, duhman258 |
 | 2026-08-14 | 773Revival | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.01 | 0.38 | +111.9 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-08-12 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.01 | 0.36 | +22.8 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-07-31 | Kinetic | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -140.5 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
-| 2026-07-29 | Shaboing Boing Bandits | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -186.3 | D1m1_bot, artinny0, clouwud_ttv, duhman258, not_aware |
+| 2026-07-29 | Shaboing Boing Bandits | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -186.4 | D1m1_bot, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-07-24 | Crimson Vortex | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.05 | 0.22 | +316.5 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-07-22 | ALL IN | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -351.8 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |
 | 2026-07-16 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.15 | 1.10 | 1.00 | 0.17 | 0.02 | 0.17 | +334.3 | Snow8, artinny0, clouwud_ttv, duhman258, not_aware |

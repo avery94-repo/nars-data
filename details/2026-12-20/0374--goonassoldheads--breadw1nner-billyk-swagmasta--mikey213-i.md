@@ -3,11 +3,11 @@ Team Name: GoonAssOldheads
 Roster: BREADW1NNER, Billyk, swagmasta, -mikey213, ItsOcahhs
 NARS Rank: 374 of 496
 
-Final Rating: 1103.3
+Final Rating: 1103.4
 Seeded Start: 1329.4
-H2H Adjustment: -226.1
+H2H Adjustment: -226.0
 
-Final Rating (1103.3) = Seeded Start (1329.4) + H2H Adjustment (-226.1)
+Final Rating (1103.4) = Seeded Start (1329.4) + H2H Adjustment (-226.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-11-20 | No Future Lifes Over | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -15.2 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
+| 2026-11-20 | No Future Lifes Over | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -15.1 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
 | 2026-11-18 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -27.9 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
 | 2026-11-18 | Wiggle Peeks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -43.2 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
 | 2026-11-11 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.07 | 1.00 | +61.1 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-15 | enigma | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -13.5 | -mikey213, BREADW1NNER, Billyk, ItsOcahhs, swagmasta |
 | 2026-10-14 | Saltcrew | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -99.5 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
 | 2026-10-09 | Macs Snacks | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.07 | 0.76 | +279.3 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
-| 2026-10-07 | Top One Percent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -307.7 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
+| 2026-10-07 | Top One Percent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -307.8 | -mikey213, Billyk, ItsOcahhs, swagmasta, zsol |
 | 2026-09-04 | Ninjas In Boxer | L | 1-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -79.9 | -mikey213, 1hemlock, Billyk, ItsOcahhs, swagmasta |
 | 2026-09-02 | 1001 Fragrance | L | 0-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -9.1 | -mikey213, 1hemlock, Billyk, ItsOcahhs, swagmasta |
 | 2026-08-28 | Moniseum | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.02 | 0.44 | +134.8 | -mikey213, 1hemlock, Billyk, ItsOcahhs, swagmasta |
@@ -47,7 +47,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | 929 Arrival Gang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -145.1 | -mikey213, 1hemlock, ItsOcahhs, NorwoodGoonr, swagmasta |
 | 2026-08-06 | unction | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.29 | 1.00 | 1.00 | 0.29 | 0.00 | 0.00 | -128.4 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, nyuuXD |
 | 2026-08-05 | redtyfguhoj | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.00 | 0.00 | -259.5 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, swagmasta |
-| 2026-07-31 | NATIONAL CS UNI | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.03 | 0.25 | +282.5 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, nyuuXD |
+| 2026-07-31 | NATIONAL CS UNI | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.03 | 0.25 | +282.6 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, nyuuXD |
 | 2026-07-29 | Conduit eSports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -62.1 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, swagmasta |
 | 2026-07-22 | MadaNASCAR | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -7.1 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, swagmasta |
 | 2026-07-17 | Epochal Esports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.16 | 1.00 | 1.00 | 0.16 | 0.00 | 0.00 | -354.1 | -mikey213, Billyk, ItsOcahhs, NorwoodGoonr, swagmasta |

@@ -3,11 +3,11 @@ Team Name: The Homies
 Roster: -Stray-, Hawkins, EclipseHB, RustyVibe, mead
 NARS Rank: 187 of 496
 
-Final Rating: 1525.6
+Final Rating: 1525.8
 Seeded Start: 1476.2
-H2H Adjustment: +49.4
+H2H Adjustment: +49.6
 
-Final Rating (1525.6) = Seeded Start (1476.2) + H2H Adjustment (+49.4)
+Final Rating (1525.8) = Seeded Start (1476.2) + H2H Adjustment (+49.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -50,13 +50,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-20 | Wanted Goons | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.32 | 1.00 | 0.51 | 0.00 | 0.00 | -0.0 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-19 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -153.1 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-14 | After Peak | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.05 | 0.38 | +5.2 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
-| 2026-08-13 | counterstrike Team | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.34 | 1.32 | 1.00 | 0.45 | 0.00 | 0.00 | -33.4 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
+| 2026-08-13 | counterstrike Team | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.34 | 1.32 | 1.00 | 0.45 | 0.00 | 0.00 | -33.3 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-07 | Old Dads Banging | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -203.6 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-08-06 | Saltcrew | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.29 | 1.10 | 1.00 | 0.32 | 0.03 | 0.32 | +250.7 | -Stray-, Balto-, EclipseHB, Hawkins, RustyVibe |
 | 2026-07-31 | In Our Prime | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -215.8 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
 | 2026-07-30 | Team Amplus | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.27 | 0.00 | 0.00 | -133.4 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
 | 2026-07-24 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.01 | 0.22 | +31.8 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
 | 2026-07-17 | Real Hustle Club | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -59.1 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
-| 2026-07-15 | Qinorhwat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -353.5 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
+| 2026-07-15 | Qinorhwat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -353.6 | -Stray-, EclipseHB, Hawkins, RustyVibe, mead |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

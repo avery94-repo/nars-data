@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | Texas Orange | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.06 | 0.48 | +146.3 | ChiefTiger, MikkoDude, baporedd, bwom, fredfuckston |
 | 2026-08-26 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -176.7 | ChiefTiger, Ka-o, POOFYz, baporedd, bwom |
 | 2026-08-21 | Solar Gravity | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.01 | 0.43 | +172.7 | ChiefTiger, Ka-o, MikkoDude, baporedd, fredfuckston |
-| 2026-08-19 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -156.6 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
+| 2026-08-19 | Wiggle Peeks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -156.7 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
 | 2026-08-14 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.01 | 0.38 | +132.9 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
 | 2026-08-12 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -14.3 | ChiefTiger, Ka-o, MikkoDude, baporedd, bwom |
 | 2026-08-05 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -128.9 | ChiefTiger, alexpappas, baporedd, bwom, fredfuckston |

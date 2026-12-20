@@ -3,11 +3,11 @@ Team Name: Wuff Widas
 Roster: xSweets, Timbo_S, ThatSlothBoi, Dabe412, -M1as-
 NARS Rank: 111 of 496
 
-Final Rating: 1665.3
+Final Rating: 1665.4
 Seeded Start: 1206.1
-H2H Adjustment: +459.2 (capped at +-300, raw +459.3)
+H2H Adjustment: +459.3
 
-Final Rating (1665.3) = Seeded Start (1206.1) + H2H Adjustment (+459.2)
+Final Rating (1665.4) = Seeded Start (1206.1) + H2H Adjustment (+459.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-16 | Los Pollos Hermanos | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.00 | 0.00 | -130.4 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
+| 2026-09-16 | Los Pollos Hermanos | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.56 | 1.00 | 1.00 | 0.57 | 0.00 | 0.00 | -130.5 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-11 | REMM | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.01 | 0.53 | +121.2 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-09 | Rogue Dungeon | W | 2-1 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +132.5 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |
 | 2026-09-04 | Team Dobeg | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.49 | 0.01 | 0.49 | +142.7 | -M1as-, Dabe412, ThatSlothBoi, Timbo_S, xSweets |

@@ -29,12 +29,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-09-02 | STFDYSAB | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.47 | 1.11 | 1.00 | 0.52 | 0.00 | 0.00 | -105.2 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-27 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.05 | 0.47 | +161.8 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-21 | Saviors United | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -108.4 | -sharp, 1soprano, Lucy, applecat, quacks |
-| 2026-08-19 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -140.5 | -sharp, 1soprano, Lucy, applecat, quacks |
-| 2026-08-14 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -184.5 | -sharp, 1soprano, Lucy, applecat, quacks |
+| 2026-08-19 | ASYCS KITTENS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -140.6 | -sharp, 1soprano, Lucy, applecat, quacks |
+| 2026-08-14 | Team Team Name | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -184.6 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-12 | VOID ALUNE | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.07 | 0.36 | +175.0 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-07 | Binky | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.03 | 0.33 | +97.1 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-08-05 | Square1 | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +3.7 | -sharp, 1soprano, Lucy, applecat, quacks |
-| 2026-07-31 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.03 | 0.28 | +86.6 | -sharp, 1soprano, Lucy, applecat, quacks |
+| 2026-07-31 | Lynnsanity | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.03 | 0.28 | +86.7 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-07-29 | penazoid | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -156.8 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-07-24 | TheMotherLovers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.03 | 0.22 | +319.1 | -sharp, 1soprano, Lucy, applecat, quacks |
 | 2026-07-23 | Kinetic | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -2.3 | -sharp, 1soprano, Lucy, applecat, quacks |

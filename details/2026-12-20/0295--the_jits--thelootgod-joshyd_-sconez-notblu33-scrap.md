@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-12-03 | Skywalk Esports | L | 1-2 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -155.9 | Sconez, ScrappyScrew, Stupidblyat, TheLootGod, notblu33 |
+| 2026-12-03 | Skywalk Esports | L | 1-2 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -155.8 | Sconez, ScrappyScrew, Stupidblyat, TheLootGod, notblu33 |
 | 2026-12-01 | Royal Thieves | W | 2-1 | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +162.5 | JoshyD_, Sconez, ScrappyScrew, Stupidblyat, TheLootGod |
 | 2026-11-23 | bye | W | W/O | S59 NA Open1-8 Central - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-09-09 | REMM | L | 1-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -137.5 | JoshyD_, Sconez, ScrappyScrew, Stupidblyat, notblu33 |

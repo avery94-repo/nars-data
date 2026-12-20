@@ -3,11 +3,11 @@ Team Name: Brothers United
 Roster: forMula_, Omnic, kenNjii, bubs-, XentriQ
 NARS Rank: 473 of 496
 
-Final Rating: 718.3
+Final Rating: 718.2
 Seeded Start: 1109.6
-H2H Adjustment: -391.3 (capped at +-300, raw -391.4)
+H2H Adjustment: -391.4
 
-Final Rating (718.3) = Seeded Start (1109.6) + H2H Adjustment (-391.3)
+Final Rating (718.2) = Seeded Start (1109.6) + H2H Adjustment (-391.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,9 +24,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-07-29 | Lan Bears | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -172.8 | -DavidTK-, Jman_Jman, XentriQ, bubs-, kenNjii |
+| 2026-07-29 | Lan Bears | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -172.9 | -DavidTK-, Jman_Jman, XentriQ, bubs-, kenNjii |
 | 2026-07-24 | GOMI dot CLUB | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -315.1 | A1den, Omnic, XentriQ, bubs-, kenNjii |
-| 2026-07-22 | AML | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.02 | 0.19 | +194.5 | A1den, Omnic, XentriQ, bubs-, kenNjii |
+| 2026-07-22 | AML | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.02 | 0.19 | +194.6 | A1den, Omnic, XentriQ, bubs-, kenNjii |
 | 2026-07-20 | Qup Mana | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.18 | 1.00 | 1.00 | 0.18 | 0.00 | 0.00 | -39.7 | A1den, Omnic, XentriQ, bubs-, kenNjii |
 | 2026-07-15 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -58.2 | -DavidTK-, Omnic, XentriQ, forMula_, kenNjii |
 

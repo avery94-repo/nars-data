@@ -3,11 +3,11 @@ Team Name: Strictly Business
 Roster: Brutalist, Nov11, Flood_, -jK_, samichenn
 NARS Rank: 204 of 496
 
-Final Rating: 1491.4
+Final Rating: 1491.5
 Seeded Start: 1228.2
-H2H Adjustment: +263.2
+H2H Adjustment: +263.3
 
-Final Rating (1491.4) = Seeded Start (1228.2) + H2H Adjustment (+263.2)
+Final Rating (1491.5) = Seeded Start (1228.2) + H2H Adjustment (+263.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400

@@ -3,11 +3,11 @@ Team Name: SwagMonkeyHats
 Roster: tylerCO_, -Solus, Ruttsu, Ashton, wreqqs
 NARS Rank: 379 of 496
 
-Final Rating: 1092.9
+Final Rating: 1093.0
 Seeded Start: 1375.7
-H2H Adjustment: -282.8
+H2H Adjustment: -282.7
 
-Final Rating (1092.9) = Seeded Start (1375.7) + H2H Adjustment (-282.8)
+Final Rating (1093.0) = Seeded Start (1375.7) + H2H Adjustment (-282.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -34,11 +34,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-28 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.09 | 0.90 | +87.0 | -Solus, Ashton, Ruttsu, scigley, tylerCO_ |
 | 2026-10-26 | Cadillac F1 eSports Team | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.83 | 1.06 | 1.00 | 0.88 | 0.06 | 0.88 | +2.5 | -Solus, Ashton, Ruttsu, scigley, tylerCO_ |
 | 2026-10-21 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.08 | 0.85 | +308.9 | -Solus, Ashton, Ruttsu, scigley, tylerCO_ |
-| 2026-10-14 | Asoka | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -1.1 | -Solus, Ashton, Ruttsu, scigley, tylerCO_ |
-| 2026-10-09 | Top One Percent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -110.7 | -Solus, Ashton, Chenpion, scigley, tylerCO_ |
+| 2026-10-14 | Asoka | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -1.0 | -Solus, Ashton, Ruttsu, scigley, tylerCO_ |
+| 2026-10-09 | Top One Percent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -110.8 | -Solus, Ashton, Chenpion, scigley, tylerCO_ |
 | 2026-10-07 | Macs Snacks | W | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-09-27 | MadaNASCAR | L | 0-1 | NA Revival | C | faceit-tournament | 0.64 | 1.24 | 1.00 | 0.79 | 0.00 | 0.00 | -96.9 | -Solus, Ruttsu, S1ickkkkk, tylerCO_, wreqqs |
-| 2026-09-26 | ASCEND | W | W/O | SOFLO SLAM 3 | C | faceit-tournament | 0.64 | 1.33 | 1.00 | 0.85 | 0.17 | 0.85 | +206.2 | -Solus, Ruttsu, S1ickkkkk, tylerCO_, wreqqs |
+| 2026-09-27 | MadaNASCAR | L | 0-1 | NA Revival | C | faceit-tournament | 0.64 | 1.24 | 1.00 | 0.79 | 0.00 | 0.00 | -97.0 | -Solus, Ruttsu, S1ickkkkk, tylerCO_, wreqqs |
+| 2026-09-26 | ASCEND | W | W/O | SOFLO SLAM 3 | C | faceit-tournament | 0.64 | 1.33 | 1.00 | 0.85 | 0.17 | 0.85 | +206.4 | -Solus, Ruttsu, S1ickkkkk, tylerCO_, wreqqs |
 | 2026-09-06 | STFDYSAB | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.00 | 0.00 | -23.7 | -Solus, Ashton, Chenpion, Ruttsu, tylerCO_ |
 | 2026-09-02 | Sassy Sunshines | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.47 | 1.11 | 1.00 | 0.52 | 0.00 | 0.00 | -8.0 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
 | 2026-08-28 | ALL IN | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -92.6 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
@@ -46,13 +46,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-21 | 91AshLiu | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -208.1 | -Solus, Ashton, Chenpion, tylerCO_, wreqqs |
 | 2026-08-19 | GOOZPEEK | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.05 | 0.41 | +53.2 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
 | 2026-08-17 | crescent | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.36 | 1.10 | 1.00 | 0.40 | 0.02 | 0.40 | +241.4 | -Solus, Ashton, Ruttsu, S1ickkkkk, tylerCO_ |
-| 2026-08-12 | Yogaball Frags | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -217.8 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
+| 2026-08-12 | Yogaball Frags | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -217.9 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
 | 2026-08-05 | Second Nature | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +204.0 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
-| 2026-07-31 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +262.5 | -Solus, Ashton, Ruttsu, S1ickkkkk, tylerCO_ |
+| 2026-07-31 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +262.6 | -Solus, Ashton, Ruttsu, S1ickkkkk, tylerCO_ |
 | 2026-07-29 | FUELED BY HATE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -42.3 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
-| 2026-07-24 | Pugging4Pumpkin | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -213.3 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
-| 2026-07-22 | OnlyFans | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -238.6 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
+| 2026-07-24 | Pugging4Pumpkin | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -213.4 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
+| 2026-07-22 | OnlyFans | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -238.7 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
 | 2026-07-17 | Kinetic | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -226.1 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
-| 2026-07-15 | Conscious Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.02 | 0.16 | +184.4 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
+| 2026-07-15 | Conscious Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.02 | 0.16 | +184.5 | -Solus, Ashton, Ruttsu, tylerCO_, wreqqs |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

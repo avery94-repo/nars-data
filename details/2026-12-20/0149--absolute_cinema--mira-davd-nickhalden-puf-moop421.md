@@ -3,11 +3,11 @@ Team Name: absolute cinema
 Roster: mira, davd, NICKHALDEN, puf, Moop421
 NARS Rank: 149 of 496
 
-Final Rating: 1584.0
+Final Rating: 1584.6
 Seeded Start: 1230.5
-H2H Adjustment: +353.5
+H2H Adjustment: +354.1
 
-Final Rating (1584.0) = Seeded Start (1230.5) + H2H Adjustment (+353.5)
+Final Rating (1584.6) = Seeded Start (1230.5) + H2H Adjustment (+354.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,16 +24,16 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-15 | Kairo | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.15 | 1.00 | 0.64 | 0.00 | 0.00 | -81.3 | Moop421, NICKHALDEN, kevin, mira, puf |
-| 2026-09-12 | UnitedStatesArmy Esports | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.54 | 1.15 | 1.00 | 0.62 | 0.03 | 0.62 | +81.2 | Moop421, NICKHALDEN, davd, mira, puf |
-| 2026-09-06 | FLOW STATE | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.00 | 0.00 | -70.5 | Moop421, NICKHALDEN, chevyus1, davd, kevin |
-| 2026-09-04 | enigma | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.11 | 0.56 | +93.4 | Moop421, NICKHALDEN, davd, mira, puf |
-| 2026-08-28 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -222.5 | Moop421, NICKHALDEN, chevyus1, mira, puf |
-| 2026-08-26 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -146.6 | Moop421, NICKHALDEN, davd, mira, puf |
-| 2026-08-21 | noname | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -102.8 | Moop421, NICKHALDEN, davd, mira, puf |
-| 2026-08-19 | Kairo | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.07 | 0.41 | +4.0 | Moop421, NICKHALDEN, davd, mira, puf |
-| 2026-08-14 | Sedated | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.03 | 0.38 | +7.4 | Moop421, NICKHALDEN, chevyus1, davd, puf |
-| 2026-08-12 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -20.2 | Moop421, NICKHALDEN, chevyus1, davd, puf |
+| 2026-09-15 | Kairo | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.56 | 1.15 | 1.00 | 0.64 | 0.00 | 0.00 | -81.5 | Moop421, NICKHALDEN, kevin, mira, puf |
+| 2026-09-12 | UnitedStatesArmy Esports | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.54 | 1.15 | 1.00 | 0.62 | 0.03 | 0.62 | +81.1 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-09-06 | FLOW STATE | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.00 | 0.00 | -70.7 | Moop421, NICKHALDEN, chevyus1, davd, kevin |
+| 2026-09-04 | enigma | W | 2-0 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.11 | 0.56 | +93.1 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-08-28 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -222.8 | Moop421, NICKHALDEN, chevyus1, mira, puf |
+| 2026-08-26 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -146.4 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-08-21 | noname | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -103.3 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-08-19 | Kairo | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.07 | 0.41 | +3.9 | Moop421, NICKHALDEN, davd, mira, puf |
+| 2026-08-14 | Sedated | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.03 | 0.38 | +7.3 | Moop421, NICKHALDEN, chevyus1, davd, puf |
+| 2026-08-12 | Hairy Scary Bandits | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -18.0 | Moop421, NICKHALDEN, chevyus1, davd, puf |
 | 2026-08-07 | Qinorhwat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +0.7 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-08-05 | my life be like | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.12 | 0.31 | +196.6 | Moop421, NICKHALDEN, davd, mira, puf |
 | 2026-07-31 | TenToesDown | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.02 | 0.28 | +203.9 | Moop421, NICKHALDEN, davd, mira, puf |

@@ -3,11 +3,11 @@ Team Name: NoPrac
 Roster: destind2lose, MrOllie200, SirOdawg, Mythik, Shoodyman
 NARS Rank: 228 of 496
 
-Final Rating: 1447.3
+Final Rating: 1447.4
 Seeded Start: 1203.6
-H2H Adjustment: +243.7
+H2H Adjustment: +243.8
 
-Final Rating (1447.3) = Seeded Start (1203.6) + H2H Adjustment (+243.7)
+Final Rating (1447.4) = Seeded Start (1203.6) + H2H Adjustment (+243.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-10 | Kevin James Fan Club | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.00 | 0.00 | -40.5 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
 | 2026-09-08 | D1NK Esports | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.51 | 1.00 | 1.00 | 0.51 | 0.04 | 0.51 | +114.1 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
-| 2026-09-06 | Anchors Anonymous | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.02 | 0.50 | +123.8 | MrOllie200, Rennerr, SirOdawg, destind2lose, piK |
+| 2026-09-06 | Anchors Anonymous | W | 2-0 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.02 | 0.50 | +123.9 | MrOllie200, Rennerr, SirOdawg, destind2lose, piK |
 | 2026-09-02 | The Sweepers | L | 1-2 | S58 NA Intermediate Central - Playoffs B | B | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -122.1 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
 | 2026-08-28 | Kevin James Fan Club | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -43.5 | MrOllie200, Shoodyman, SirOdawg, destind2lose, piK |
 | 2026-08-26 | We Play Naked | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.04 | 0.42 | +124.9 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
@@ -36,7 +36,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | SixSevenZaZa | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.01 | 0.33 | +5.0 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
 | 2026-08-07 | After Hours | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.01 | 0.30 | +129.4 | MrOllie200, Mythik, Rennerr, SirOdawg, piK |
 | 2026-07-29 | Costco Family | W | 1-0 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +231.3 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
-| 2026-07-29 | UltimateDarklordWizardz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -127.7 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
+| 2026-07-29 | UltimateDarklordWizardz | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -127.6 | MrOllie200, Mythik, Shoodyman, SirOdawg, destind2lose |
 | 2026-07-25 | JPG | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.21 | 1.00 | 1.00 | 0.21 | 0.00 | 0.00 | -55.8 | MrOllie200, Mythik, SirOdawg, destind2lose, piK |
 | 2026-07-22 | Midwest Farmers | L | 0-1 | S58 NA Intermediate B - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -85.6 | MrOllie200, Rennerr, Shoodyman, SirOdawg, destind2lose |
 

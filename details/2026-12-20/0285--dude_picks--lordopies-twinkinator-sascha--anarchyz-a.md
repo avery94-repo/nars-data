@@ -3,11 +3,11 @@ Team Name: Dude Picks
 Roster: LordOPies, twinkinator, sascha, -Anarchyz, AGN
 NARS Rank: 285 of 496
 
-Final Rating: 1334.6
+Final Rating: 1334.8
 Seeded Start: 1420.9
-H2H Adjustment: -86.3
+H2H Adjustment: -86.1
 
-Final Rating (1334.6) = Seeded Start (1420.9) + H2H Adjustment (-86.3)
+Final Rating (1334.8) = Seeded Start (1420.9) + H2H Adjustment (-86.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -31,13 +31,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-18 | Team Amplus | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -27.5 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
 | 2026-11-13 | 5Frag Gaming | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.15 | 1.01 | +112.7 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
 | 2026-11-06 | noname | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -5.7 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
-| 2026-11-04 | DingTone | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -124.1 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
+| 2026-11-04 | DingTone | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -124.2 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
 | 2026-10-30 | Exnitas | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.09 | 0.91 | +41.6 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
 | 2026-10-27 | Macs Snacks | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.09 | 0.89 | +1.0 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
-| 2026-10-21 | UltimateDarklordWizardz | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.18 | 0.85 | +165.4 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
-| 2026-10-14 | puggin4seb | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -188.3 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
+| 2026-10-21 | UltimateDarklordWizardz | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.18 | 0.85 | +165.5 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
+| 2026-10-14 | puggin4seb | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -188.4 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
 | 2026-10-09 | Florida Man | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.06 | 0.76 | +105.5 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
-| 2026-10-07 | Binky | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -328.4 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
+| 2026-10-07 | Binky | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -328.5 | -Anarchyz, Acheron, LordOPies, Zazz_, twinkinator |
 | 2026-09-10 | GeneticDiff | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.15 | 1.00 | 0.61 | 0.00 | 0.00 | -76.0 | -Anarchyz, LordOPies, rise, sascha, twinkinator |
 | 2026-09-08 | Bird Lickers | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.51 | 1.15 | 1.00 | 0.59 | 0.03 | 0.59 | +109.9 | -Anarchyz, LordOPies, rise, sascha, twinkinator |
 | 2026-09-06 | ThirdSite | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.10 | 0.57 | +115.4 | -Anarchyz, LordOPies, rise, sascha, twinkinator |

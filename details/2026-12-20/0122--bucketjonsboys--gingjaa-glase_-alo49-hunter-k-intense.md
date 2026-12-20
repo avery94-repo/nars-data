@@ -3,17 +3,17 @@ Team Name: BucketJonsBoys
 Roster: Gingjaa, glase_, Alo49, hunter-k, Intense
 NARS Rank: 122 of 496
 
-Final Rating: 1645.2
-Seeded Start: 1557.5
-H2H Adjustment: +87.7
+Final Rating: 1645.4
+Seeded Start: 1557.8
+H2H Adjustment: +87.6
 
-Final Rating (1645.2) = Seeded Start (1557.5) + H2H Adjustment (+87.7)
+Final Rating (1645.4) = Seeded Start (1557.8) + H2H Adjustment (+87.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.327 x 1400 = 1557.5
+                = 1100 + 0.327 x 1400 = 1557.8
 
-seed_factor 0.327 = 0.25 x Tier Exposure (0.269) + 0.50 x Quality Wins (0.185) + 0.25 x Opponent Network (0.668)
+seed_factor 0.327 = 0.25 x Tier Exposure (0.269) + 0.50 x Quality Wins (0.185) + 0.25 x Opponent Network (0.669)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -30,28 +30,28 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-23 | bye | W | W/O | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-20 | offBalance | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.16 | 1.06 | +88.8 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-11-18 | Kairo | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -9.3 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-11-17 | VOID ALUNE | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.19 | 1.04 | +154.1 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-11-11 | Shadow Wizard Money Gang | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.13 | 1.00 | +103.4 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-11-17 | VOID ALUNE | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.19 | 1.04 | +154.0 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-11-11 | Shadow Wizard Money Gang | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.12 | 1.00 | +103.4 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-11-04 | Goyim Gladiators | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.14 | 0.95 | +208.1 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-10-30 | dogwater | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.08 | 0.91 | +17.0 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-10-21 | DESPAIR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -1.1 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-10-21 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -280.8 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-10-21 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -280.9 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-10-14 | Epochal Esports | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.10 | 0.80 | +3.6 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-10-09 | Parallax | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.10 | 0.76 | +4.7 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-10-07 | MakeYouSayLate | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -133.3 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-09-21 | Addice | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.60 | 1.55 | 1.00 | 0.92 | 0.00 | 0.00 | -56.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-09-21 | Addice | L | 1-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.60 | 1.55 | 1.00 | 0.93 | 0.00 | 0.00 | -56.6 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-09-16 | Olympus | L | 0-2 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.56 | 1.55 | 1.00 | 0.87 | 0.00 | 0.00 | -5.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-09-14 | EMPIRE | W | 2-0 | CROSSFIRE Season 6 - Playoffs | B | faceit-tournament | 0.55 | 1.55 | 1.00 | 0.85 | 0.64 | 0.85 | +91.4 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-09-12 | EMPIRE | W | 2-0 | Playoff - CROSSFIRE Season 6 | B | faceit-tournament | 0.54 | 1.50 | 1.00 | 0.81 | 0.61 | 0.00 | +138.3 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-09-10 | Read You Like a Kindle | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.15 | 1.00 | 0.60 | 0.00 | 0.00 | -126.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-09-07 | counterstrike Team | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.50 | 1.35 | 1.00 | 0.68 | 0.13 | 0.68 | +98.4 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-09-10 | Read You Like a Kindle | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.15 | 1.00 | 0.60 | 0.00 | 0.00 | -126.7 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-09-07 | counterstrike Team | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.50 | 1.35 | 1.00 | 0.68 | 0.13 | 0.68 | +98.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-09-04 | AURA Esports | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.00 | 0.00 | -136.9 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-09-03 | FarmVille | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.64 | 0.00 | 0.00 | -6.6 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-09-02 | Elusive | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.47 | 1.35 | 1.00 | 0.63 | 0.37 | 0.63 | +259.9 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-09-03 | FarmVille | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.64 | 0.00 | 0.00 | -6.4 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-09-02 | Elusive | W | 2-0 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.47 | 1.35 | 1.00 | 0.64 | 0.37 | 0.64 | +260.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-08-28 | SAFIR | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.49 | 0.03 | 0.49 | +132.8 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-08-26 | Solar Gravity | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +52.8 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-08-21 | Texas Orange | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.05 | 0.43 | +156.6 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-08-19 | Braindead | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.00 | 0.00 | -270.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-08-19 | Braindead | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -270.5 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-08-13 | juked | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.00 | 0.00 | -152.3 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-08-12 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.01 | 0.36 | +6.0 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-08-07 | Wiggle Peeks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.05 | 0.33 | +2.1 | Alo49, Gingjaa, Intense, glase_, hunter-k |
@@ -59,7 +59,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-31 | Podular Robotics | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -9.6 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-07-29 | No Leaders Please | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -25.3 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 | 2026-07-24 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.01 | 0.22 | +8.7 | Alo49, Gingjaa, Intense, glase_, hunter-k |
-| 2026-07-22 | In Our Prime | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.21 | +54.5 | -EVZ-, Alo49, Intense, glase_, hunter-k |
-| 2026-07-17 | ThirdSite | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -325.7 | Alo49, Gingjaa, Intense, glase_, hunter-k |
+| 2026-07-22 | In Our Prime | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.21 | +54.4 | -EVZ-, Alo49, Intense, glase_, hunter-k |
+| 2026-07-17 | ThirdSite | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -325.8 | Alo49, Gingjaa, Intense, glase_, hunter-k |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

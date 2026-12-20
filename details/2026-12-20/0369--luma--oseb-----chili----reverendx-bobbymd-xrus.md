@@ -26,10 +26,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-05 | Boorsok | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -93.1 | Beyjounn, LennyOnPC, ReverendX, mayhemR, oSeb- |
 | 2026-12-01 | CRN Gaming | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -118.0 | Beyjounn, P33k-A-B00, ReverendX, mayhemR, oSeb- |
-| 2026-11-29 | Helios | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +277.1 | Beyjounn, LennyOnPC, P33k-A-B00, ReverendX, mayhemR |
+| 2026-11-29 | Helios | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +277.0 | Beyjounn, LennyOnPC, P33k-A-B00, ReverendX, mayhemR |
 | 2026-11-23 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
-| 2026-09-08 | Guangzhou Loong Lions | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.56 | 0.00 | 0.00 | -168.4 | P33k-A-B00, ReverendX, bobbymd, oSeb-, xRusty- |
-| 2026-09-07 | Cause and Effect Gaming | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.50 | 1.09 | 1.00 | 0.55 | 0.04 | 0.55 | +90.5 | P33k-A-B00, ReverendX, bobbymd, oSeb-, xRusty- |
+| 2026-09-08 | Guangzhou Loong Lions | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.56 | 0.00 | 0.00 | -168.2 | P33k-A-B00, ReverendX, bobbymd, oSeb-, xRusty- |
+| 2026-09-07 | Cause and Effect Gaming | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.50 | 1.09 | 1.00 | 0.55 | 0.04 | 0.55 | +90.6 | P33k-A-B00, ReverendX, bobbymd, oSeb-, xRusty- |
 | 2026-09-05 | Without a Roof | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.50 | 1.09 | 1.00 | 0.54 | 0.00 | 0.00 | -0.0 | P33k-A-B00, ReverendX, mayhemR, oSeb-, xRusty- |
 | 2026-07-14 | FLOW STATE | L | 0-2 | Counter Strike 2 at 2026 Esports Nations Cup: United States of America | C | faceit-tournament | 0.14 | 1.34 | 1.00 | 0.19 | 0.00 | 0.00 | -43.3 | P33k-A-B00, ReverendX, bobbymd, oSeb-, xRusty- |
 

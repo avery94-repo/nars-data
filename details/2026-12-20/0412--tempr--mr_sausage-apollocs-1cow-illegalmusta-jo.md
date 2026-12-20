@@ -26,13 +26,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-06 | DKR Esports | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.00 | 0.00 | -0.5 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-09-02 | teamington | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.47 | 1.15 | 1.00 | 0.54 | 0.00 | 0.00 | -9.5 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, smbba |
-| 2026-08-26 | SAFIR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -80.7 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
+| 2026-08-26 | SAFIR | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -80.8 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-08-24 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.41 | 1.10 | 1.00 | 0.45 | 0.00 | 0.00 | -121.0 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-08-19 | SquadUp | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -148.6 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
-| 2026-08-13 | Braindead | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.01 | 0.37 | +68.8 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
+| 2026-08-13 | Braindead | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.01 | 0.37 | +68.9 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-08-07 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -221.2 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-08-05 | Kurrupted Mindz | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.01 | 0.31 | +0.5 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
-| 2026-07-31 | No Leaders Please | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.04 | 0.28 | +316.0 | 1cow, IllegalMusta, Mr_Sausage, joebert999, smbba |
+| 2026-07-31 | No Leaders Please | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.04 | 0.28 | +316.1 | 1cow, IllegalMusta, Mr_Sausage, joebert999, smbba |
 | 2026-07-29 | absolute cinema | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -129.5 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-07-24 | AURA Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -28.3 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |
 | 2026-07-22 | BONK | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -303.5 | 1cow, ApolloCS, IllegalMusta, Mr_Sausage, joebert999 |

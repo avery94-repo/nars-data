@@ -3,11 +3,11 @@ Team Name: Casipanther
 Roster: Seraphimnoob, Croissannt, BreadPanther, Amat3rasucfa, PureWhite
 NARS Rank: 479 of 496
 
-Final Rating: 704.8
+Final Rating: 704.9
 Seeded Start: 1132.3
-H2H Adjustment: -427.5 (capped at +-300, raw -427.4)
+H2H Adjustment: -427.4 (capped at +-300, raw -427.3)
 
-Final Rating (704.8) = Seeded Start (1132.3) + H2H Adjustment (-427.5)
+Final Rating (704.9) = Seeded Start (1132.3) + H2H Adjustment (-427.4)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -35,9 +35,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | Epochal Esports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -14.3 | Amat3rasucfa, BreadPanther, Croissannt, SleepyNooby, ZhuA1 |
 | 2026-08-07 | ItAintOverYet | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -164.5 | BreadPanther, Croissannt, PureWhite, ZhuA1, _OIOI_ |
 | 2026-08-05 | FourStrokeGang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +183.3 | BreadPanther, Croissannt, PureWhite, SleepyNooby, ZhuA1 |
-| 2026-07-31 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -44.0 | BreadPanther, Croissannt, PureWhite, SleepyNooby, ZhuA1 |
+| 2026-07-31 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.00 | 0.00 | -43.9 | BreadPanther, Croissannt, PureWhite, SleepyNooby, ZhuA1 |
 | 2026-07-29 | 929 Arrival Gang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -56.4 | Amat3rasucfa, BreadPanther, Croissannt, PureWhite, ZhuA1 |
-| 2026-07-24 | Team Deathgrip | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -377.1 | Amat3rasucfa, BreadPanther, PureWhite, SleepyNooby, ZhuA1 |
+| 2026-07-24 | Team Deathgrip | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -377.2 | Amat3rasucfa, BreadPanther, PureWhite, SleepyNooby, ZhuA1 |
 | 2026-07-22 | 37U Passion | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.19 | +139.5 | Amat3rasucfa, BreadPanther, Croissannt, PureWhite, SleepyNooby |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

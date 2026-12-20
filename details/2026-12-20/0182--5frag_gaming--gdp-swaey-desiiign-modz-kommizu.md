@@ -3,11 +3,11 @@ Team Name: 5Frag Gaming
 Roster: gDP, Swaey, Desiiign, modz, kommizu
 NARS Rank: 182 of 496
 
-Final Rating: 1534.1
+Final Rating: 1534.3
 Seeded Start: 1479.4
-H2H Adjustment: +54.7
+H2H Adjustment: +54.9
 
-Final Rating (1534.1) = Seeded Start (1479.4) + H2H Adjustment (+54.7)
+Final Rating (1534.3) = Seeded Start (1479.4) + H2H Adjustment (+54.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -31,23 +31,23 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-25 | DadDick Esports | W | 2-1 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.16 | 1.10 | +20.4 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-11-20 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.00 | 0.00 | -81.5 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-11-18 | GOOZPEEK | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.13 | 1.05 | +112.7 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-11-13 | Dude Picks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -110.3 | Desiiign, Vior, gDP, kommizu, modz |
+| 2026-11-13 | Dude Picks | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -110.4 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-11-12 | Kaos | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.12 | 1.00 | +55.4 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-11-06 | Armored Talent | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.14 | 0.96 | +27.0 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-11-04 | Spin da block | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -89.2 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-10-30 | Midwest Farmers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.09 | 0.91 | +11.3 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-10-28 | Binky | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -108.6 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-10-27 | No Future Lifes Over | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.12 | 0.89 | +116.9 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-10-21 | WhalersOnDaMoon | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -103.7 | Desiiign, SwayFN, Vior, kommizu, modz |
+| 2026-10-27 | No Future Lifes Over | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.12 | 0.89 | +117.0 | Desiiign, Vior, gDP, kommizu, modz |
+| 2026-10-21 | WhalersOnDaMoon | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -103.8 | Desiiign, SwayFN, Vior, kommizu, modz |
 | 2026-10-16 | Chopped | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.12 | 0.81 | +25.4 | Desiiign, SwayFN, Vior, kommizu, modz |
 | 2026-10-14 | The Homies | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.15 | 0.80 | +5.4 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-10-09 | Kinetic | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.12 | 0.00 | +95.2 | Desiiign, Vior, gDP, kommizu, modz |
+| 2026-10-09 | Kinetic | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.12 | 0.00 | +95.1 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-10-07 | DESPAIR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -58.0 | Desiiign, Vior, gDP, kommizu, modz |
 | 2026-09-08 | OnlyFans | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.51 | 1.11 | 1.00 | 0.57 | 0.00 | 0.00 | -32.1 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-09-06 | Binky | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.05 | 0.55 | +10.3 | Desiiign, SwayFN, Vior, gDP, kommizu |
-| 2026-09-04 | Evil Reunion | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.54 | 0.00 | 0.00 | -91.3 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-09-02 | Entertainment Cheese | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.47 | 1.11 | 1.00 | 0.52 | 0.09 | 0.52 | +74.8 | Desiiign, Vior, gDP, kommizu, modz |
-| 2026-08-28 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.17 | 0.48 | +223.9 | SwayFN, Vior, gDP, kommizu, modz |
+| 2026-09-06 | Binky | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.05 | 0.55 | +10.2 | Desiiign, SwayFN, Vior, gDP, kommizu |
+| 2026-09-04 | Evil Reunion | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.54 | 0.00 | 0.00 | -91.4 | Desiiign, Vior, gDP, kommizu, modz |
+| 2026-09-02 | Entertainment Cheese | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.47 | 1.11 | 1.00 | 0.52 | 0.09 | 0.52 | +74.7 | Desiiign, Vior, gDP, kommizu, modz |
+| 2026-08-28 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.17 | 0.48 | +224.1 | SwayFN, Vior, gDP, kommizu, modz |
 | 2026-08-26 | Kinetic | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.07 | 0.47 | +153.9 | SwayFN, Vior, gDP, kommizu, modz |
 | 2026-08-19 | gooshedd | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.01 | 0.41 | +145.5 | SwayFN, Vior, gDP, kommizu, modz |
 | 2026-08-12 | Macs Snacks | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -188.8 | SwayFN, Vior, gDP, kommizu, modz |

@@ -3,15 +3,15 @@ Team Name: FUELED BY HATE
 Roster: Jiff, claasic, CHAMONE, YaboDuulio, bxdEMON
 NARS Rank: 297 of 496
 
-Final Rating: 1316.6
-Seeded Start: 1227.4
+Final Rating: 1316.7
+Seeded Start: 1227.5
 H2H Adjustment: +89.2
 
-Final Rating (1316.6) = Seeded Start (1227.4) + H2H Adjustment (+89.2)
+Final Rating (1316.7) = Seeded Start (1227.5) + H2H Adjustment (+89.2)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.091 x 1400 = 1227.4
+                = 1100 + 0.091 x 1400 = 1227.5
 
 seed_factor 0.091 = 0.25 x Tier Exposure (0.117) + 0.50 x Quality Wins (0.015) + 0.25 x Opponent Network (0.217)
 
@@ -24,12 +24,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-10-09 | It Doesnt Matter | W | 1-0 | S59 NA Main B - Regular Season | C | faceit-league | 0.72 | 1.00 | 1.00 | 0.72 | 0.06 | 0.72 | +37.1 | CHAMONE, Swifter, YaboDuulio, claasic, wreqqs |
-| 2026-09-11 | North Forge | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.53 | 1.35 | 1.00 | 0.71 | 0.00 | 0.00 | -0.1 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
+| 2026-10-09 | It Doesnt Matter | W | 1-0 | S59 NA Main B - Regular Season | C | faceit-league | 0.72 | 1.00 | 1.00 | 0.72 | 0.06 | 0.72 | +37.2 | CHAMONE, Swifter, YaboDuulio, claasic, wreqqs |
+| 2026-09-11 | North Forge | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.53 | 1.35 | 1.00 | 0.72 | 0.00 | 0.00 | -0.1 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
 | 2026-09-09 | UltimateDarklordWizardz | L | 1-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.52 | 1.35 | 1.00 | 0.70 | 0.00 | 0.00 | -22.2 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
-| 2026-09-08 | F1lthy Puggers | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.51 | 1.11 | 1.00 | 0.57 | 0.00 | 0.00 | -122.2 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
-| 2026-09-06 | The Skins | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.03 | 0.55 | +165.4 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
-| 2026-09-03 | Phantom Sense | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.64 | 0.00 | 0.00 | -0.7 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
+| 2026-09-08 | F1lthy Puggers | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.51 | 1.11 | 1.00 | 0.57 | 0.00 | 0.00 | -122.3 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
+| 2026-09-06 | The Skins | W | 2-1 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.03 | 0.55 | +165.5 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
+| 2026-09-03 | Phantom Sense | L | 0-2 | Group Stage - CROSSFIRE Season 6 | B | faceit-tournament | 0.48 | 1.35 | 1.00 | 0.65 | 0.00 | 0.00 | -0.7 | CHAMONE, ILYSM, Swifter, YaboDuulio, claasic |
 | 2026-09-02 | Over Your Head | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.47 | 1.11 | 1.00 | 0.52 | 0.00 | 0.00 | -2.3 | CHAMONE, ILYSM, Jiff, YaboDuulio, claasic |
 | 2026-08-26 | Saviors United | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -89.6 | CHAMONE, ILYSM, Jiff, YaboDuulio, claasic |
 | 2026-08-21 | Manx Recovery Program | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -110.6 | CHAMONE, ILYSM, Jiff, YaboDuulio, claasic |

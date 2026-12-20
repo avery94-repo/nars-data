@@ -3,15 +3,15 @@ Team Name: Abusement Park
 Roster: -HuNTeR-, t4urtus, dyragu, -copey, LaRoLdInHo
 NARS Rank: 246 of 496
 
-Final Rating: 1403.9
-Seeded Start: 1210.5
-H2H Adjustment: +193.4
+Final Rating: 1404.0
+Seeded Start: 1210.4
+H2H Adjustment: +193.6
 
-Final Rating (1403.9) = Seeded Start (1210.5) + H2H Adjustment (+193.4)
+Final Rating (1404.0) = Seeded Start (1210.4) + H2H Adjustment (+193.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.079 x 1400 = 1210.5
+                = 1100 + 0.079 x 1400 = 1210.4
 
 seed_factor 0.079 = 0.25 x Tier Exposure (0.051) + 0.50 x Quality Wins (0.019) + 0.25 x Opponent Network (0.226)
 
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-10 | SAFIR | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.52 | 1.15 | 1.00 | 0.60 | 0.00 | 0.00 | -63.2 | -HuNTeR-, -Nozzy, -copey, LaRoLdInHo, dyragu |
-| 2026-09-06 | AURA Esports | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.00 | 0.00 | -161.0 | -HuNTeR-, -copey, LaRoLdInHo, den1s, dyragu |
+| 2026-09-06 | AURA Esports | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.50 | 1.15 | 1.00 | 0.57 | 0.00 | 0.00 | -160.9 | -HuNTeR-, -copey, LaRoLdInHo, den1s, dyragu |
 | 2026-09-04 | TenToesDown | W | 2-1 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.48 | 1.15 | 1.00 | 0.56 | 0.04 | 0.56 | +29.3 | -HuNTeR-, -copey, GordiBoi, LaRoLdInHo, dyragu |
 | 2026-08-26 | PASSION | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.05 | 0.47 | +125.2 | -HuNTeR-, -copey, LaRoLdInHo, den1s, dyragu |
 | 2026-08-21 | Real Hustle Club | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.02 | 0.43 | +26.9 | -HuNTeR-, -copey, LaRoLdInHo, dyragu, t4urtus |

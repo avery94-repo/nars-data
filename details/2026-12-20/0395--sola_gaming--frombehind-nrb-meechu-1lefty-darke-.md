@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-27 | Axial | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.43 | 1.00 | 0.62 | 0.29 | 0.62 | +268.4 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
+| 2026-08-27 | Axial | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.43 | 1.00 | 0.62 | 0.29 | 0.62 | +268.5 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-08-26 | firesale | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.42 | 1.43 | 1.00 | 0.61 | 0.00 | 0.00 | -0.9 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-08-19 | Shimmer | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.43 | 1.00 | 0.54 | 0.00 | 0.00 | -0.1 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-08-14 | New Legends | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.34 | 1.43 | 1.00 | 0.49 | 0.00 | 0.00 | -0.2 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
@@ -35,6 +35,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-24 | Xiaoma Gaming | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.43 | 1.00 | 0.29 | 0.00 | 0.00 | -59.7 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-07-22 | EXODIA | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.43 | 1.00 | 0.27 | 0.00 | 0.00 | -169.3 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 | 2026-07-16 | Desi Boyz | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.15 | 1.43 | 1.00 | 0.22 | 0.00 | 0.00 | -79.5 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
-| 2026-07-15 | Holly Molly | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.14 | 1.43 | 1.00 | 0.21 | 0.06 | 0.21 | +388.4 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
+| 2026-07-15 | Holly Molly | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.14 | 1.43 | 1.00 | 0.21 | 0.06 | 0.21 | +388.5 | 1LEFTY, Darke-, FromBehind, Meechu, nrb |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

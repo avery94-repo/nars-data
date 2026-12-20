@@ -3,11 +3,11 @@ Team Name: EFFECTED GAMING
 Roster: dxxN-, mdLLL, coding, Zenu, isso
 NARS Rank: 424 of 496
 
-Final Rating: 994.3
+Final Rating: 994.4
 Seeded Start: 1168.5
-H2H Adjustment: -174.2
+H2H Adjustment: -174.1
 
-Final Rating (994.3) = Seeded Start (1168.5) + H2H Adjustment (-174.2)
+Final Rating (994.4) = Seeded Start (1168.5) + H2H Adjustment (-174.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,9 +25,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-11-29 | Team Forte | W | 2-1 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +103.9 | bolshevik, dieZEEEEL, dxxN-, inf3rnL, mdLLL |
-| 2026-11-25 | Midlife Fraggers | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -93.3 | dieZEEEEL, dxxN-, inf3rnL, mdLLL, olim |
-| 2026-09-06 | Dead Hand Gang | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -179.3 | PuyolZl, Zenu, coding, dxxN-, mdLLL |
-| 2026-09-04 | Team Astryx | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.02 | 0.51 | +199.9 | PuyolZl, Zenu, coding, dxxN-, mdLLL |
+| 2026-11-25 | Midlife Fraggers | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -93.4 | dieZEEEEL, dxxN-, inf3rnL, mdLLL, olim |
+| 2026-09-06 | Dead Hand Gang | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -179.4 | PuyolZl, Zenu, coding, dxxN-, mdLLL |
+| 2026-09-04 | Team Astryx | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.02 | 0.51 | +200.2 | PuyolZl, Zenu, coding, dxxN-, mdLLL |
 | 2026-09-02 | chain gang | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.00 | 0.00 | -205.4 | PuyolZl, Zenu, coding, dxxN-, mdLLL |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

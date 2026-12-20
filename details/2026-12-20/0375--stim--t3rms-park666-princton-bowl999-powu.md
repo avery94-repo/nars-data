@@ -3,15 +3,15 @@ Team Name: STIM
 Roster: T3RMS, park666, Princton, Bowl999, powu
 NARS Rank: 375 of 496
 
-Final Rating: 1099.0
-Seeded Start: 1145.6
-H2H Adjustment: -46.6
+Final Rating: 1099.2
+Seeded Start: 1145.5
+H2H Adjustment: -46.3
 
-Final Rating (1099.0) = Seeded Start (1145.6) + H2H Adjustment (-46.6)
+Final Rating (1099.2) = Seeded Start (1145.5) + H2H Adjustment (-46.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.033 x 1400 = 1145.6
+                = 1100 + 0.033 x 1400 = 1145.5
 
 seed_factor 0.033 = 0.25 x Tier Exposure (0.045) + 0.50 x Quality Wins (0.004) + 0.25 x Opponent Network (0.078)
 
@@ -24,7 +24,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-09-08 | Sodium | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.56 | 0.00 | 0.00 | -120.9 | Bowl999, H8R, T3RMS, park666, powu |
+| 2026-09-08 | Sodium | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.56 | 0.00 | 0.00 | -120.7 | Bowl999, H8R, T3RMS, park666, powu |
 | 2026-09-07 | Washed | W | 2-0 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.51 | 1.09 | 1.00 | 0.55 | 0.01 | 0.55 | +242.4 | Bowl999, H8R, T3RMS, park666, powu |
 | 2026-09-04 | Gloobers | L | 0-2 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.48 | 1.09 | 1.00 | 0.53 | 0.00 | 0.00 | -199.7 | Bowl999, Princton, T3RMS, park666, powu |
 | 2026-09-02 | Cause and Effect Gaming | W | 2-1 | S58 NA Open9-10 West - Playoffs | C | faceit-league | 0.47 | 1.09 | 1.00 | 0.51 | 0.04 | 0.51 | +281.7 | Bowl999, Princton, T3RMS, park666, powu |

@@ -3,11 +3,11 @@ Team Name: Emerald Isle
 Roster: NOWAH, Hydra1k, Chad_Kirbo, Ultimatebean, TinNeR
 NARS Rank: 493 of 496
 
-Final Rating: 568.0
+Final Rating: 567.9
 Seeded Start: 1129.4
-H2H Adjustment: -561.4 (capped at +-300, raw -561.5)
+H2H Adjustment: -561.5 (capped at +-300, raw -561.6)
 
-Final Rating (568.0) = Seeded Start (1129.4) + H2H Adjustment (-561.4)
+Final Rating (567.9) = Seeded Start (1129.4) + H2H Adjustment (-561.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-21 | Friendly Fire | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -182.8 | Avner, Chad_Kirbo, NOWAH, TinNeR, ssilG |
 | 2026-08-19 | 773Revival | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -97.3 | Chad_Kirbo, NOWAH, Ultimatebean, _Tweekz_, ssilG |
-| 2026-08-14 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -9.3 | Avner, Chad_Kirbo, NOWAH, TinNeR, ssilG |
+| 2026-08-14 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -9.2 | Avner, Chad_Kirbo, NOWAH, TinNeR, ssilG |
 | 2026-08-12 | WhalersOnDaMoon | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -4.4 | Avner, Chad_Kirbo, NOWAH, TinNeR, ssilG |
 | 2026-08-07 | Backshot Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -153.0 | Avner, Hydra1k, NOWAH, TinNeR, _Tweekz_ |
 | 2026-08-05 | Bird Squishers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +160.1 | Avner, Chad_Kirbo, NOWAH, TinNeR, ssilG |

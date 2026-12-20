@@ -27,8 +27,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-11 | CRN Gaming | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -85.2 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
 | 2026-12-10 | Bullet Farm | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +64.7 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
 | 2026-12-09 | BNZI Esports | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +58.2 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
-| 2026-12-07 | Boorsok | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +95.5 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
-| 2026-12-05 | ERICKFARRAR | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +118.8 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
+| 2026-12-07 | Boorsok | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +95.4 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
+| 2026-12-05 | ERICKFARRAR | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +118.9 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
 | 2026-12-01 | Cutie Clan | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +86.6 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
 | 2026-11-30 | Strictly Business | L | 1-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -132.9 | Barns-, DallasJWs, FugTheMug, Le4n, snoopsz |
 | 2026-11-23 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |

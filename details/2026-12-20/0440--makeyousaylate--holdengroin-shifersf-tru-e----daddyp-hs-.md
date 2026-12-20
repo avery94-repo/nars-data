@@ -3,11 +3,11 @@ Team Name: MakeYouSayLate
 Roster: holdengroin, ShiferSF, tRu-E-, --DaDDyP, HS-poppins
 NARS Rank: 440 of 496
 
-Final Rating: 957.0
+Final Rating: 957.1
 Seeded Start: 1308.4
-H2H Adjustment: -351.4
+H2H Adjustment: -351.3 (capped at +-300, raw -351.4)
 
-Final Rating (957.0) = Seeded Start (1308.4) + H2H Adjustment (-351.4)
+Final Rating (957.1) = Seeded Start (1308.4) + H2H Adjustment (-351.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -35,8 +35,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-21 | Entertainment Cheese | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -22.7 | --DaDDyP, -Dooby, -_Hitman, HS-poppins, tRu-E- |
 | 2026-10-16 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.00 | 0.00 | -1.2 | --DaDDyP, GIARCYZZZARC, HS-poppins, holdengroin, jsfeltner |
 | 2026-10-14 | Sleepers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -285.8 | --DaDDyP, HS-poppins, holdengroin, jsfeltner, tRu-E- |
-| 2026-10-09 | Resurgence | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -325.6 | --DaDDyP, -Dooby, GIARCYZZZARC, holdengroin, tRu-E- |
-| 2026-10-07 | BucketJonsBoys | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.20 | 0.75 | +171.4 | --DaDDyP, HS-poppins, holdengroin, jsfeltner, tRu-E- |
+| 2026-10-09 | Resurgence | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -325.7 | --DaDDyP, -Dooby, GIARCYZZZARC, holdengroin, tRu-E- |
+| 2026-10-07 | BucketJonsBoys | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.20 | 0.75 | +171.5 | --DaDDyP, HS-poppins, holdengroin, jsfeltner, tRu-E- |
 | 2026-09-04 | Kings Gambit | L | 1-2 | S58 NA Intermediate Central - Playoffs A | B | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -131.5 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
 | 2026-08-28 | 929 Arrival Gang | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.44 | 1.00 | 1.00 | 0.44 | 0.00 | 0.00 | -123.7 | --DaDDyP, -_Hitman, HS-poppins, holdengroin, tRu-E- |
 | 2026-08-26 | ItAintOverYet | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.42 | 1.00 | 1.00 | 0.42 | 0.06 | 0.42 | +109.4 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
@@ -45,8 +45,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | DUMBO | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -30.8 | --DaDDyP, HS-poppins, ShiferSF, drewh529, tRu-E- |
 | 2026-08-12 | Rejects | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -98.6 | --DaDDyP, HS-poppins, ShiferSF, drewh529, tRu-E- |
 | 2026-08-07 | Climbers | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.02 | 0.30 | +32.5 | --DaDDyP, -_Hitman, Wilky, holdengroin, tRu-E- |
-| 2026-08-05 | Solbound | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +117.6 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
-| 2026-07-31 | GoopT | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.02 | 0.25 | +130.3 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
+| 2026-08-05 | Solbound | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.02 | 0.28 | +117.7 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
+| 2026-07-31 | GoopT | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.02 | 0.25 | +130.4 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
 | 2026-07-29 | AML | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.02 | 0.24 | +299.5 | --DaDDyP, HS-poppins, ShiferSF, holdengroin, tRu-E- |
 | 2026-07-22 | dogwater | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -126.6 | --DaDDyP, GIARCYZZZARC, HS-poppins, ShiferSF, tRu-E- |
 | 2026-07-15 | Dynasty | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.14 | 1.00 | 1.00 | 0.14 | 0.00 | 0.00 | -269.3 | --DaDDyP, ShiferSF, Wilky, is_o, tRu-E- |

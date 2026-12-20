@@ -3,11 +3,11 @@ Team Name: Spin da block
 Roster: MSG, tensaii, -Carter-, daBombCarry, duc
 NARS Rank: 164 of 496
 
-Final Rating: 1560.9
+Final Rating: 1561.1
 Seeded Start: 1469.3
-H2H Adjustment: +91.6
+H2H Adjustment: +91.8
 
-Final Rating (1560.9) = Seeded Start (1469.3) + H2H Adjustment (+91.6)
+Final Rating (1561.1) = Seeded Start (1469.3) + H2H Adjustment (+91.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -38,7 +38,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-04 | 5Frag Gaming | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.14 | 0.95 | +89.8 | -Carter-, GoNo, MSG, n7_, tensaii |
 | 2026-10-30 | SwagMonkeyHats | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.16 | 0.91 | +105.1 | -Carter-, GoNo, MSG, n7_, tensaii |
 | 2026-10-29 | Armored Talent | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.90 | 0.13 | 0.90 | +112.3 | -Carter-, GoNo, MSG, n7_, tensaii |
-| 2026-10-28 | MadaNASCAR | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.12 | 0.90 | +57.6 | -Carter-, GoNo, MSG, n7_, tensaii |
+| 2026-10-28 | MadaNASCAR | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.12 | 0.90 | +57.7 | -Carter-, GoNo, MSG, n7_, tensaii |
 | 2026-10-21 | Kinetic | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -55.0 | -Carter-, GoNo, MSG, n7_, tensaii |
 | 2026-10-16 | Exnitas | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.76 | 1.06 | 1.00 | 0.81 | 0.08 | 0.81 | +151.7 | -Carter-, GoNo, MSG, n7_, tensaii |
 | 2026-10-14 | Macs Snacks | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.08 | 0.80 | +231.2 | -Carter-, GoNo, MSG, n7_, tensaii |
@@ -46,12 +46,12 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.01 | 0.48 | +163.3 | -Carter-, MSG, daBombCarry, duc, tensaii |
 | 2026-08-26 | Old Dads Banging | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.01 | 0.47 | +151.3 | -Carter-, MSG, daBombCarry, n7_, tensaii |
 | 2026-08-21 | HUMA | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -126.1 | -Carter-, MSG, daBombCarry, duc, tensaii |
-| 2026-08-19 | Pro Lapse | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -129.2 | -Carter-, MSG, daBombCarry, duc, tensaii |
+| 2026-08-19 | Pro Lapse | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -129.3 | -Carter-, MSG, daBombCarry, duc, tensaii |
 | 2026-08-14 | THE GUILD | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -185.3 | -Carter-, MSG, duc, n7_, tensaii |
 | 2026-08-12 | Solar Gravity | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -308.6 | -Carter-, MSG, daBombCarry, duc, tensaii |
 | 2026-08-07 | REPORT MASSIVE | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.01 | 0.33 | +242.1 | -Carter-, MSG, daBombCarry, duc, tensaii |
-| 2026-08-05 | UnitedStatesArmy Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -107.3 | -Carter-, MSG, daBombCarry, duc, tensaii |
-| 2026-07-31 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -337.1 | -Carter-, MSG, daBombCarry, duc, tensaii |
+| 2026-08-05 | UnitedStatesArmy Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -107.2 | -Carter-, MSG, daBombCarry, duc, tensaii |
+| 2026-07-31 | in for Blood | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -337.2 | -Carter-, MSG, daBombCarry, duc, tensaii |
 | 2026-07-29 | Sleepers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.03 | 0.26 | +4.8 | -Carter-, MSG, daBombCarry, duc, tensaii |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

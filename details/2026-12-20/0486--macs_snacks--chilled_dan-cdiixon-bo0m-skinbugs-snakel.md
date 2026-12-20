@@ -3,15 +3,15 @@ Team Name: Macs Snacks
 Roster: chilled_dan, cdiixon, bo0m, SkinBugs, Snakelore
 NARS Rank: 486 of 496
 
-Final Rating: 652.7
-Seeded Start: 1275.6
-H2H Adjustment: -622.9 (capped at +-300, raw -622.8)
+Final Rating: 652.8
+Seeded Start: 1275.5
+H2H Adjustment: -622.7 (capped at +-300, raw -622.8)
 
-Final Rating (652.7) = Seeded Start (1275.6) + H2H Adjustment (-622.9)
+Final Rating (652.8) = Seeded Start (1275.5) + H2H Adjustment (-622.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.125 x 1400 = 1275.6
+                = 1100 + 0.125 x 1400 = 1275.5
 
 seed_factor 0.125 = 0.25 x Tier Exposure (0.097) + 0.50 x Quality Wins (0.030) + 0.25 x Opponent Network (0.345)
 
@@ -46,10 +46,10 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-12 | 5Frag Gaming | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.06 | 0.36 | +188.2 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
 | 2026-08-07 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.02 | 0.33 | +18.9 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
 | 2026-08-05 | Kaos | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.04 | 0.31 | +198.8 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
-| 2026-07-31 | HammerHeads | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +100.4 | Char_, Snakelore, bo0m, cdiixon, hollyw00d |
+| 2026-07-31 | HammerHeads | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +100.5 | Char_, Snakelore, bo0m, cdiixon, hollyw00d |
 | 2026-07-29 | Second Nature | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -362.1 | BlueSky-_-, Snakelore, bo0m, cdiixon, chilled_dan, hollyw00d |
 | 2026-07-22 | Evil Space Wizards | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -232.4 | SkinBugs, Snakelore, cdiixon, chilled_dan, hollyw00d |
 | 2026-07-17 | Saviors United | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.01 | 0.17 | +326.2 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
-| 2026-07-15 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -149.1 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
+| 2026-07-15 | VOID ALUNE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -149.0 | SkinBugs, Snakelore, bo0m, cdiixon, chilled_dan |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

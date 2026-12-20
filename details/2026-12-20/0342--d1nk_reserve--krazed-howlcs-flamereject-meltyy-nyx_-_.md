@@ -3,11 +3,11 @@ Team Name: D1NK Reserve
 Roster: krazed, HowlCS, FlameReject, meltyy, Nyx_-_
 NARS Rank: 342 of 496
 
-Final Rating: 1208.0
+Final Rating: 1208.3
 Seeded Start: 1201.6
-H2H Adjustment: +6.4
+H2H Adjustment: +6.7
 
-Final Rating (1208.0) = Seeded Start (1201.6) + H2H Adjustment (+6.4)
+Final Rating (1208.3) = Seeded Start (1201.6) + H2H Adjustment (+6.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -24,9 +24,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-12-05 | PUCIDADs | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -99.6 | Chu_Tang, FlameReject, ZayhanS, krazed, meltyy |
-| 2026-12-03 | Infernal Elegy | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +98.5 | Chu_Tang, FlameReject, ZayhanS, krazed, meltyy |
-| 2026-12-01 | Zero Remorse | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +94.3 | -Seville-, Chu_Tang, FlameReject, Nyx_-_, krazed, meltyy |
+| 2026-12-05 | PUCIDADs | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -99.7 | Chu_Tang, FlameReject, ZayhanS, krazed, meltyy |
+| 2026-12-03 | Infernal Elegy | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +98.4 | Chu_Tang, FlameReject, ZayhanS, krazed, meltyy |
+| 2026-12-01 | Zero Remorse | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +94.8 | -Seville-, Chu_Tang, FlameReject, Nyx_-_, krazed, meltyy |
 | 2026-11-29 | FazOzelle | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -231.9 | -Seville-, Chu_Tang, FlameReject, Nyx_-_, ZayhanS, krazed |
 | 2026-11-25 | Portugal PD | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +145.1 | Chu_Tang, FlameReject, Nyx_-_, ZayhanS, krazed, meltyy |
 

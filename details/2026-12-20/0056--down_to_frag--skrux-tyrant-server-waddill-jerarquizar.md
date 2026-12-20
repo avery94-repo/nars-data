@@ -3,11 +3,11 @@ Team Name: Down To Frag
 Roster: skrux, tyrant, server, Waddill, Jerarquizar
 NARS Rank: 56 of 496
 
-Final Rating: 1858.0
+Final Rating: 1858.2
 Seeded Start: 1487.7
-H2H Adjustment: +370.3 (capped at +-300, raw +370.2)
+H2H Adjustment: +370.5 (capped at +-300, raw +370.4)
 
-Final Rating (1858.0) = Seeded Start (1487.7) + H2H Adjustment (+370.3)
+Final Rating (1858.2) = Seeded Start (1487.7) + H2H Adjustment (+370.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -34,19 +34,19 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-19 | Kairo | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.99 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -24.3 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-11-18 | FLOW STATE | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -14.3 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-11-11 | noname | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.94 | 1.06 | 1.00 | 1.00 | 0.15 | 1.00 | +41.5 | HUNCHO, Waddill, nova_iwl, server, tyrant |
-| 2026-11-06 | GeneticDiff | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.15 | 0.96 | +118.7 | HUNCHO, Jerarquizar, Waddill, nova_iwl, tyrant |
+| 2026-11-06 | GeneticDiff | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.15 | 0.96 | +118.8 | HUNCHO, Jerarquizar, Waddill, nova_iwl, tyrant |
 | 2026-11-04 | Lynnsanity | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.12 | 0.95 | +24.5 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-10-29 | Kings Gambit | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.85 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -106.5 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-10-28 | Team Amplus | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.17 | 0.90 | +214.2 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-10-27 | Midwest Farmers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.89 | 0.08 | 0.89 | +14.1 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-10-21 | Fortis Fortuna Adiuvat | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -259.6 | HUNCHO, Waddill, nova_iwl, server, tyrant |
-| 2026-10-14 | teamington | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.12 | 0.80 | +15.8 | HUNCHO, Waddill, nova_iwl, server, tyrant |
-| 2026-10-09 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.08 | 0.76 | +102.5 | HUNCHO, Waddill, nova_iwl, server, tyrant |
+| 2026-10-14 | teamington | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.12 | 0.80 | +15.9 | HUNCHO, Waddill, nova_iwl, server, tyrant |
+| 2026-10-09 | Sassy Sunshines | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.08 | 0.76 | +102.4 | HUNCHO, Waddill, nova_iwl, server, tyrant |
 | 2026-09-11 | OnlyFans | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.53 | 1.11 | 1.00 | 0.59 | 0.00 | 0.00 | -65.6 | HUNCHO, Jerarquizar, Waddill, server, skrux, tyrant |
 | 2026-09-06 | DOFUS | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.00 | 0.00 | -84.5 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
-| 2026-09-04 | Over Your Head | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.54 | 0.04 | 0.54 | +145.0 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
+| 2026-09-04 | Over Your Head | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.54 | 0.04 | 0.54 | +145.2 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-08-28 | TheMotherLovers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -83.9 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
-| 2026-08-26 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -101.3 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
+| 2026-08-26 | MASTER ONE | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -101.2 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-08-07 | duck crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -224.7 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-08-05 | Team Team Name | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +2.6 | HUNCHO, Jerarquizar, Waddill, server, tyrant |
 | 2026-07-31 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.10 | 0.28 | +105.7 | HUNCHO, Jerarquizar, Waddill, server, tyrant |

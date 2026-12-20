@@ -3,11 +3,11 @@ Team Name: Moniseum
 Roster: Yugomar, Kazami-, kalani, man01337, Monochrome
 NARS Rank: 416 of 496
 
-Final Rating: 1017.2
+Final Rating: 1017.3
 Seeded Start: 1161.6
-H2H Adjustment: -144.4
+H2H Adjustment: -144.3
 
-Final Rating (1017.2) = Seeded Start (1161.6) + H2H Adjustment (-144.4)
+Final Rating (1017.3) = Seeded Start (1161.6) + H2H Adjustment (-144.3)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -33,7 +33,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | Kings Gambit | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -68.2 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-07 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.00 | 0.00 | -239.3 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-08-05 | 929 Arrival Gang | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.28 | 1.00 | 1.00 | 0.28 | 0.01 | 0.28 | +45.7 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
-| 2026-07-31 | Ubiquiti | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +243.1 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
+| 2026-07-31 | Ubiquiti | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.25 | 1.00 | 1.00 | 0.25 | 0.01 | 0.25 | +243.2 | Kazami-, Monochrome, Yugomar, kalani, man01337 |
 | 2026-07-29 | MommySports | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.24 | 1.00 | 1.00 | 0.24 | 0.00 | 0.00 | -38.6 | Monochrome, Yugomar, h4mmus, kalani, man01337 |
 | 2026-07-24 | Ninjas In Boxer | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.20 | 1.00 | 1.00 | 0.20 | 0.00 | 0.00 | -260.5 | Monochrome, Yugomar, h4mmus, kalani, man01337 |
 | 2026-07-22 | flat earth | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.19 | 1.00 | 1.00 | 0.19 | 0.00 | 0.00 | -284.0 | Kazami-, Monochrome, Raider, Yugomar, kalani |

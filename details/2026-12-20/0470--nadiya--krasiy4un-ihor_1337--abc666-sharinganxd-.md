@@ -25,13 +25,13 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-08-26 | HammerHeads | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -61.0 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
-| 2026-08-21 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -32.1 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
+| 2026-08-21 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -32.0 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-19 | Diamond Mental | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -106.3 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-14 | STFDYSAB | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -5.4 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-12 | DOFUS | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -7.4 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337 |
 | 2026-08-07 | crescent | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -164.2 | L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-08-05 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +43.7 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
-| 2026-07-29 | shirtcockin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.26 | +122.6 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
+| 2026-07-29 | shirtcockin | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.26 | +122.7 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-07-29 | Aers Money Crew | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.03 | 0.26 | +231.9 | -hyperstaR, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-07-22 | DingTone | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -172.5 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, ihor_1337, krasiy4un |
 | 2026-07-15 | strawberry poptarts | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -199.9 | -hyperstaR, L1Gh7n1nG1, SharinganXD, dek1ing, krasiy4un |

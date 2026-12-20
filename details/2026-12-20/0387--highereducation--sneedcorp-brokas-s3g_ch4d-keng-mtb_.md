@@ -3,11 +3,11 @@ Team Name: HigherEducation
 Roster: SneedCorp, Brokas, S3G_CH4D, Keng, MtB_
 NARS Rank: 387 of 496
 
-Final Rating: 1073.6
+Final Rating: 1073.7
 Seeded Start: 1182.5
-H2H Adjustment: -108.9
+H2H Adjustment: -108.8
 
-Final Rating (1073.6) = Seeded Start (1182.5) + H2H Adjustment (-108.9)
+Final Rating (1073.7) = Seeded Start (1182.5) + H2H Adjustment (-108.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,9 +25,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-05 | Squeegee | L | 1-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -58.5 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
-| 2026-12-01 | CNCS Last Hope | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -82.0 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
-| 2026-11-30 | Falcins | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +136.9 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
-| 2026-11-25 | Smuckers | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +127.4 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
-| 2026-09-06 | FlockMunchers | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -232.6 | Brokas, Keng, MtB_, S3G_CH4D, fample |
+| 2026-12-01 | CNCS Last Hope | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -82.1 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
+| 2026-11-30 | Falcins | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +136.8 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
+| 2026-11-25 | Smuckers | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +127.5 | Brokas, Keng, S3G_CH4D, Sabbb, SneedCorp |
+| 2026-09-06 | FlockMunchers | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -232.5 | Brokas, Keng, MtB_, S3G_CH4D, fample |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

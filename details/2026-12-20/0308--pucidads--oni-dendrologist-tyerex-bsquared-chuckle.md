@@ -3,11 +3,11 @@ Team Name: PUCIDADs
 Roster: oni, Dendrologist, TyeRex, bsquared, Chuckles1313
 NARS Rank: 308 of 496
 
-Final Rating: 1278.0
+Final Rating: 1278.1
 Seeded Start: 1200.3
-H2H Adjustment: +77.7
+H2H Adjustment: +77.8
 
-Final Rating (1278.0) = Seeded Start (1200.3) + H2H Adjustment (+77.7)
+Final Rating (1278.1) = Seeded Start (1200.3) + H2H Adjustment (+77.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-07 | 2THRiLL | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -148.3 | Biocreeper, Chuckles1313, Dendrologist, TyeRex, bsquared |
-| 2026-12-05 | D1NK Reserve | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +101.3 | Biocreeper, Chuckles1313, Dendrologist, TyeRex, bsquared |
+| 2026-12-05 | D1NK Reserve | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +101.4 | Biocreeper, Chuckles1313, Dendrologist, TyeRex, bsquared |
 | 2026-12-01 | Made In America | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -129.1 | Biocreeper, Chuckles1313, Dendrologist, TyeRex, bsquared |
 | 2026-11-29 | Pipe Layers | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +116.2 | Biocreeper, Chuckles1313, Dendrologist, TyeRex, bsquared |
 | 2026-11-25 | thebenchwarmers | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +137.5 | Biocreeper, Chuckles1313, Dendrologist, TyeRex, bsquared |

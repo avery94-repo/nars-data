@@ -3,11 +3,11 @@ Team Name: Top One Percent
 Roster: ricen, Tribute-, Scruffay, Void-Swan, Ant1d0te_cs
 NARS Rank: 319 of 496
 
-Final Rating: 1263.1
+Final Rating: 1263.2
 Seeded Start: 1358.0
-H2H Adjustment: -94.9
+H2H Adjustment: -94.8
 
-Final Rating (1263.1) = Seeded Start (1358.0) + H2H Adjustment (-94.9)
+Final Rating (1263.2) = Seeded Start (1358.0) + H2H Adjustment (-94.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,18 +26,18 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Lynnsanity | L | 0-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.00 | 0.00 | -33.9 | Ant1d0te_cs, Scruffay, Tribute-, Zaris, dyragu, stephhxx |
 | 2026-11-25 | Shadow Wizard Money Gang | L | 1-2 | S59 NA Main Playoffs A - Playoffs | B | faceit-league | 1.00 | 1.10 | 1.00 | 1.10 | 0.00 | 0.00 | -57.4 | Ant1d0te_cs, Scruffay, Tribute-, Zaris, dyragu |
-| 2026-11-20 | Team Amplus | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.20 | 1.06 | +105.9 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-11-20 | Team Amplus | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 1.00 | 1.06 | 1.00 | 1.06 | 0.20 | 1.06 | +106.0 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
 | 2026-11-17 | enigma | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.04 | 0.00 | 0.00 | -35.5 | Ant1d0te_cs, Zaris, dyragu, ricen, stephhxx |
 | 2026-11-13 | Absent Minded | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.07 | 1.01 | +29.8 | Ant1d0te_cs, Scruffay, Tribute-, Zaris, dyragu |
-| 2026-11-06 | Fortis Fortuna Adiuvat | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -28.8 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-11-06 | Fortis Fortuna Adiuvat | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.96 | 0.00 | 0.00 | -28.7 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
 | 2026-11-05 | puggin4seb | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -170.4 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
 | 2026-11-04 | Parallax | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.12 | 0.00 | +67.7 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
-| 2026-10-30 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.09 | 0.91 | +74.3 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
-| 2026-10-28 | Sleepers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.11 | 0.90 | +93.6 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
-| 2026-10-21 | penazoid | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -47.5 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-10-30 | PASSION | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.09 | 0.91 | +74.4 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-10-28 | Sleepers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.11 | 0.90 | +93.7 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-10-21 | penazoid | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -47.4 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
 | 2026-10-14 | TheMotherLovers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.75 | 1.06 | 1.00 | 0.80 | 0.00 | 0.00 | -4.7 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
-| 2026-10-09 | SwagMonkeyHats | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.14 | 0.76 | +117.9 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
-| 2026-10-07 | GoonAssOldheads | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.07 | 0.75 | +307.7 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-10-09 | SwagMonkeyHats | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.14 | 0.76 | +118.0 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
+| 2026-10-07 | GoonAssOldheads | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.07 | 0.75 | +307.8 | Ant1d0te_cs, Scruffay, Zaris, dyragu, stephhxx |
 | 2026-08-26 | Aers Money Crew | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -163.9 | Ant1d0te_cs, Scruffay, Tribute-, Void-Swan, stephhxx |
 | 2026-08-19 | Bird Squishers | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -199.5 | Ant1d0te_cs, Scruffay, Tribute-, Void-Swan, stephhxx |
 | 2026-08-14 | Parallax | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.05 | 0.38 | +53.1 | Ant1d0te_cs, Tribute-, Void-Swan, ricen, stephhxx |

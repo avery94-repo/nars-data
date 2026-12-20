@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-25 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-11-25 | Dashs Daddies | L | 0-2 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -268.8 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
 | 2026-09-11 | Over 30 | L | 0-2 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.53 | 1.00 | 1.00 | 0.53 | 0.00 | 0.00 | -155.8 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
-| 2026-09-09 | LXIX | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +156.2 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
+| 2026-09-09 | LXIX | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.52 | 1.00 | 1.00 | 0.52 | 0.01 | 0.52 | +156.3 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
 | 2026-09-04 | VORA | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.01 | 0.48 | +161.5 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
 | 2026-09-02 | Pixel Click | W | 2-0 | S58 NA Open1-8 Central - Playoffs | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.01 | 0.47 | +173.5 | --Skar--, -SP23-, Satima, Yuhnate, koz-y |
 

@@ -3,11 +3,11 @@ Team Name: Boomhogs 2
 Roster: r-a-t, Casany, Zeafling, seegreen, -yesmar
 NARS Rank: 463 of 496
 
-Final Rating: 825.8
+Final Rating: 825.9
 Seeded Start: 1138.7
-H2H Adjustment: -312.9
+H2H Adjustment: -312.8
 
-Final Rating (825.8) = Seeded Start (1138.7) + H2H Adjustment (-312.9)
+Final Rating (825.9) = Seeded Start (1138.7) + H2H Adjustment (-312.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,7 +27,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-11-29 | MZNYN | L | 1-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -104.4 | -yesmar, Casany, Zeafling, r-a-t, seegreen |
 | 2026-11-25 | ABALADOS FC | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -129.0 | -yesmar, Casany, Zeafling, r-a-t, seegreen |
 | 2026-09-06 | APEX | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -138.1 | -yesmar, Casany, Zeafling, r-a-t, seegreen |
-| 2026-09-04 | GOYPEEKING | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -124.6 | -yesmar, Casany, Zeafling, r-a-t, seegreen |
+| 2026-09-04 | GOYPEEKING | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -124.4 | -yesmar, Casany, Zeafling, r-a-t, seegreen |
 | 2026-09-02 | Vantage | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.01 | 0.50 | +183.2 | -yesmar, Casany, Zeafling, r-a-t, seegreen |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

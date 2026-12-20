@@ -25,7 +25,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-10-09 | Ubiquiti | L | W/O | S59 NA Main B - Regular Season | C | faceit-league | 0.72 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
-| 2026-09-10 | Over Your Head | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.52 | 1.11 | 1.00 | 0.58 | 0.00 | 0.00 | -75.0 | 1sus, Asyc, Ezqi, RZU, fatchud-, vanity |
+| 2026-09-10 | Over Your Head | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.52 | 1.11 | 1.00 | 0.58 | 0.00 | 0.00 | -74.9 | 1sus, Asyc, Ezqi, RZU, fatchud-, vanity |
 | 2026-09-06 | MASTER ONE | L | 0-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.00 | 0.00 | -6.4 | Asyc, RZU, dellzor, fatchud-, vanity |
 | 2026-09-03 | Sassy Sunshines | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.53 | 0.05 | 0.53 | +130.8 | Asyc, Ezqi, RZU, fatchud-, vanity |
 | 2026-08-27 | F1lthy Puggers | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.43 | 1.10 | 1.00 | 0.47 | 0.02 | 0.47 | +122.5 | 1sus, Asyc, RZU, fatchud-, vanity |

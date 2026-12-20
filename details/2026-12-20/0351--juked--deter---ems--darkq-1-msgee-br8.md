@@ -26,15 +26,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-07 | SAFIR | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.51 | 1.15 | 1.00 | 0.58 | 0.00 | 0.00 | -66.2 | -ems-, BR8, DARKQ-1, Juant0n1o, eyeMSG |
 | 2026-09-02 | No Leaders Please | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.47 | 1.15 | 1.00 | 0.54 | 0.00 | 0.00 | -62.7 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
-| 2026-08-28 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.03 | 0.48 | +222.2 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
+| 2026-08-28 | The Burger People | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.03 | 0.48 | +222.3 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-08-26 | TenToesDown | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -132.9 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-08-21 | enigma | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.00 | 0.00 | -174.0 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
-| 2026-08-19 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -231.8 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
+| 2026-08-19 | Chopped | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.00 | 0.00 | -231.9 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-08-13 | BucketJonsBoys | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.10 | 0.37 | +153.1 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-08-12 | Real Hustle Club | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.02 | 0.36 | +263.1 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-08-07 | Read You Like a Kindle | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -184.2 | -ems-, DARKQ-1, DETER-, Juant0n1o, eyeMSG |
-| 2026-08-05 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +76.4 | -ems-, DARKQ-1, DETER-, Juant0n1o, eyeMSG |
-| 2026-07-31 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +25.6 | -ems-, DARKQ-1, DETER-, Juant0n1o, eyeMSG |
+| 2026-08-05 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.02 | 0.31 | +76.3 | -ems-, DARKQ-1, DETER-, Juant0n1o, eyeMSG |
+| 2026-07-31 | SNOWPLOWERS | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +25.7 | -ems-, DARKQ-1, DETER-, Juant0n1o, eyeMSG |
 | 2026-07-29 | Sedated | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.02 | 0.26 | +354.6 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-07-24 | teamington | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -8.2 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |
 | 2026-07-22 | Qinorhwat | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -6.1 | -ems-, BR8, DARKQ-1, DETER-, eyeMSG |

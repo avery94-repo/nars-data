@@ -3,11 +3,11 @@ Team Name: Les Ptis Jus
 Roster: FourmiDubz, El-Nain, zoopreme, Koni_-, Purgecs_
 NARS Rank: 343 of 496
 
-Final Rating: 1200.4
+Final Rating: 1200.6
 Seeded Start: 1180.6
-H2H Adjustment: +19.8
+H2H Adjustment: +20.0
 
-Final Rating (1200.4) = Seeded Start (1180.6) + H2H Adjustment (+19.8)
+Final Rating (1200.6) = Seeded Start (1180.6) + H2H Adjustment (+20.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -25,14 +25,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-02 | SAFIR | L | 0-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.47 | 1.15 | 1.00 | 0.54 | 0.00 | 0.00 | -147.3 | -Sleepy666-, FourmiDubz, Koni_-, kismaah, zoopreme |
-| 2026-08-28 | Akatsuki | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -112.6 | -Sleepy666-, FourmiDubz, Koni_-, kismaah, zoopreme |
+| 2026-08-28 | Akatsuki | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -112.5 | -Sleepy666-, FourmiDubz, Koni_-, kismaah, zoopreme |
 | 2026-08-26 | Dude Picks | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -129.6 | -Sleepy666-, FourmiDubz, Koni_-, kismaah, zoopreme |
 | 2026-08-21 | Full White | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.02 | 0.43 | +8.0 | El-Nain, FourmiDubz, Koni_-, kismaah, zoopreme |
 | 2026-08-19 | Solace | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.02 | 0.41 | +147.1 | El-Nain, FourmiDubz, Koni_-, kismaah, zoopreme |
-| 2026-08-13 | Fortis Fortuna Adiuvat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.06 | 0.37 | +184.8 | El-Nain, FourmiDubz, Kentai, Koni_-, zoopreme |
+| 2026-08-13 | Fortis Fortuna Adiuvat | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.37 | 0.06 | 0.37 | +184.9 | El-Nain, FourmiDubz, Kentai, Koni_-, zoopreme |
 | 2026-08-12 | UnitedStatesArmy Esports | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -105.0 | El-Nain, FourmiDubz, Koni_-, Purgecs_, zoopreme |
 | 2026-08-05 | Bird Lickers | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -324.2 | El-Nain, FourmiDubz, Koni_-, Purgecs_, zoopreme |
-| 2026-07-31 | Team Amplus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.05 | 0.28 | +137.2 | El-Nain, FourmiDubz, Koni_-, Purgecs_, zoopreme |
+| 2026-07-31 | Team Amplus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.05 | 0.28 | +137.3 | El-Nain, FourmiDubz, Koni_-, Purgecs_, zoopreme |
 | 2026-07-29 | THE GUILD | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.02 | 0.26 | +265.1 | El-Nain, FourmiDubz, Koni_-, Purgecs_, zoopreme |
 | 2026-07-24 | Read You Like a Kindle | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -228.3 | El-Nain, FourmiDubz, Kentai, Koni_-, zoopreme |
 | 2026-07-22 | Meepins | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.01 | 0.21 | +6.9 | El-Nain, FourmiDubz, Kentai, Koni_-, zoopreme |

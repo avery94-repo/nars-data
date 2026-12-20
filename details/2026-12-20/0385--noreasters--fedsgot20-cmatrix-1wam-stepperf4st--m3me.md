@@ -3,11 +3,11 @@ Team Name: NorEasters
 Roster: fedsgot20, CMatrix, 1wam, stepperF4ST, -M3mer-
 NARS Rank: 385 of 496
 
-Final Rating: 1079.1
+Final Rating: 1079.2
 Seeded Start: 1178.8
-H2H Adjustment: -99.7
+H2H Adjustment: -99.6
 
-Final Rating (1079.1) = Seeded Start (1178.8) + H2H Adjustment (-99.7)
+Final Rating (1079.2) = Seeded Start (1178.8) + H2H Adjustment (-99.6)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -27,8 +27,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-01 | iNSTINCT | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -103.2 | -wam, CMatrix, WarfRat, fedsgot20, stepperF4ST |
 | 2026-11-29 | Frag Angels | W | 2-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +103.0 | -M3mer-, -wam, BiggerChugg, WarfRat, stepperF4ST |
 | 2026-11-25 | White Noise | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -181.5 | -M3mer-, -wam, BiggerChugg, WarfRat, stepperF4ST |
-| 2026-09-06 | Z-Blocked | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.01 | 0.50 | +70.6 | -M3mer-, -wam, BiggerChugg, WarfRat, stepperF4ST |
-| 2026-09-04 | Vibe Check | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -167.2 | -M3mer-, -wam, Docobo, fedsgot20, stepperF4ST |
+| 2026-09-06 | Z-Blocked | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.50 | 1.00 | 1.00 | 0.50 | 0.01 | 0.50 | +70.7 | -M3mer-, -wam, BiggerChugg, WarfRat, stepperF4ST |
+| 2026-09-04 | Vibe Check | L | 0-2 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -167.1 | -M3mer-, -wam, Docobo, fedsgot20, stepperF4ST |
 | 2026-09-02 | Monstars | W | 2-0 | S58 NA Open9-10 East - Playoffs A | C | faceit-league | 0.47 | 1.00 | 1.00 | 0.47 | 0.01 | 0.47 | +178.7 | -M3mer-, -wam, Docobo, fedsgot20, stepperF4ST |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

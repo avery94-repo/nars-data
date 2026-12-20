@@ -3,11 +3,11 @@ Team Name: Resurgence
 Roster: -Adi--, taIIy, chrisstiancs, fatdork15, SpaceBeard
 NARS Rank: 419 of 496
 
-Final Rating: 1009.6
+Final Rating: 1009.7
 Seeded Start: 1247.7
-H2H Adjustment: -238.1
+H2H Adjustment: -238.0
 
-Final Rating (1009.6) = Seeded Start (1247.7) + H2H Adjustment (-238.1)
+Final Rating (1009.7) = Seeded Start (1247.7) + H2H Adjustment (-238.0)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,14 +26,14 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-11-18 | WhalersOnDaMoon | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.99 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -0.0 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
 | 2026-11-18 | Midwest Farmers | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.10 | 1.05 | +138.5 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
-| 2026-11-18 | Cadillac F1 eSports Team | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -106.8 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
+| 2026-11-18 | Cadillac F1 eSports Team | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.98 | 1.06 | 1.00 | 1.05 | 0.00 | 0.00 | -106.9 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
 | 2026-11-13 | YHTR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.95 | 1.06 | 1.00 | 1.01 | 0.00 | 0.00 | -115.6 | -Adi--, Ayaan-, SpaceBeard, fatdork15, jag-cs |
 | 2026-11-06 | 1NT | L | W/O | S59 NA Main A - Regular Season | C | faceit-league | 0.90 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | - | core 3/5 |
 | 2026-11-04 | WaterDrinkers | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.89 | 1.06 | 1.00 | 0.95 | 0.00 | 0.00 | -33.3 | Ayaan-, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-10-30 | No Leaders Please | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.86 | 1.06 | 1.00 | 0.91 | 0.00 | 0.00 | -12.1 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |
 | 2026-10-28 | Armored Talent | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.84 | 1.06 | 1.00 | 0.90 | 0.00 | 0.00 | -68.6 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |
 | 2026-10-22 | Lynnsanity | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.80 | 1.06 | 1.00 | 0.85 | 0.00 | 0.00 | -119.3 | Ayaan-, chrisstiancs, fatdork15, jag-cs, taIIy |
-| 2026-10-09 | MakeYouSayLate | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.07 | 0.76 | +421.5 | SpaceBeard, bigpete-, chrisstiancs, flairrCS, taIIy |
+| 2026-10-09 | MakeYouSayLate | W | 1-0 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.07 | 0.76 | +421.6 | SpaceBeard, bigpete-, chrisstiancs, flairrCS, taIIy |
 | 2026-10-07 | Parallax | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -431.3 | SpaceBeard, bigpete-, chrisstiancs, flairrCS, taIIy |
 | 2026-09-02 | Saltcrew | L | 1-2 | S58 NA Main Central - Playoffs A | B | faceit-league | 0.47 | 1.15 | 1.00 | 0.54 | 0.00 | 0.00 | -83.7 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-08-28 | FLOW STATE | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.00 | 0.00 | -12.5 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
@@ -42,7 +42,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | Chopped | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.06 | 0.38 | +157.9 | -Adi--, SpaceBeard, bigpete-, chrisstiancs, fatdork15, taIIy |
 | 2026-08-12 | Asoka | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -7.5 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-08-07 | Full White | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -272.3 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
-| 2026-08-05 | MINDTRIP | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.05 | 0.31 | +213.8 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
+| 2026-08-05 | MINDTRIP | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.05 | 0.31 | +213.9 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-07-31 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +62.8 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-07-29 | Wealth Reduction | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +80.8 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |
 | 2026-07-22 | Team Amplus | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.04 | 0.21 | +338.4 | -Adi--, SpaceBeard, chrisstiancs, fatdork15, taIIy |

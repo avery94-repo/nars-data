@@ -28,6 +28,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-03 | Toomers | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +129.9 | -fRENzY_, CRADDOCK, Dums, OrnateRope, Two-Six |
 | 2026-12-01 | Los Pollos Hermanos | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +302.4 | -fRENzY_, CRADDOCK, Dums, OrnateRope, Two-Six |
 | 2026-11-25 | venecos | L | 0-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -236.8 | -fRENzY_, CRADDOCK, Dums, OrnateRope, Xx_tomoe_xX |
-| 2026-09-06 | EFFECTED GAMING | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.04 | 0.53 | +188.1 | -fRENzY_, CRADDOCK, Dums, OrnateRope, Xx_tomoe_xX |
+| 2026-09-06 | EFFECTED GAMING | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.04 | 0.53 | +188.2 | -fRENzY_, CRADDOCK, Dums, OrnateRope, Xx_tomoe_xX |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

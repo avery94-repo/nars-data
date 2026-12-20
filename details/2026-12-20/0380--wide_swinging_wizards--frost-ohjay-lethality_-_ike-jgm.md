@@ -29,7 +29,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-14 | Tractors | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.07 | 0.38 | +31.2 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-08-12 | puggin4seb | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.03 | 0.36 | +103.9 | Frost, JGM, Lethality_, Ohjay, SaxyLlama |
 | 2026-08-07 | Real Hustle Club | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -16.4 | Frost, JGM, Lethality_, Ohjay, _ike |
-| 2026-08-05 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -214.8 | Frost, JGM, Lethality_, Ohjay, _ike |
+| 2026-08-05 | BucketJonsBoys | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -214.9 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-07-31 | Baja Blasters | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.01 | 0.28 | +0.4 | Frost, JGM, Lethality_, Ohjay, _ike |
 | 2026-07-29 | Distinguished Ducks | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.01 | 0.26 | +329.5 | Frost, JGM, Ohjay, SaxyLlama, _ike |
 | 2026-07-22 | NYX | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -201.3 | Frost, JGM, Ohjay, SaxyLlama, _ike |

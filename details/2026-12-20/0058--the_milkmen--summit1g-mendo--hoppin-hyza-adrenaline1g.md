@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-14 | inevitable Loyalty | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 0.00 | +68.5 | Adrenaline1g, Heaty, Hoppin, hyza, summit1g |
 | 2026-12-07 | inevitable Loyalty | W | 2-1 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +102.7 | Adrenaline1g, Heaty, Hoppin, hyza, summit1g |
-| 2026-12-06 | Made In America | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +141.3 | Adrenaline1g, Heaty, Hoppin, hyza, summit1g |
+| 2026-12-06 | Made In America | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +141.4 | Adrenaline1g, Heaty, Hoppin, hyza, summit1g |
 | 2026-12-01 | Dashs Daddies | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +181.2 | Adrenaline1g, Heaty, Hoppin, hyza, summit1g |
 | 2026-11-29 | 7w dollar | W | 2-0 | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +128.7 | Adrenaline1g, Heaty, Hoppin, hyza, summit1g |
 | 2026-11-23 | bye | W | W/O | S59 NA Open9-10 West - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |

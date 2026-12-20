@@ -4,14 +4,14 @@ Roster: Dizzmark, _polo_-, voIo, xerog, 1dkary
 NARS Rank: 140 of 496
 
 Final Rating: 1607.1
-Seeded Start: 1257.3
-H2H Adjustment: +349.8
+Seeded Start: 1257.4
+H2H Adjustment: +349.7 (capped at +-300, raw +349.8)
 
-Final Rating (1607.1) = Seeded Start (1257.3) + H2H Adjustment (+349.8)
+Final Rating (1607.1) = Seeded Start (1257.4) + H2H Adjustment (+349.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.112 x 1400 = 1257.3
+                = 1100 + 0.112 x 1400 = 1257.4
 
 seed_factor 0.112 = 0.25 x Tier Exposure (0.047) + 0.50 x Quality Wins (0.018) + 0.25 x Opponent Network (0.365)
 
@@ -28,7 +28,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-07 | James Bond Bois | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +22.0 | 1dkary, _polo_-, solar, voIo, x-ZoR_ |
 | 2026-12-05 | Dead Hand Gang | W | 2-1 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.07 | 1.00 | +130.6 | 1dkary, Dizzmark, _polo_-, solar, voIo |
 | 2026-12-01 | 90ne | L | 1-2 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -113.5 | 1dkary, Dizzmark, _polo_-, solar, voIo |
-| 2026-11-29 | ABALADOS FC | W | 2-1 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +107.1 | 1dkary, Dizzmark, _polo_-, solar, voIo |
+| 2026-11-29 | ABALADOS FC | W | 2-1 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +107.2 | 1dkary, Dizzmark, _polo_-, solar, voIo |
 | 2026-11-25 | MZNYN | W | 2-0 | S59 NA Open9-10 East A - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +137.5 | 1dkary, Dizzmark, _polo_-, solar, voIo |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

@@ -3,11 +3,11 @@ Team Name: bubibabu
 Roster: Leapold, bbukaa, ivan2008, a1mb4t-_-, malfik
 NARS Rank: 40 of 496
 
-Final Rating: 1935.9
+Final Rating: 1936.1
 Seeded Start: 1197.2
-H2H Adjustment: +738.7
+H2H Adjustment: +738.9
 
-Final Rating (1935.9) = Seeded Start (1197.2) + H2H Adjustment (+738.7)
+Final Rating (1936.1) = Seeded Start (1197.2) + H2H Adjustment (+738.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-09-17 | VOID ALUNE | L | 1-2 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.57 | 1.11 | 1.00 | 0.63 | 0.00 | 0.00 | -116.9 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-09-15 | Over Your Head | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.56 | 1.11 | 1.00 | 0.62 | 0.05 | 0.62 | +114.5 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
-| 2026-09-06 | Conscious Gaming | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.06 | 0.55 | +143.9 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
+| 2026-09-06 | Conscious Gaming | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.50 | 1.11 | 1.00 | 0.55 | 0.06 | 0.55 | +144.0 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-09-04 | STFDYSAB | W | 2-0 | S58 NA Main Central - Playoffs B | B | faceit-league | 0.48 | 1.11 | 1.00 | 0.54 | 0.03 | 0.54 | +56.9 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-08-26 | Viral Pro | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -81.4 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |
 | 2026-08-05 | AURA Esports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.11 | 0.31 | +192.4 | ByeMyHeaven, Feyzerrr, Leapold, k0vi4_, malfik |

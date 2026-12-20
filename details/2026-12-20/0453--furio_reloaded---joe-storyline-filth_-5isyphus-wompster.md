@@ -3,15 +3,15 @@ Team Name: Furio Reloaded
 Roster: -Joe, Storyline, filth_, 5isyphus, Wompster
 NARS Rank: 453 of 496
 
-Final Rating: 896.8
-Seeded Start: 1138.8
-H2H Adjustment: -242.0
+Final Rating: 896.9
+Seeded Start: 1138.7
+H2H Adjustment: -241.8
 
-Final Rating (896.8) = Seeded Start (1138.8) + H2H Adjustment (-242.0)
+Final Rating (896.9) = Seeded Start (1138.7) + H2H Adjustment (-241.8)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
-                = 1100 + 0.028 x 1400 = 1138.8
+                = 1100 + 0.028 x 1400 = 1138.7
 
 seed_factor 0.028 = 0.25 x Tier Exposure (0.073) + 0.50 x Quality Wins (0.001) + 0.25 x Opponent Network (0.036)
 
@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-01 | Squeegee | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -125.3 | -Joe, 5isyphus, Storyline, Wompster, filth_ |
 | 2026-11-25 | AAA | L | 1-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -180.8 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
-| 2026-09-06 | 99 Thieves | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -117.7 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
+| 2026-09-06 | 99 Thieves | L | 1-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -117.6 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
 | 2026-09-04 | babaG | L | 0-2 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.48 | 1.06 | 1.00 | 0.51 | 0.00 | 0.00 | -1.2 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
 | 2026-09-02 | ISU Varsity | W | 2-0 | S58 NA Open9-10 East - Playoffs C | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.01 | 0.50 | +183.1 | -Joe, 5isyphus, Storyline, bigwenis, filth_ |
 

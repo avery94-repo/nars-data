@@ -1,5 +1,16 @@
 [
  {
+  "match_id": "hltv:2401402",
+  "date": "2026-12-20",
+  "competition": "ESEA Season 59 North America Finals",
+  "team_a": "FarmVille",
+  "team_b": "Kairo",
+  "winner": "a",
+  "score": "2-1",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401337",
   "date": "2026-12-19",
   "competition": "ESL Challenger League Season 52 North America Finals",

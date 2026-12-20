@@ -3,11 +3,11 @@ Team Name: Axial
 Roster: AtomiK, slugy, SolGoat, Noxio, MJB
 NARS Rank: 146 of 496
 
-Final Rating: 1590.3
+Final Rating: 1590.7
 Seeded Start: 1623.2
-H2H Adjustment: -32.9
+H2H Adjustment: -32.5
 
-Final Rating (1590.3) = Seeded Start (1623.2) + H2H Adjustment (-32.9)
+Final Rating (1590.7) = Seeded Start (1623.2) + H2H Adjustment (-32.5)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -39,23 +39,23 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-07 | Overtake Sector | L | 0-1 | S59 NA Advanced Central - Regular Season | B | faceit-league | 0.70 | 1.43 | 1.00 | 1.01 | 0.00 | 0.00 | -0.4 | AtomiK, ChwE_, Noxio, SolGoat, sezi |
 | 2026-09-06 | NuTorious | L | 0-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.50 | 1.59 | 1.00 | 0.80 | 0.00 | 0.00 | -88.1 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-09-06 | Overtake Sector | L | 0-2 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.50 | 1.59 | 1.00 | 0.79 | 0.00 | 0.00 | -1.2 | AtomiK, Noxio, SolGoat, sezi, swayu |
-| 2026-09-06 | Overtake Sector | L | 0-1 | NSTLGA League S2 \| RD3 1-1 Games | B | faceit-tournament | 0.50 | 1.56 | 1.00 | 0.78 | 0.00 | 0.00 | -1.3 | AtomiK, Noxio, SolGoat, sezi, swayu |
+| 2026-09-06 | Overtake Sector | L | 0-1 | NSTLGA League S2 \| RD3 1-1 Games | B | faceit-tournament | 0.50 | 1.57 | 1.00 | 0.78 | 0.00 | 0.00 | -1.3 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-09-06 | regain | L |  | VRS-tracked 2026-09 | A | vrs | 0.50 | 1.60 | 1.00 | 0.80 | 0.00 | 0.00 | -76.9 | core 3/5 |
 | 2026-09-05 | Chicken Coop | W | 1-0 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.49 | 1.59 | 1.00 | 0.78 | 0.63 | 0.78 | +114.0 | AtomiK, Noxio, SolGoat, sezi, swayu |
-| 2026-09-05 | Overtake Sector | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.49 | 1.60 | 1.00 | 0.79 | 0.00 | 0.00 | -1.3 | core 3/5 |
+| 2026-09-05 | Overtake Sector | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.49 | 1.60 | 1.00 | 0.78 | 0.00 | 0.00 | -1.3 | core 3/5 |
 | 2026-09-04 | SportsBetExpert | L | 0-1 | NSTLGA League S2 \| Stage 2 Swiss | B | faceit-tournament | 0.48 | 1.59 | 1.00 | 0.77 | 0.00 | 0.00 | -0.1 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-09-04 | Chicken Coop | W | 1-0 | VRS-tracked 2026-09 | A | vrs | 0.48 | 1.60 | 1.00 | 0.77 | 0.63 | 0.00 | +152.0 | core 3/5 |
 | 2026-09-03 | Club 333 | L | 0-1 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group A | B | faceit-tournament | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -93.1 | AtomiK, Emokie, Noxio, SolGoat, sezi |
 | 2026-09-03 | Wanted Goons | L | 0-2 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group A | B | faceit-tournament | 0.48 | 1.00 | 1.00 | 0.48 | 0.00 | 0.00 | -4.0 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-09-03 | SportsBetExpert | L | 0-1 | VRS-tracked 2026-09 | A | vrs | 0.48 | 1.60 | 1.00 | 0.76 | 0.00 | 0.00 | -0.0 | core 3/5 |
-| 2026-09-02 | Shimmer | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group A | B | faceit-tournament | 0.47 | 1.00 | 1.00 | 0.47 | 0.09 | 0.47 | +111.2 | AtomiK, Noxio, SolGoat, sezi, swayu |
-| 2026-09-02 | Club 333 | L | 0-2 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group A | B | faceit-tournament | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -117.2 | AtomiK, Noxio, SolGoat, sezi, swayu |
+| 2026-09-02 | Shimmer | W | 2-0 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group A | B | faceit-tournament | 0.47 | 1.00 | 1.00 | 0.47 | 0.09 | 0.47 | +111.1 | AtomiK, Noxio, SolGoat, sezi, swayu |
+| 2026-09-02 | Club 333 | L | 0-2 | NSTLGA League S2 \| Stage 1 Sapphire Tiebreakers \| Group A | B | faceit-tournament | 0.47 | 1.00 | 1.00 | 0.47 | 0.00 | 0.00 | -116.8 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-08-27 | Olympus | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.43 | 1.32 | 1.00 | 0.57 | 0.00 | 0.00 | -1.2 | AtomiK, Noxio, SolGoat, sezi, swayu |
-| 2026-08-27 | SOLA GAMING | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.43 | 1.00 | 0.62 | 0.00 | 0.00 | -256.7 | AtomiK, Noxio, SolGoat, sezi, slugy |
+| 2026-08-27 | SOLA GAMING | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.43 | 1.43 | 1.00 | 0.62 | 0.00 | 0.00 | -256.8 | AtomiK, Noxio, SolGoat, sezi, slugy |
 | 2026-08-26 | ThirdSite | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.32 | 1.00 | 0.56 | 0.10 | 0.56 | +171.8 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-08-25 | Epochal Esports | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.42 | 1.32 | 1.00 | 0.55 | 0.07 | 0.55 | +3.0 | AtomiK, Noxio, SolGoat, sezi, swayu |
 | 2026-08-20 | Elusive | W | 1-0 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.32 | 1.00 | 0.51 | 0.30 | 0.51 | +318.4 | AtomiK, Noxio, SolGoat, sezi, slugy |
-| 2026-08-19 | Addice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.43 | 1.00 | 0.54 | 0.13 | 0.54 | +203.4 | AtomiK, Noxio, SolGoat, sezi, slugy |
+| 2026-08-19 | Addice | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.43 | 1.00 | 0.54 | 0.14 | 0.54 | +203.4 | AtomiK, Noxio, SolGoat, sezi, slugy |
 | 2026-08-19 | F5 Esports | L | 0-1 | NSTLGA League \| Sapphire Conference | B | faceit-tournament | 0.38 | 1.32 | 1.00 | 0.50 | 0.00 | 0.00 | -0.7 | AtomiK, Noxio, SolGoat, sezi, slugy |
 | 2026-08-16 | NYX | W | 0-0 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.36 | 1.00 | 1.00 | 0.36 | 0.03 | 0.36 | +112.8 | Cloudy_y, ashe, lunari, torii, violet_ |
 | 2026-08-16 | Koi Pond | L | 0-1 | Brace For Impact: NA Women's Cash Cup August 2026 | C | faceit-tournament | 0.36 | 1.00 | 1.00 | 0.36 | 0.00 | 0.00 | -13.0 | Cloudy_y, ashe, lunari, torii, violet_ |

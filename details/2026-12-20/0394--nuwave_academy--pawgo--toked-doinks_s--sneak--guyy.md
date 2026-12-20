@@ -26,9 +26,9 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-12-05 | Third Eye | L | 0-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -156.0 | --Niv--, Guyy, Thiyy, momsfav, toked |
 | 2026-12-01 | Riot Act | L | 0-2 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.00 | 0.00 | -91.1 | --Niv--, Doinks_s, Guyy, momsfav, toked |
-| 2026-11-30 | Not My IGL2 | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +155.9 | --Niv--, Ahrora, Doinks_s, Guyy, momsfav |
+| 2026-11-30 | Not My IGL2 | W | 2-0 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +155.8 | --Niv--, Ahrora, Doinks_s, Guyy, momsfav |
 | 2026-11-25 | Grip Gaming RTX | W | 2-1 | S59 NA Open9-10 East C - Playoffs | C | faceit-league | 1.00 | 1.00 | 1.00 | 1.00 | 0.05 | 1.00 | +227.1 | --Niv--, Doinks_s, Guyy, momsfav, toked |
-| 2026-09-06 | Comeback Bandits | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.50 | 1.06 | 1.00 | 0.53 | 0.00 | 0.00 | -36.1 | -SneaK-, Guyy, TW1STED, pawgo-, toked |
-| 2026-09-02 | Packet Loss | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.00 | 0.00 | -216.4 | -SneaK-, Doinks_s, Guyy, pawgo-, toked |
+| 2026-09-06 | Comeback Bandits | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.50 | 1.07 | 1.00 | 0.53 | 0.00 | 0.00 | -36.1 | -SneaK-, Guyy, TW1STED, pawgo-, toked |
+| 2026-09-02 | Packet Loss | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.47 | 1.07 | 1.00 | 0.50 | 0.00 | 0.00 | -216.4 | -SneaK-, Doinks_s, Guyy, pawgo-, toked |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

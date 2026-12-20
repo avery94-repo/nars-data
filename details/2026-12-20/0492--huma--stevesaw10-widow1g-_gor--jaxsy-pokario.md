@@ -3,11 +3,11 @@ Team Name: HUMA
 Roster: SteveSaw10, WIDOW1g, _GOR-, JaXsy, Pokario
 NARS Rank: 492 of 496
 
-Final Rating: 576.9
+Final Rating: 577.0
 Seeded Start: 1178.7
-H2H Adjustment: -601.8 (capped at +-300, raw -601.7)
+H2H Adjustment: -601.7
 
-Final Rating (576.9) = Seeded Start (1178.7) + H2H Adjustment (-601.8)
+Final Rating (577.0) = Seeded Start (1178.7) + H2H Adjustment (-601.7)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -36,15 +36,15 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-10-09 | MadaNASCAR | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.72 | 1.06 | 1.00 | 0.76 | 0.00 | 0.00 | -12.2 | JaXsy, Pokario, SteveSaw10, WIDOW1g, calan |
 | 2026-10-07 | DadDick Esports | L | 0-1 | S59 NA Main A - Regular Season | C | faceit-league | 0.70 | 1.06 | 1.00 | 0.75 | 0.00 | 0.00 | -7.8 | FLa_FLa, JaXsy, WIDOW1g, _GOR-, calan |
 | 2026-08-28 | Grandpa Berets | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.44 | 1.10 | 1.00 | 0.48 | 0.06 | 0.48 | +118.0 | FLa_FLa, Pokario, SteveSaw10, WIDOW1g, calan |
-| 2026-08-26 | In Our Prime | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -223.3 | FLa_FLa, Pokario, SteveSaw10, WIDOW1g, calan |
+| 2026-08-26 | In Our Prime | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.42 | 1.10 | 1.00 | 0.47 | 0.00 | 0.00 | -223.4 | FLa_FLa, Pokario, SteveSaw10, WIDOW1g, calan |
 | 2026-08-21 | Spin da block | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.05 | 0.43 | +123.8 | JaXsy, SteveSaw10, WIDOW1g, _GOR-, calan |
-| 2026-08-20 | Sleepers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.05 | 0.42 | +251.7 | FLa_FLa, JaXsy, SteveSaw10, T0tid0ti, _GOR- |
-| 2026-08-14 | Pro Lapse | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -100.4 | 1nvert-, JaXsy, SteveSaw10, T0tid0ti, WIDOW1g |
-| 2026-08-12 | After Peak | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.05 | 0.36 | +194.2 | 1nvert-, FLa_FLa, JaXsy, SteveSaw10, _GOR- |
+| 2026-08-20 | Sleepers | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.42 | 0.05 | 0.42 | +251.8 | FLa_FLa, JaXsy, SteveSaw10, T0tid0ti, _GOR- |
+| 2026-08-14 | Pro Lapse | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -100.3 | 1nvert-, JaXsy, SteveSaw10, T0tid0ti, WIDOW1g |
+| 2026-08-12 | After Peak | W | 1-0 | S58 NA Main A - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.05 | 0.36 | +194.3 | 1nvert-, FLa_FLa, JaXsy, SteveSaw10, _GOR- |
 | 2026-08-05 | Baja Blasters | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.28 | 1.10 | 1.00 | 0.31 | 0.00 | 0.00 | -184.8 | 7urroN, JaXsy, SteveSaw10, WIDOW1g, _GOR- |
 | 2026-07-31 | Meepins | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.25 | 1.10 | 1.00 | 0.28 | 0.00 | 0.00 | -3.5 | 7urroN, JaXsy, SteveSaw10, WIDOW1g, nkSitow |
 | 2026-07-29 | SNOWPLOWERS | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -247.4 | 7urroN, FLa_FLa, JaXsy, WIDOW1g, _GOR- |
-| 2026-07-22 | Old Dads Banging | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -164.5 | 7urroN, JaXsy, SteveSaw10, WIDOW1g, nkSitow |
+| 2026-07-22 | Old Dads Banging | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.00 | 0.00 | -164.4 | 7urroN, JaXsy, SteveSaw10, WIDOW1g, nkSitow |
 | 2026-07-17 | Full White | L | 0-1 | S58 NA Main A - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.00 | 0.00 | -217.7 | 7urroN, JaXsy, Pokario, SteveSaw10, WIDOW1g |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

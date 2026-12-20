@@ -3,11 +3,11 @@ Team Name: Aspyre
 Roster: aaronsfury, vow, ChwE_, xSpeedy, celery
 NARS Rank: 271 of 496
 
-Final Rating: 1371.3
+Final Rating: 1371.5
 Seeded Start: 1187.6
-H2H Adjustment: +183.7
+H2H Adjustment: +183.9
 
-Final Rating (1371.3) = Seeded Start (1187.6) + H2H Adjustment (+183.7)
+Final Rating (1371.5) = Seeded Start (1187.6) + H2H Adjustment (+183.9)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -33,11 +33,11 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-08-28 | firesale | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.44 | 1.43 | 1.00 | 0.63 | 0.00 | 0.00 | -78.2 | ChwE_, Ounk, aaronsfury, celery, vow |
 | 2026-08-21 | Slimy Boogermen | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.39 | 1.43 | 1.00 | 0.56 | 0.00 | 0.00 | -7.4 | ChwE_, Ounk, aaronsfury, celery, vow |
 | 2026-08-19 | Shadow Wizard Money Gang | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.38 | 1.43 | 1.00 | 0.54 | 0.00 | 0.00 | -161.7 | ChwE_, Ounk, aaronsfury, celery, vow |
-| 2026-08-05 | Pug Palace | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.43 | 1.00 | 0.41 | 0.07 | 0.41 | +55.9 | ChwE_, Ounk, aaronsfury, celery, vow |
+| 2026-08-05 | Pug Palace | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.28 | 1.43 | 1.00 | 0.41 | 0.07 | 0.41 | +56.0 | ChwE_, Ounk, aaronsfury, celery, vow |
 | 2026-07-30 | Elation | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.24 | 1.43 | 1.00 | 0.35 | 0.00 | 0.00 | -269.0 | ChwE_, Ounk, aaronsfury, celery, vow |
 | 2026-07-24 | EXODIA | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.20 | 1.43 | 1.00 | 0.29 | 0.18 | 0.29 | +200.4 | ChwE_, Ounk, aaronsfury, celery, vow |
 | 2026-07-22 | Desi Boyz | L | 0-1 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.19 | 1.43 | 1.00 | 0.27 | 0.00 | 0.00 | -80.0 | ChwE_, Ounk, aaronsfury, celery, vow |
-| 2026-07-17 | Celestial Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.16 | 1.43 | 1.00 | 0.23 | 0.08 | 0.23 | +244.7 | ChwE_, Ounk, aaronsfury, celery, vow |
+| 2026-07-17 | Celestial Esports | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.16 | 1.43 | 1.00 | 0.23 | 0.08 | 0.23 | +244.8 | ChwE_, Ounk, aaronsfury, celery, vow |
 | 2026-07-15 | Room Temp IQs | W | 1-0 | S58 NA Advanced Central - Regular Season | B | faceit-league | 0.14 | 1.43 | 1.00 | 0.21 | 0.00 | 0.21 | +202.6 | ChwE_, Ounk, aaronsfury, celery, vow |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

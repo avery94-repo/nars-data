@@ -3,11 +3,11 @@ Team Name: STAGE-IV
 Roster: EmpCommodus, Swelly, ImHigh420, TheMesszy, ---ViRus---
 NARS Rank: 368 of 496
 
-Final Rating: 1120.5
+Final Rating: 1120.6
 Seeded Start: 1183.7
-H2H Adjustment: -63.2
+H2H Adjustment: -63.1
 
-Final Rating (1120.5) = Seeded Start (1183.7) + H2H Adjustment (-63.2)
+Final Rating (1120.6) = Seeded Start (1183.7) + H2H Adjustment (-63.1)
 
 #### Seeded Start
 Starting rating = 1100 + seed_factor x 1400
@@ -28,6 +28,6 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-12-01 | RAN CLAN X TOP PINK | W | 2-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +98.1 | ---ViRus---, -KOJ-, Thatboi90, TheMesszy, wwes_10 |
 | 2026-11-29 | ARRACHED | L | 0-2 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.00 | 0.00 | -156.2 | ---ViRus---, -KOJ-, EAJ97, Thatboi90, TheMesszy |
 | 2026-11-25 | Cryptex | W | 1-0 | S59 NA Open9-10 East B - Playoffs | C | faceit-league | 1.00 | 1.04 | 1.00 | 1.04 | 0.05 | 1.04 | +150.9 | ---ViRus---, -KOJ-, Thatboi90, TheMesszy, wwes_10 |
-| 2026-09-02 | FarmVille | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.47 | 1.06 | 1.00 | 0.50 | 0.00 | 0.00 | -0.2 | ---ViRus---, -KOJ-, 6ixthSense, DestroyedB, TheMesszy |
+| 2026-09-02 | FarmVille | L | 0-2 | S58 NA Open9-10 East - Playoffs B | C | faceit-league | 0.47 | 1.07 | 1.00 | 0.50 | 0.00 | 0.00 | -0.2 | ---ViRus---, -KOJ-, 6ixthSense, DestroyedB, TheMesszy |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_

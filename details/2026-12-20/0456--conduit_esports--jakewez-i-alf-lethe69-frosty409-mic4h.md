@@ -13,7 +13,7 @@ Final Rating (879.1) = Seeded Start (1149.6) + H2H Adjustment (-270.5)
 Starting rating = 1100 + seed_factor x 1400
                 = 1100 + 0.035 x 1400 = 1149.6
 
-seed_factor 0.035 = 0.25 x Tier Exposure (0.031) + 0.50 x Quality Wins (0.006) + 0.25 x Opponent Network (0.099)
+seed_factor 0.035 = 0.25 x Tier Exposure (0.030) + 0.50 x Quality Wins (0.006) + 0.25 x Opponent Network (0.099)
 
 - Tier Exposure (Bounty Offered): best-10 age-weighted event weights, normalized by 5th-best team
 - Quality Wins (Bounty Collected): beaten opponent exposure x age x event weight (LAN wins get tier-scaled bonus)
@@ -24,8 +24,8 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 
 | Date | Opponent | W/L | Score | Competition | Tier | Src | AgeW | EvtW | LANx | Exp | QW | Net | H2H +/- | Roster |
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
-| 2026-08-21 | 69 | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -212.5 | Frosty409, JakeWez, Lethe69, i-alf, marpee- |
-| 2026-08-19 | GoopT | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +198.4 | Frosty409, JakeWez, Lethe69, i-alf, mic4h |
+| 2026-08-21 | 69 | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.39 | 1.00 | 1.00 | 0.39 | 0.00 | 0.00 | -212.6 | Frosty409, JakeWez, Lethe69, i-alf, marpee- |
+| 2026-08-19 | GoopT | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.38 | 1.00 | 1.00 | 0.38 | 0.03 | 0.38 | +198.5 | Frosty409, JakeWez, Lethe69, i-alf, mic4h |
 | 2026-08-14 | redtyfguhoj | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.34 | 1.00 | 1.00 | 0.34 | 0.00 | 0.00 | -133.2 | Frosty409, ImminentG, JakeWez, Lethe69, i-alf |
 | 2026-08-12 | Dead Pixel | L | 0-1 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.33 | 1.00 | 1.00 | 0.33 | 0.00 | 0.00 | -91.1 | Frosty409, ImminentG, JakeWez, i-alf, marpee- |
 | 2026-08-07 | on disability | W | 1-0 | S58 NA Intermediate A - Regular Season | C | faceit-league | 0.30 | 1.00 | 1.00 | 0.30 | 0.01 | 0.30 | +321.0 | Frosty409, ImminentG, JakeWez, Lethe69, mic4h |

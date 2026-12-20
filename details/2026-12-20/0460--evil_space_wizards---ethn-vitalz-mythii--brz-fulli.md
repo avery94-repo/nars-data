@@ -26,7 +26,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | :- | :- | :- | :- | :- | :- | :- | -: | -: | -: | -: | -: | -: | -: | :- |
 | 2026-10-09 | Real Hustle Club | W | W/O | S59 NA Main B - Regular Season | C | faceit-league | 0.72 | 1.00 | 1.00 | 0.00 | 0.00 | 0.00 | +1.5 | core 3/5 |
 | 2026-08-21 | Absent Minded | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.39 | 1.10 | 1.00 | 0.43 | 0.03 | 0.43 | +142.2 | -brz, -ethn, Vitalz, basspumpin_, fuLLi |
-| 2026-08-19 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.01 | 0.41 | +78.3 | -brz, -ethn, Vitalz, basspumpin_, fuLLi |
+| 2026-08-19 | RejexEsports | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.38 | 1.10 | 1.00 | 0.41 | 0.01 | 0.41 | +78.4 | -brz, -ethn, Vitalz, basspumpin_, fuLLi |
 | 2026-08-14 | HammerHeads | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.34 | 1.10 | 1.00 | 0.38 | 0.00 | 0.00 | -146.5 | -brz, -ethn, Vitalz, basspumpin_, fuLLi |
 | 2026-08-12 | Kaos | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.33 | 1.10 | 1.00 | 0.36 | 0.00 | 0.00 | -97.7 | -brz, Vitalz, basspumpin_, fuLLi, mythii |
 | 2026-08-07 | 5Frag Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.30 | 1.10 | 1.00 | 0.33 | 0.00 | 0.00 | -37.8 | -brz, -ethn, Vitalz, fuLLi, mythii |
@@ -35,7 +35,7 @@ Per-match values are raw inputs before best-10 filtering and normalization. H2H 
 | 2026-07-29 | Conscious Gaming | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.24 | 1.10 | 1.00 | 0.26 | 0.00 | 0.00 | -187.8 | -brz, -ethn, Vitalz, fuLLi, mythii |
 | 2026-07-24 | Entertainment Cheese | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.20 | 1.10 | 1.00 | 0.22 | 0.00 | 0.00 | -327.7 | -ethn, Vitalz, fuLLi, kaleq, mythii |
 | 2026-07-22 | Macs Snacks | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.19 | 1.10 | 1.00 | 0.21 | 0.02 | 0.21 | +234.2 | -brz, -ethn, Vitalz, fuLLi, mythii |
-| 2026-07-17 | Viral Pro | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.02 | 0.17 | +395.4 | -brz, -ethn, Vitalz, fuLLi, mythii |
+| 2026-07-17 | Viral Pro | W | 1-0 | S58 NA Main B - Regular Season | C | faceit-league | 0.16 | 1.10 | 1.00 | 0.17 | 0.02 | 0.17 | +395.5 | -brz, -ethn, Vitalz, fuLLi, mythii |
 | 2026-07-15 | Shaboing Boing Bandits | L | 0-1 | S58 NA Main B - Regular Season | C | faceit-league | 0.14 | 1.10 | 1.00 | 0.16 | 0.00 | 0.00 | -145.5 | -brz, -ethn, Vitalz, fuLLi, mythii |
 
 _Snapshot 2026-12-20 | NARS v2 | CC BY-SA 4.0_
