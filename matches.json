@@ -63556,16 +63556,5 @@
   "score": "1-3",
   "tier": "A",
   "source": "vrs"
- },
- {
-  "match_id": "vrs-2026-10-05-shimmer-2026-06-23-atrix-W",
-  "date": "2026-06-23",
-  "competition": "VRS-tracked 2026-06",
-  "team_a": "Shimmer",
-  "team_b": "ATRIX",
-  "winner": "a",
-  "score": "2-1",
-  "tier": "A",
-  "source": "vrs"
  }
 ]
