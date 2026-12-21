@@ -1,5 +1,16 @@
 [
  {
+  "match_id": "hltv:2401403",
+  "date": "2026-12-21",
+  "competition": "ESEA Season 59 North America Finals",
+  "team_a": "Marsborne",
+  "team_b": "FarmVille",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "B",
+  "source": "hltv"
+ },
+ {
   "match_id": "hltv:2401402",
   "date": "2026-12-20",
   "competition": "ESEA Season 59 North America Finals",
