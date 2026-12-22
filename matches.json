@@ -57695,6 +57695,17 @@
   "source": "vrs"
  },
  {
+  "match_id": "lp:blast-bounty-2026-season-2-online:537f2804db",
+  "date": "2026-07-26",
+  "competition": "BLAST Bounty Season 2 2026: Online Stage",
+  "team_a": "MONGOLZ",
+  "team_b": "Wildcard",
+  "winner": "a",
+  "score": "2-0",
+  "tier": "A",
+  "source": "liquipedia"
+ },
+ {
   "match_id": "1-099de00c-b6a4-4334-871b-aadf72399916",
   "date": "2026-07-25",
   "competition": "S58 NA Intermediate B - Regular Season",

@@ -16,7 +16,7 @@
  },
  "pro:wildcard": {
   "name": "Wildcard",
-  "matches": 34,
+  "matches": 35,
   "wins": 16
  },
  "1c6fdb1b-5d10-4c66-8d59-be8d6b70d781": {
@@ -104,15 +104,15 @@
   "matches": 59,
   "wins": 41
  },
- "6ac763db-3c3e-412b-b9ff-dda0eac49648": {
-  "name": "Villainous",
-  "matches": 66,
-  "wins": 33
- },
  "fb61b498-0b5d-482f-ae52-da4af6aa97e4": {
   "name": "North Forge",
   "matches": 39,
   "wins": 24
+ },
+ "6ac763db-3c3e-412b-b9ff-dda0eac49648": {
+  "name": "Villainous",
+  "matches": 66,
+  "wins": 33
  },
  "a741797c-889f-4854-a502-351cf4d95d59": {
   "name": "Orbit",
@@ -134,15 +134,15 @@
   "matches": 60,
   "wins": 36
  },
- "e605128f-9bcb-4f30-b58c-a8d0af337870": {
-  "name": "Zomblers",
-  "matches": 44,
-  "wins": 25
- },
  "f325c1ed-13d5-4f8c-b5e2-c53de50193c8": {
   "name": "Elusive",
   "matches": 49,
   "wins": 24
+ },
+ "e605128f-9bcb-4f30-b58c-a8d0af337870": {
+  "name": "Zomblers",
+  "matches": 44,
+  "wins": 25
  },
  "c3782764-92da-4a9e-b46b-8af05a0efa37": {
   "name": "feet67",
@@ -159,15 +159,15 @@
   "matches": 45,
   "wins": 29
  },
- "7c162f95-c40c-425f-94d5-4dff61e3ac62": {
-  "name": "Iowa Stormboar",
-  "matches": 23,
-  "wins": 10
- },
  "4a21e366-941d-4ab3-9af6-116c6f35ce85": {
   "name": "OnlyFans",
   "matches": 19,
   "wins": 13
+ },
+ "7c162f95-c40c-425f-94d5-4dff61e3ac62": {
+  "name": "Iowa Stormboar",
+  "matches": 23,
+  "wins": 10
  },
  "28d146c6-17f4-4d97-863d-6ff3aad5e46a": {
   "name": "Feistein",
@@ -178,6 +178,11 @@
   "name": "Bird Squishers",
   "matches": 21,
   "wins": 14
+ },
+ "5ae01ba2-47d0-4eda-a8ef-7c280c58dda7": {
+  "name": "bubibabu",
+  "matches": 9,
+  "wins": 7
  },
  "6e30925c-b959-401b-a64b-571bd81da2f7": {
   "name": "NuTorious",
@@ -193,11 +198,6 @@
   "name": "barry pickers",
   "matches": 18,
   "wins": 15
- },
- "5ae01ba2-47d0-4eda-a8ef-7c280c58dda7": {
-  "name": "bubibabu",
-  "matches": 9,
-  "wins": 7
  },
  "6eb43701-e872-40c4-9169-8d1d6f54f13f": {
   "name": "Veniversum",
@@ -244,25 +244,25 @@
   "matches": 21,
   "wins": 14
  },
- "7af80a64-d762-46c8-8e4c-73cb1a8c2919": {
-  "name": "Wanted Goons",
-  "matches": 60,
-  "wins": 29
- },
  "02eabf43-2a9d-44fe-be80-2f83fd989250": {
   "name": "The ESEA Clout Tokens",
   "matches": 23,
   "wins": 17
  },
- "aa28a2c3-b16c-47a6-a286-3215b8f49732": {
-  "name": "Brahmas",
-  "matches": 28,
-  "wins": 16
+ "7af80a64-d762-46c8-8e4c-73cb1a8c2919": {
+  "name": "Wanted Goons",
+  "matches": 60,
+  "wins": 29
  },
  "b510fcd3-6496-41cc-a0ae-e2aa6f8debea": {
   "name": "flat earth",
   "matches": 26,
   "wins": 22
+ },
+ "aa28a2c3-b16c-47a6-a286-3215b8f49732": {
+  "name": "Brahmas",
+  "matches": 28,
+  "wins": 16
  },
  "1e8b7495-2e2e-45cd-8937-1a811032d596": {
   "name": "babaG",
@@ -319,11 +319,6 @@
   "matches": 5,
   "wins": 5
  },
- "932eb89c-1db6-4529-9b9d-ff920477081d": {
-  "name": "Holly Molly",
-  "matches": 37,
-  "wins": 15
- },
  "baf6ffbe-7839-45d6-976b-e9246536b0b1": {
   "name": "makeSHIFT",
   "matches": 15,
@@ -333,6 +328,11 @@
   "name": "WhalersOnDaMoon",
   "matches": 35,
   "wins": 22
+ },
+ "932eb89c-1db6-4529-9b9d-ff920477081d": {
+  "name": "Holly Molly",
+  "matches": 37,
+  "wins": 15
  },
  "2e54c309-0627-46c0-ab1a-77650a2b9a90": {
   "name": "CLUB 333",
@@ -349,50 +349,50 @@
   "matches": 29,
   "wins": 16
  },
- "a1c98555-07ac-44c2-b051-d231b2e6f8e3": {
-  "name": "Sedated",
-  "matches": 23,
-  "wins": 15
- },
  "dae52217-785a-442e-87f0-5e95512af168": {
   "name": "teamington",
   "matches": 32,
   "wins": 20
  },
- "lp:unreal_nightmare": {
-  "name": "unreal nightmare",
-  "matches": 48,
-  "wins": 25
+ "a1c98555-07ac-44c2-b051-d231b2e6f8e3": {
+  "name": "Sedated",
+  "matches": 23,
+  "wins": 15
  },
  "b1afb56d-f8b7-4b0d-a940-d2280659d841": {
   "name": "VOID ALUNE",
   "matches": 41,
   "wins": 27
  },
+ "lp:unreal_nightmare": {
+  "name": "unreal nightmare",
+  "matches": 48,
+  "wins": 25
+ },
  "30dd56ee-d645-4cd7-a7ca-e2ce5b7eddd8": {
   "name": "House Platypus ESC",
   "matches": 18,
   "wins": 10
+ },
+ "a1ce259c-c9e1-4dd3-9f68-1bda3b7b0f6a": {
+  "name": "unction",
+  "matches": 19,
+  "wins": 9
  },
  "b2a11085-f45a-4557-aca3-e1c51d4cc28f": {
   "name": "CGS Esports",
   "matches": 11,
   "wins": 8
  },
- "4ac11c02-1c6a-4b91-9ad7-2324cd776323": {
-  "name": "FlyQuest RED",
-  "matches": 40,
-  "wins": 16
- },
  "6bc42682-ba40-46d8-ac53-17651d59e53f": {
   "name": "Vlandian knights",
   "matches": 26,
   "wins": 17
  },
- "a1ce259c-c9e1-4dd3-9f68-1bda3b7b0f6a": {
-  "name": "unction",
-  "matches": 19,
-  "wins": 9
+ "4ac11c02-1c6a-4b91-9ad7-2324cd776323": {
+  "name": "FlyQuest RED",
+  "matches": 40,
+  "wins": 16
  },
  "7614a81f-347b-4946-96d9-fb84ccce4583": {
   "name": "Firstwave",
@@ -409,40 +409,40 @@
   "matches": 11,
   "wins": 8
  },
- "ad5e40f9-ec10-4e32-b005-9f74705a93c5": {
-  "name": "Beyond Limits",
-  "matches": 54,
-  "wins": 31
+ "bc2163da-b465-4ec7-b25b-a901c268e713": {
+  "name": "Saviors United",
+  "matches": 19,
+  "wins": 11
  },
  "d34be1b4-bbd1-4076-9e5e-fadcdbc70f51": {
   "name": "Asoka",
   "matches": 40,
   "wins": 25
  },
- "809c1ba7-70ba-445d-8e15-bd4f5ebc6525": {
-  "name": "Paradox",
-  "matches": 7,
-  "wins": 6
- },
- "bc2163da-b465-4ec7-b25b-a901c268e713": {
-  "name": "Saviors United",
-  "matches": 19,
-  "wins": 11
- },
  "27774140-ea00-4c62-86d6-a2e0257e9703": {
   "name": "Over Your Head",
   "matches": 27,
   "wins": 17
  },
- "cb3818d1-d419-4e5e-a553-9df4aed65ea0": {
-  "name": "Viral Pro",
-  "matches": 32,
-  "wins": 21
+ "809c1ba7-70ba-445d-8e15-bd4f5ebc6525": {
+  "name": "Paradox",
+  "matches": 7,
+  "wins": 6
+ },
+ "ad5e40f9-ec10-4e32-b005-9f74705a93c5": {
+  "name": "Beyond Limits",
+  "matches": 54,
+  "wins": 31
  },
  "0f5f87ab-eab3-416f-b57d-175c5c0ab18c": {
   "name": "Riot Act",
   "matches": 6,
   "wins": 5
+ },
+ "cb3818d1-d419-4e5e-a553-9df4aed65ea0": {
+  "name": "Viral Pro",
+  "matches": 32,
+  "wins": 21
  },
  "306da830-eb2b-44b0-a473-806a7c2ff3de": {
   "name": "AMG",
@@ -459,15 +459,15 @@
   "matches": 7,
   "wins": 5
  },
- "f505d78c-61e6-4a0e-b1a4-5d8c0a02244a": {
-  "name": "Endless Esports",
-  "matches": 23,
-  "wins": 10
- },
  "0af8592d-1b9a-48f0-87bd-c4dc57109c25": {
   "name": "Gambling and Young",
   "matches": 6,
   "wins": 5
+ },
+ "f505d78c-61e6-4a0e-b1a4-5d8c0a02244a": {
+  "name": "Endless Esports",
+  "matches": 23,
+  "wins": 10
  },
  "4c608244-0cc0-4c76-bd76-bbbe2b2ca7b5": {
   "name": "The Burger People",
@@ -479,25 +479,25 @@
   "matches": 36,
   "wins": 19
  },
- "4dadeef0-9766-45b0-9168-b63cfce8ff70": {
-  "name": "The Vicious Kitties",
-  "matches": 17,
-  "wins": 13
- },
  "72263c06-d38f-40a7-8e3d-b06fe30ceb5e": {
   "name": "GOYPEEKING",
   "matches": 17,
   "wins": 12
  },
- "66814fcd-ae31-4091-b069-3efa89f43ca0": {
-  "name": "MASTER ONE",
-  "matches": 35,
-  "wins": 23
+ "4dadeef0-9766-45b0-9168-b63cfce8ff70": {
+  "name": "The Vicious Kitties",
+  "matches": 17,
+  "wins": 13
  },
  "63057073-b1b1-4cee-9335-448893e828db": {
   "name": "ASCEND",
   "matches": 24,
   "wins": 13
+ },
+ "66814fcd-ae31-4091-b069-3efa89f43ca0": {
+  "name": "MASTER ONE",
+  "matches": 35,
+  "wins": 23
  },
  "c70ed272-986e-48d2-9605-95223a4a47a2": {
   "name": "Manx Recovery Program",
@@ -514,25 +514,25 @@
   "matches": 6,
   "wins": 5
  },
- "24776169-c711-42e7-adc2-b447bb9abff4": {
-  "name": "fih hou",
-  "matches": 27,
-  "wins": 18
- },
  "763a4ae0-01e3-416f-ae99-a8a5a5ce6025": {
   "name": "pew pew",
   "matches": 5,
   "wins": 4
  },
- "3129226c-42fc-48ac-9ce7-bf3c7191851b": {
-  "name": "Sharp",
-  "matches": 31,
-  "wins": 22
+ "24776169-c711-42e7-adc2-b447bb9abff4": {
+  "name": "fih hou",
+  "matches": 27,
+  "wins": 18
  },
  "ecedfebf-d12d-4737-9c77-58015da0e03d": {
   "name": "Fourth Quarter",
   "matches": 7,
   "wins": 5
+ },
+ "3129226c-42fc-48ac-9ce7-bf3c7191851b": {
+  "name": "Sharp",
+  "matches": 31,
+  "wins": 22
  },
  "7a06275f-dffa-4b95-b2e6-18972b79cb5e": {
   "name": "Holy Squid Empire",
@@ -544,25 +544,25 @@
   "matches": 18,
   "wins": 13
  },
- "dbe7c555-3c1d-4ee0-912a-1dd2621efc9e": {
-  "name": "Phantom Sense",
-  "matches": 35,
-  "wins": 15
- },
  "9c075e58-c0fb-4ce6-8f49-caa387219b5f": {
   "name": "Wuff Widas",
   "matches": 10,
   "wins": 7
  },
- "b2c9c9a3-d44e-424c-be1b-908a137e9c29": {
-  "name": "GOOZPEEK",
-  "matches": 30,
-  "wins": 17
+ "dbe7c555-3c1d-4ee0-912a-1dd2621efc9e": {
+  "name": "Phantom Sense",
+  "matches": 35,
+  "wins": 15
  },
  "e0237b37-8759-4309-bbc8-5d9d10bf37b6": {
   "name": "Casual Mature Gamers",
   "matches": 17,
   "wins": 11
+ },
+ "b2c9c9a3-d44e-424c-be1b-908a137e9c29": {
+  "name": "GOOZPEEK",
+  "matches": 30,
+  "wins": 17
  },
  "45f6072b-ce78-480e-86f7-0b701025aee9": {
   "name": "ODIN",
@@ -584,15 +584,15 @@
   "matches": 33,
   "wins": 20
  },
- "9f83e945-b83c-40ce-ac87-b7db1da7f6ad": {
-  "name": "inevitable Loyalty",
-  "matches": 7,
-  "wins": 5
- },
  "358dd168-2ff7-4003-825e-f5420add7347": {
   "name": "Afterimage",
   "matches": 21,
   "wins": 14
+ },
+ "9f83e945-b83c-40ce-ac87-b7db1da7f6ad": {
+  "name": "inevitable Loyalty",
+  "matches": 7,
+  "wins": 5
  },
  "ece31c3b-d44e-44f6-acc0-f0289dc2f93f": {
   "name": "Rejects",
@@ -614,20 +614,20 @@
   "matches": 21,
   "wins": 11
  },
- "bd187a72-461b-42be-bf9c-3f1a523f4c05": {
-  "name": "Old Meta",
-  "matches": 26,
-  "wins": 18
+ "50cee43a-d8a8-4185-9828-e488b891c428": {
+  "name": "WhiteBoyWinter",
+  "matches": 24,
+  "wins": 17
  },
  "2f4c3c42-841e-4fbd-ab67-f3ff6180cf7a": {
   "name": "Lynnsanity",
   "matches": 30,
   "wins": 15
  },
- "50cee43a-d8a8-4185-9828-e488b891c428": {
-  "name": "WhiteBoyWinter",
-  "matches": 24,
-  "wins": 17
+ "bd187a72-461b-42be-bf9c-3f1a523f4c05": {
+  "name": "Old Meta",
+  "matches": 26,
+  "wins": 18
  },
  "93d2dbdd-567b-4b7c-bff9-826f3081a284": {
   "name": "Tacos Tiramisu and Lies",
@@ -638,11 +638,6 @@
   "name": "For Fun Gamers",
   "matches": 6,
   "wins": 4
- },
- "dcfd64b9-7a2f-4c07-8c83-0545987c7d90": {
-  "name": "dice",
-  "matches": 20,
-  "wins": 9
  },
  "bacb2438-5a57-4126-9f03-60e21cca202c": {
   "name": "SquadUp",
@@ -658,6 +653,11 @@
   "name": "Salsas Mazzin Crew",
   "matches": 15,
   "wins": 8
+ },
+ "dcfd64b9-7a2f-4c07-8c83-0545987c7d90": {
+  "name": "dice",
+  "matches": 20,
+  "wins": 9
  },
  "03129e84-c6c9-473b-88e7-0a11134f4a6d": {
   "name": "Skywalk Esports",
@@ -684,15 +684,15 @@
   "matches": 16,
   "wins": 12
  },
- "ce4315ee-2445-4db3-be57-0229dd932bd2": {
-  "name": "NineFlyeSports",
-  "matches": 22,
-  "wins": 12
- },
  "3655330b-b47f-4ad1-b548-2e5d9eabe6c6": {
   "name": "1001 Fragrance",
   "matches": 18,
   "wins": 11
+ },
+ "ce4315ee-2445-4db3-be57-0229dd932bd2": {
+  "name": "NineFlyeSports",
+  "matches": 22,
+  "wins": 12
  },
  "8e66ba57-bc8e-4cd3-9e7c-d70c7c330d19": {
   "name": "Alagon",
@@ -729,20 +729,25 @@
   "matches": 45,
   "wins": 16
  },
- "ff4df091-ff58-4247-99ca-e1b7f9dba0f6": {
-  "name": "absolute cinema",
-  "matches": 17,
-  "wins": 10
- },
  "0aefd66a-183e-411c-ac39-d5b8f871edd0": {
   "name": "Washed at 30",
   "matches": 5,
   "wins": 4
  },
+ "ff4df091-ff58-4247-99ca-e1b7f9dba0f6": {
+  "name": "absolute cinema",
+  "matches": 17,
+  "wins": 10
+ },
  "91d2654c-3b22-4b2e-8db6-52de1ba0f6a9": {
   "name": "Made In America",
   "matches": 8,
   "wins": 6
+ },
+ "432957d2-056b-4a29-aee5-f40bacbd3bcd": {
+  "name": "TahMeow",
+  "matches": 12,
+  "wins": 8
  },
  "62db4206-0f75-4aff-a8a0-81a025f7ae61": {
   "name": "O Fire",
@@ -754,40 +759,30 @@
   "matches": 37,
   "wins": 18
  },
- "432957d2-056b-4a29-aee5-f40bacbd3bcd": {
-  "name": "TahMeow",
-  "matches": 12,
-  "wins": 8
+ "f03c771e-d05c-4187-98b6-daa84948cb9e": {
+  "name": "Torii",
+  "matches": 33,
+  "wins": 19
  },
  "69bc398b-569b-4db5-9fe4-1962be3ce006": {
   "name": "Podular Robotics",
   "matches": 41,
   "wins": 27
  },
- "f03c771e-d05c-4187-98b6-daa84948cb9e": {
-  "name": "Torii",
-  "matches": 33,
-  "wins": 19
- },
  "073642d6-b4cb-4baa-b125-26384a7cfac2": {
   "name": "Elation",
   "matches": 23,
   "wins": 10
- },
- "20f5644e-4b17-4dbd-b99b-e8f0003abdc2": {
-  "name": "NZ Gaming",
-  "matches": 15,
-  "wins": 7
  },
  "507169e8-aeb4-4b59-9487-7a8fedc674b8": {
   "name": "F1lthy Puggers",
   "matches": 12,
   "wins": 7
  },
- "ed2c71c5-0ec3-4ada-a9f5-5f555efdaf9e": {
-  "name": "Shimmer",
-  "matches": 30,
-  "wins": 18
+ "20f5644e-4b17-4dbd-b99b-e8f0003abdc2": {
+  "name": "NZ Gaming",
+  "matches": 15,
+  "wins": 7
  },
  "e8460ee1-436a-4e2a-ac9c-ab2cceeb20e4": {
   "name": "NATIONAL CS UNI",
@@ -798,6 +793,11 @@
   "name": "BOM E NOVO",
   "matches": 7,
   "wins": 5
+ },
+ "ed2c71c5-0ec3-4ada-a9f5-5f555efdaf9e": {
+  "name": "Shimmer",
+  "matches": 30,
+  "wins": 18
  },
  "25726656-d0d4-4b53-a3b7-0f4bd8eed4ae": {
   "name": "Conscious Gaming",
@@ -859,20 +859,15 @@
   "matches": 5,
   "wins": 4
  },
- "e8e4211b-fc0e-4d4d-8e15-f8b10f194be4": {
-  "name": "DKR Esports",
-  "matches": 12,
-  "wins": 8
+ "c2370fb4-be77-4ba5-bf08-1887f0d3a27e": {
+  "name": "Bald",
+  "matches": 13,
+  "wins": 7
  },
  "9f2e7c81-6564-418a-8cb1-0c3376350b3e": {
   "name": "DUMBO",
   "matches": 32,
   "wins": 19
- },
- "c2370fb4-be77-4ba5-bf08-1887f0d3a27e": {
-  "name": "Bald",
-  "matches": 13,
-  "wins": 7
  },
  "f140bc76-589c-4d5e-839a-eca960ddd1ab": {
   "name": "GeneticDiff",
@@ -884,15 +879,20 @@
   "matches": 31,
   "wins": 14
  },
- "25815689-2165-4ab7-b994-adfc73c74c69": {
-  "name": "CRN Gaming",
-  "matches": 6,
-  "wins": 4
+ "e8e4211b-fc0e-4d4d-8e15-f8b10f194be4": {
+  "name": "DKR Esports",
+  "matches": 12,
+  "wins": 8
  },
  "11295c74-bc97-40c4-a88a-fde46582c880": {
   "name": "gunked",
   "matches": 9,
   "wins": 7
+ },
+ "25815689-2165-4ab7-b994-adfc73c74c69": {
+  "name": "CRN Gaming",
+  "matches": 6,
+  "wins": 4
  },
  "b545be4b-847a-4b47-a77c-a96585899301": {
   "name": "5Frag Gaming",
@@ -919,20 +919,15 @@
   "matches": 5,
   "wins": 4
  },
- "803850b4-dfc0-469a-92bf-cdcd90f31200": {
-  "name": "TheMotherLovers",
-  "matches": 29,
-  "wins": 19
- },
  "e7f802f2-96fa-4389-8287-affd27a43ce1": {
   "name": "The Homies",
   "matches": 34,
   "wins": 15
  },
- "d23c46d3-f6dd-4b55-a651-62bea3605771": {
-  "name": "Quality",
-  "matches": 7,
-  "wins": 4
+ "803850b4-dfc0-469a-92bf-cdcd90f31200": {
+  "name": "TheMotherLovers",
+  "matches": 29,
+  "wins": 19
  },
  "d89b7c8d-17b8-4661-b82b-a073e9e91edd": {
   "name": "drunk cigs dont count",
@@ -944,35 +939,40 @@
   "matches": 16,
   "wins": 11
  },
+ "d23c46d3-f6dd-4b55-a651-62bea3605771": {
+  "name": "Quality",
+  "matches": 7,
+  "wins": 4
+ },
  "d6482e11-61bf-4c92-9891-2ae656144b03": {
   "name": "info getters",
   "matches": 5,
   "wins": 4
- },
- "2162ad25-cf27-45e0-ae1d-9ab0b70ef9c3": {
-  "name": "Xiaoma Gaming",
-  "matches": 20,
-  "wins": 8
  },
  "15c9a36f-8169-49eb-a41b-0a0e7567ed37": {
   "name": "crescent",
   "matches": 16,
   "wins": 9
  },
- "6bbc5302-6c79-4ef9-a663-b1753051a91c": {
-  "name": "BONK",
-  "matches": 17,
-  "wins": 10
- },
  "a6a91b5a-3481-470c-823f-ef5039c05829": {
   "name": "ItAintOverYet",
   "matches": 28,
   "wins": 15
  },
+ "6bbc5302-6c79-4ef9-a663-b1753051a91c": {
+  "name": "BONK",
+  "matches": 17,
+  "wins": 10
+ },
  "19ed3738-f034-48a0-939d-e6b68643fb9e": {
   "name": "Not My IGL2",
   "matches": 7,
   "wins": 5
+ },
+ "2162ad25-cf27-45e0-ae1d-9ab0b70ef9c3": {
+  "name": "Xiaoma Gaming",
+  "matches": 20,
+  "wins": 8
  },
  "f4466bce-bfc6-471e-af8a-9f455e91013a": {
   "name": "Gloobers",
@@ -989,20 +989,20 @@
   "matches": 7,
   "wins": 5
  },
- "1636895c-46e9-473e-95e1-507bb76a805a": {
-  "name": "Retirement Home",
-  "matches": 5,
-  "wins": 4
+ "6c1c8430-5d68-4dec-b3c8-616c2f4e180f": {
+  "name": "Ninjas In Boxer",
+  "matches": 16,
+  "wins": 8
  },
  "fa1efee8-95a0-4cd8-83f4-971fb3f0d03d": {
   "name": "Fire Nation",
   "matches": 21,
   "wins": 14
  },
- "6c1c8430-5d68-4dec-b3c8-616c2f4e180f": {
-  "name": "Ninjas In Boxer",
-  "matches": 16,
-  "wins": 8
+ "1636895c-46e9-473e-95e1-507bb76a805a": {
+  "name": "Retirement Home",
+  "matches": 5,
+  "wins": 4
  },
  "d0d765ea-6ca5-4fe0-9ddf-79cc8ae960f8": {
   "name": "walkthemdown",
@@ -1049,6 +1049,11 @@
   "matches": 7,
   "wins": 5
  },
+ "9ff08889-8b72-4882-9ca1-4dcf61d151b4": {
+  "name": "Cojomo Academy Roster",
+  "matches": 11,
+  "wins": 7
+ },
  "a1d36a60-c527-4112-98fd-d5be1ed27f5c": {
   "name": "UMN Gold",
   "matches": 5,
@@ -1064,11 +1069,6 @@
   "matches": 8,
   "wins": 6
  },
- "9ff08889-8b72-4882-9ca1-4dcf61d151b4": {
-  "name": "Cojomo Academy Roster",
-  "matches": 11,
-  "wins": 7
- },
  "dc105335-b9b5-479e-a6e9-c0ec6d78a0c5": {
   "name": "OPOZIT",
   "matches": 6,
@@ -1079,45 +1079,40 @@
   "matches": 7,
   "wins": 5
  },
- "3c475a54-af37-43b5-a590-9fe1eecca4ff": {
-  "name": "Cream Team",
-  "matches": 23,
-  "wins": 13
- },
- "0172e7a6-3a96-4762-b644-c73269c5e43f": {
-  "name": "DingTone",
-  "matches": 20,
-  "wins": 12
- },
  "77ed36f0-7eb8-4143-97d4-8bd046d5b295": {
   "name": "no mind",
   "matches": 10,
   "wins": 8
  },
- "89c49e4a-9bc2-4c7d-97e0-a4465f10222a": {
-  "name": "KODEX ESPORTS",
-  "matches": 27,
-  "wins": 11
+ "3c475a54-af37-43b5-a590-9fe1eecca4ff": {
+  "name": "Cream Team",
+  "matches": 23,
+  "wins": 13
  },
  "3178660f-7c33-4b05-940b-5d8e84c26747": {
   "name": "Boof Gang",
   "matches": 5,
   "wins": 3
  },
+ "0172e7a6-3a96-4762-b644-c73269c5e43f": {
+  "name": "DingTone",
+  "matches": 20,
+  "wins": 12
+ },
  "65eb1c03-6d39-47ed-b0aa-9e31db6b55dd": {
   "name": "Shadow Wizard Money Gang",
   "matches": 30,
   "wins": 15
  },
+ "89c49e4a-9bc2-4c7d-97e0-a4465f10222a": {
+  "name": "KODEX ESPORTS",
+  "matches": 27,
+  "wins": 11
+ },
  "f452561e-19e5-40c3-a2b7-481a331ef1f3": {
   "name": "The Kerbins",
   "matches": 18,
   "wins": 10
- },
- "48ba5161-ed60-4f30-81aa-5e113ad1a23e": {
-  "name": "Qup Mana",
-  "matches": 17,
-  "wins": 11
  },
  "243fd79e-3a4f-4b3a-8cc4-db308b28c40a": {
   "name": "Remnant",
@@ -1138,6 +1133,11 @@
   "name": "BANANA PASTE",
   "matches": 7,
   "wins": 5
+ },
+ "48ba5161-ed60-4f30-81aa-5e113ad1a23e": {
+  "name": "Qup Mana",
+  "matches": 17,
+  "wins": 11
  },
  "a0e42f29-d916-4b91-91d8-9b73bfdccec1": {
   "name": "No Future Lifes Over",
@@ -1169,20 +1169,15 @@
   "matches": 5,
   "wins": 3
  },
- "008c1679-7183-49ad-9f67-06b320a63ee8": {
-  "name": "Wolves",
-  "matches": 23,
-  "wins": 13
- },
  "1c701c35-4c85-47e3-9b78-423a219f05e6": {
   "name": "Adria eSports",
   "matches": 21,
   "wins": 11
  },
- "ffdd3318-2a66-415d-98a5-2c2906321a4a": {
-  "name": "ThirdSite",
-  "matches": 24,
-  "wins": 10
+ "008c1679-7183-49ad-9f67-06b320a63ee8": {
+  "name": "Wolves",
+  "matches": 23,
+  "wins": 13
  },
  "bd44ab4c-db31-4159-ae96-65e6279e1581": {
   "name": "Bird Lickers",
@@ -1193,6 +1188,11 @@
   "name": "Gentlemen",
   "matches": 5,
   "wins": 4
+ },
+ "ffdd3318-2a66-415d-98a5-2c2906321a4a": {
+  "name": "ThirdSite",
+  "matches": 24,
+  "wins": 10
  },
  "2c566d9d-2c30-4df9-82aa-37714163c1c1": {
   "name": "academy 4 gifted children",
@@ -1234,20 +1234,15 @@
   "matches": 22,
   "wins": 14
  },
- "eef31c1a-8499-4d53-a065-5216c63ba6f5": {
-  "name": "Abusement Park",
-  "matches": 15,
-  "wins": 9
- },
  "ed1aa26a-394e-458e-aa54-e1f08327b1b8": {
   "name": "ABG Esports",
   "matches": 31,
   "wins": 16
  },
- "c4ae8b65-4640-426c-815a-d6692c07ce5f": {
-  "name": "VARTOVIK",
-  "matches": 16,
-  "wins": 10
+ "eef31c1a-8499-4d53-a065-5216c63ba6f5": {
+  "name": "Abusement Park",
+  "matches": 15,
+  "wins": 9
  },
  "04fde7ca-9fa2-434f-b8c7-b8b0577a151c": {
   "name": "High-Tech Performance",
@@ -1264,6 +1259,11 @@
   "matches": 5,
   "wins": 3
  },
+ "c4ae8b65-4640-426c-815a-d6692c07ce5f": {
+  "name": "VARTOVIK",
+  "matches": 16,
+  "wins": 10
+ },
  "35d801fa-e9d2-4c0a-8934-cb27fcf549d9": {
   "name": "2THRiLL",
   "matches": 6,
@@ -1274,15 +1274,15 @@
   "matches": 32,
   "wins": 17
  },
- "042d11d1-1739-481b-8e53-6de20a2209ea": {
-  "name": "Wiggle Peeks",
-  "matches": 29,
-  "wins": 14
- },
  "fbc132de-d318-4ef6-8f2f-7607b40aeec9": {
   "name": "91AshLiu",
   "matches": 10,
   "wins": 6
+ },
+ "042d11d1-1739-481b-8e53-6de20a2209ea": {
+  "name": "Wiggle Peeks",
+  "matches": 29,
+  "wins": 14
  },
  "c868d82d-a752-4e27-9a2b-5d5ef132409f": {
   "name": "Kevin James Fan Club",
@@ -1299,11 +1299,6 @@
   "matches": 28,
   "wins": 17
  },
- "25761002-23ca-4d6d-b571-fbe18f22a2d7": {
-  "name": "D1NK Esports",
-  "matches": 20,
-  "wins": 11
- },
  "5e120dfd-b6d9-4fde-b257-c9f203abd39b": {
   "name": "Pugging4Pumpkin",
   "matches": 16,
@@ -1319,25 +1314,30 @@
   "matches": 9,
   "wins": 5
  },
+ "25761002-23ca-4d6d-b571-fbe18f22a2d7": {
+  "name": "D1NK Esports",
+  "matches": 20,
+  "wins": 11
+ },
  "d21f029a-429e-4089-b42a-20795ee6fb2f": {
   "name": "White Noise",
   "matches": 5,
   "wins": 3
  },
- "51f1a64f-5150-4c40-9557-076a9320a156": {
-  "name": "firesale",
-  "matches": 24,
-  "wins": 11
+ "801967dc-6ce7-48f7-b076-a36129e05b99": {
+  "name": "Climbers",
+  "matches": 22,
+  "wins": 10
  },
  "5477fad6-a70d-4725-ba9f-f11970451ce8": {
   "name": "UnitedStatesArmy Esports",
   "matches": 16,
   "wins": 8
  },
- "801967dc-6ce7-48f7-b076-a36129e05b99": {
-  "name": "Climbers",
-  "matches": 22,
-  "wins": 10
+ "51f1a64f-5150-4c40-9557-076a9320a156": {
+  "name": "firesale",
+  "matches": 24,
+  "wins": 11
  },
  "6130abcf-6f98-47f2-ba2a-01b48ba751b2": {
   "name": "Goyim Gladiators",
@@ -1354,15 +1354,15 @@
   "matches": 5,
   "wins": 3
  },
- "98191dfb-e9ad-4cdd-9d9c-65ae70d31f99": {
-  "name": "Aspyre",
-  "matches": 13,
-  "wins": 5
- },
  "007ecc02-a791-428e-87fe-d641709b2e91": {
   "name": "929 Arrival Gang",
   "matches": 15,
   "wins": 8
+ },
+ "98191dfb-e9ad-4cdd-9d9c-65ae70d31f99": {
+  "name": "Aspyre",
+  "matches": 13,
+  "wins": 5
  },
  "5e272560-f7d5-430b-97c4-a85d3592a2a3": {
   "name": "Junior Varsity Esports",
@@ -1374,14 +1374,14 @@
   "matches": 7,
   "wins": 5
  },
- "f38e0f8f-d145-4b3a-bd8c-995ccb156dda": {
-  "name": "Binky",
-  "matches": 29,
-  "wins": 11
- },
  "d0f67d54-c36d-4129-a995-8e83969d2099": {
   "name": "Sodium",
   "matches": 17,
+  "wins": 11
+ },
+ "f38e0f8f-d145-4b3a-bd8c-995ccb156dda": {
+  "name": "Binky",
+  "matches": 29,
   "wins": 11
  },
  "d01773a9-f87e-459d-b8ea-170ca0e3ec79": {
@@ -1449,11 +1449,6 @@
   "matches": 10,
   "wins": 7
  },
- "8ab8e348-085d-473b-9084-a67a0d26281a": {
-  "name": "Entertainment Cheese",
-  "matches": 34,
-  "wins": 15
- },
  "e683f67c-aea4-495f-af0e-187937833ba2": {
   "name": "Dashs Daddies",
   "matches": 5,
@@ -1464,10 +1459,10 @@
   "matches": 24,
   "wins": 12
  },
- "e2d530ae-2ce6-491c-9213-0edf2027f802": {
-  "name": "counterstrike Team",
-  "matches": 32,
-  "wins": 10
+ "8ab8e348-085d-473b-9084-a67a0d26281a": {
+  "name": "Entertainment Cheese",
+  "matches": 34,
+  "wins": 15
  },
  "2cf5afb0-eaff-4ab9-8e18-8c1881e883a9": {
   "name": "The Jits",
@@ -1479,15 +1474,20 @@
   "matches": 19,
   "wins": 10
  },
- "b9af5660-a29d-4334-bc9f-e0f30860c413": {
-  "name": "FUELED BY HATE",
-  "matches": 19,
-  "wins": 8
+ "e2d530ae-2ce6-491c-9213-0edf2027f802": {
+  "name": "counterstrike Team",
+  "matches": 32,
+  "wins": 10
  },
  "32026be9-c7ad-441f-bd41-85d64af7b880": {
   "name": "ARRACHED",
   "matches": 6,
   "wins": 3
+ },
+ "b9af5660-a29d-4334-bc9f-e0f30860c413": {
+  "name": "FUELED BY HATE",
+  "matches": 19,
+  "wins": 8
  },
  "cb7d5cec-21a2-4d5e-afb5-4da9e856c66a": {
   "name": "Tractors",
@@ -1519,11 +1519,6 @@
   "matches": 14,
   "wins": 7
  },
- "515a25f0-3cc1-416a-9297-cb0563dc63a8": {
-  "name": "Eightball",
-  "matches": 17,
-  "wins": 10
- },
  "8e187219-412a-4dae-908b-feeb52cdc3ad": {
   "name": "slungle",
   "matches": 5,
@@ -1538,6 +1533,11 @@
   "name": "Pipe Layers",
   "matches": 5,
   "wins": 3
+ },
+ "515a25f0-3cc1-416a-9297-cb0563dc63a8": {
+  "name": "Eightball",
+  "matches": 17,
+  "wins": 10
  },
  "b69dda95-661b-4656-baea-a41c43086645": {
   "name": "Dynasty",
@@ -1559,11 +1559,6 @@
   "matches": 5,
   "wins": 3
  },
- "96518541-e902-4726-8d04-f63814023796": {
-  "name": "US Navy Esports",
-  "matches": 10,
-  "wins": 5
- },
  "c7ce69e1-2f68-46bd-bd5f-d58df7708a40": {
   "name": "Boorsok",
   "matches": 6,
@@ -1573,16 +1568,6 @@
   "name": "The Skins",
   "matches": 15,
   "wins": 7
- },
- "8e20bfe5-8320-4f5a-aa02-09fe5710e606": {
-  "name": "FLying PiGs",
-  "matches": 14,
-  "wins": 8
- },
- "573f5482-ba6f-4bcb-9dc7-df71ebddeb7f": {
-  "name": "TenToesDown",
-  "matches": 20,
-  "wins": 9
  },
  "3b27e602-7156-4c08-b4c0-df6cc9735b5c": {
   "name": "Top One Percent",
@@ -1594,6 +1579,21 @@
   "matches": 11,
   "wins": 4
  },
+ "573f5482-ba6f-4bcb-9dc7-df71ebddeb7f": {
+  "name": "TenToesDown",
+  "matches": 20,
+  "wins": 9
+ },
+ "8e20bfe5-8320-4f5a-aa02-09fe5710e606": {
+  "name": "FLying PiGs",
+  "matches": 14,
+  "wins": 8
+ },
+ "96518541-e902-4726-8d04-f63814023796": {
+  "name": "US Navy Esports",
+  "matches": 10,
+  "wins": 5
+ },
  "687cc373-02de-4d6a-b0bf-a025645dd477": {
   "name": "Tropic Thunder",
   "matches": 5,
@@ -1603,6 +1603,11 @@
   "name": "Backshot Gaming",
   "matches": 11,
   "wins": 6
+ },
+ "4e0fd2fb-ef99-4efd-87a8-a146c969cec0": {
+  "name": "Ubiquiti",
+  "matches": 18,
+  "wins": 8
  },
  "2dd6a0c8-27a5-400e-bea7-d51f13540228": {
   "name": "Meepins",
@@ -1614,20 +1619,15 @@
   "matches": 14,
   "wins": 6
  },
- "a9af4d5b-bf7b-43ea-8cd0-5fdbe7124255": {
-  "name": "Samantha 4",
-  "matches": 19,
-  "wins": 12
- },
  "e2270cc1-1002-4572-8dba-90f2e4b2c214": {
   "name": "Defaulting",
   "matches": 20,
   "wins": 10
  },
- "4e0fd2fb-ef99-4efd-87a8-a146c969cec0": {
-  "name": "Ubiquiti",
-  "matches": 18,
-  "wins": 8
+ "a9af4d5b-bf7b-43ea-8cd0-5fdbe7124255": {
+  "name": "Samantha 4",
+  "matches": 19,
+  "wins": 12
  },
  "8ea90e7c-ac3e-405d-b4b5-4cd1505b6349": {
   "name": "Real Hustle Club",
@@ -1644,14 +1644,14 @@
   "matches": 5,
   "wins": 3
  },
- "8057795f-fab5-49a1-b03c-6a33175a649a": {
-  "name": "GRIT",
-  "matches": 20,
-  "wins": 5
- },
  "9c00bf1b-a568-4d19-a5c5-a6aa1980c5d4": {
   "name": "Black Dragon Society",
   "matches": 11,
+  "wins": 5
+ },
+ "8057795f-fab5-49a1-b03c-6a33175a649a": {
+  "name": "GRIT",
+  "matches": 20,
   "wins": 5
  },
  "544a2edd-8935-415e-b60d-7c01fcbf91e7": {
@@ -1674,14 +1674,14 @@
   "matches": 23,
   "wins": 12
  },
- "a01aa536-0980-4bc3-ac4b-ec166978774a": {
-  "name": "Anchors Anonymous",
-  "matches": 16,
-  "wins": 8
- },
  "7740b7b8-cdd9-43f0-93fb-c40fdf6fcca1": {
   "name": "Mud Wizards",
   "matches": 17,
+  "wins": 8
+ },
+ "a01aa536-0980-4bc3-ac4b-ec166978774a": {
+  "name": "Anchors Anonymous",
+  "matches": 16,
   "wins": 8
  },
  "d07ff2ce-bf8f-41ef-9127-b3d7f4b8d340": {
@@ -1709,11 +1709,6 @@
   "matches": 5,
   "wins": 3
  },
- "1e641482-a2ed-4e2d-992d-10fad0401d4d": {
-  "name": "Les Ptis Jus",
-  "matches": 13,
-  "wins": 7
- },
  "624773ae-7818-4a49-9d7d-eeac01aa19fb": {
   "name": "PPWesports",
   "matches": 5,
@@ -1724,20 +1719,25 @@
   "matches": 13,
   "wins": 5
  },
+ "1e641482-a2ed-4e2d-992d-10fad0401d4d": {
+  "name": "Les Ptis Jus",
+  "matches": 13,
+  "wins": 7
+ },
  "3b1a5727-b278-43c9-aca0-b50ee7462b0b": {
   "name": "TELETUBEASTS",
   "matches": 9,
   "wins": 5
  },
- "78ffa5be-e7a0-4547-834e-4b41ce88ca5c": {
-  "name": "The Ohio Meat Wagon",
-  "matches": 13,
-  "wins": 6
- },
  "82cd82a5-e798-4a48-9f5b-513e2ca89cb6": {
   "name": "YHTR",
   "matches": 34,
   "wins": 17
+ },
+ "78ffa5be-e7a0-4547-834e-4b41ce88ca5c": {
+  "name": "The Ohio Meat Wagon",
+  "matches": 13,
+  "wins": 6
  },
  "b649a44d-63d6-43b8-84dc-ccba1e859bc1": {
   "name": "LOSTHILLS",
@@ -1749,15 +1749,15 @@
   "matches": 32,
   "wins": 15
  },
- "5da1016b-8c3d-4cb4-a748-ee18793f77e8": {
-  "name": "juked",
-  "matches": 15,
-  "wins": 6
- },
  "028e55da-af42-4d74-98a2-b6758948429f": {
   "name": "55TH ST",
   "matches": 17,
   "wins": 9
+ },
+ "5da1016b-8c3d-4cb4-a748-ee18793f77e8": {
+  "name": "juked",
+  "matches": 15,
+  "wins": 6
  },
  "d6a2e58b-f6c2-4d59-8504-b8dc651e48ed": {
   "name": "strawberry poptarts",
@@ -1834,25 +1834,25 @@
   "matches": 13,
   "wins": 6
  },
- "0b1750c6-729a-4acd-891e-7977c14c45f3": {
-  "name": "STAGE-IV",
-  "matches": 5,
-  "wins": 2
- },
  "4f1430bc-1e8f-4b1d-849e-ef4a747478d6": {
   "name": "LUMA",
   "matches": 8,
   "wins": 3
  },
- "40d0fa71-7449-419c-801e-e75a31aa8d56": {
-  "name": "Diamond Mental",
-  "matches": 16,
-  "wins": 7
+ "0b1750c6-729a-4acd-891e-7977c14c45f3": {
+  "name": "STAGE-IV",
+  "matches": 5,
+  "wins": 2
  },
  "9b5533d8-3001-42dd-b1cd-2c3d937998a7": {
   "name": "Symbiose",
   "matches": 6,
   "wins": 2
+ },
+ "40d0fa71-7449-419c-801e-e75a31aa8d56": {
+  "name": "Diamond Mental",
+  "matches": 16,
+  "wins": 7
  },
  "5c458169-05de-468b-80fd-2aa2f2e9ba13": {
   "name": "Purple Reign",
@@ -1879,15 +1879,15 @@
   "matches": 13,
   "wins": 7
  },
- "c3bba60a-4858-4671-b3e7-311edb55392a": {
-  "name": "UltimateDarklordWizardz",
-  "matches": 39,
-  "wins": 20
- },
  "d25192e8-0b72-4be7-a971-d6f72d8598ca": {
   "name": "Align Esports",
   "matches": 7,
   "wins": 3
+ },
+ "c3bba60a-4858-4671-b3e7-311edb55392a": {
+  "name": "UltimateDarklordWizardz",
+  "matches": 39,
+  "wins": 20
  },
  "3db244e4-5681-4dde-823e-488589b35d32": {
   "name": "Comeback Bandits",
@@ -1909,15 +1909,15 @@
   "matches": 24,
   "wins": 9
  },
- "ed45f888-de83-4a06-b43c-58f0817ddb4a": {
-  "name": "Lan Bears",
-  "matches": 15,
-  "wins": 7
- },
  "fb0ea5ac-7a9d-4d33-85fa-2ba617f34719": {
   "name": "NorEasters",
   "matches": 6,
   "wins": 3
+ },
+ "ed45f888-de83-4a06-b43c-58f0817ddb4a": {
+  "name": "Lan Bears",
+  "matches": 15,
+  "wins": 7
  },
  "cc118538-a576-4adb-9db2-5c99b062b930": {
   "name": "DingTone",
@@ -1929,30 +1929,25 @@
   "matches": 5,
   "wins": 2
  },
- "8ff81fda-4802-4879-ac9c-46ce9f1df158": {
-  "name": "Kurrupted Mindz",
-  "matches": 12,
-  "wins": 5
- },
  "4b38c439-0900-43de-a4ff-4962efaac86e": {
   "name": "Solar Gravity",
   "matches": 14,
   "wins": 6
  },
- "0cb87283-41bb-4462-83c8-3c66716e73f4": {
-  "name": "Exnitas",
-  "matches": 25,
-  "wins": 11
+ "8ff81fda-4802-4879-ac9c-46ce9f1df158": {
+  "name": "Kurrupted Mindz",
+  "matches": 12,
+  "wins": 5
  },
  "2abbccee-838d-4152-8733-368b21305ac5": {
   "name": "NuWave Academy",
   "matches": 6,
   "wins": 2
  },
- "ba69cceb-821b-4177-bfb8-22d4a70d3dd7": {
-  "name": "Strafe",
+ "0cb87283-41bb-4462-83c8-3c66716e73f4": {
+  "name": "Exnitas",
   "matches": 25,
-  "wins": 8
+  "wins": 11
  },
  "4fe21723-2b14-494e-9d34-65b5471c0195": {
   "name": "Mace Lindu Ruff Rebound",
@@ -1963,6 +1958,11 @@
   "name": "Brobies",
   "matches": 8,
   "wins": 3
+ },
+ "ba69cceb-821b-4177-bfb8-22d4a70d3dd7": {
+  "name": "Strafe",
+  "matches": 25,
+  "wins": 8
  },
  "77d92ca1-4665-4683-bdf9-86b084bf3387": {
   "name": "THE GUILD",
@@ -1984,6 +1984,11 @@
   "matches": 24,
   "wins": 9
  },
+ "879433af-5ccb-468a-9e38-9f89c8c4dc2f": {
+  "name": "NEWAR",
+  "matches": 7,
+  "wins": 4
+ },
  "7847cc36-87c8-4db5-9e4c-f414a4125c2c": {
   "name": "katzwitgunz",
   "matches": 14,
@@ -1994,20 +1999,15 @@
   "matches": 14,
   "wins": 6
  },
- "eef4db8d-5639-4f0d-9722-7dc6309853e8": {
-  "name": "027fam",
-  "matches": 23,
-  "wins": 5
- },
- "879433af-5ccb-468a-9e38-9f89c8c4dc2f": {
-  "name": "NEWAR",
-  "matches": 7,
-  "wins": 4
- },
  "c83dfac4-553c-422b-b51e-a026422b357b": {
   "name": "Aers Money Crew",
   "matches": 26,
   "wins": 10
+ },
+ "eef4db8d-5639-4f0d-9722-7dc6309853e8": {
+  "name": "027fam",
+  "matches": 23,
+  "wins": 5
  },
  "48613837-2d91-408f-b949-202e5baa0af7": {
   "name": "Venture Industries",
@@ -2024,40 +2024,40 @@
   "matches": 20,
   "wins": 8
  },
- "2ef1d1fb-f93b-42bb-902d-ab4a20eb17ae": {
-  "name": "Yogaball Frags",
-  "matches": 14,
-  "wins": 5
- },
  "f094b9aa-d298-4a6a-a959-7b70e114d948": {
   "name": "Line Steppers",
   "matches": 17,
   "wins": 7
+ },
+ "2ef1d1fb-f93b-42bb-902d-ab4a20eb17ae": {
+  "name": "Yogaball Frags",
+  "matches": 14,
+  "wins": 5
  },
  "8f7cdc70-85f6-452c-9a02-51a7d3d17934": {
   "name": "puggin4seb",
   "matches": 28,
   "wins": 12
  },
- "46e6a1e1-6dd2-4fc7-a496-3fa2cd0f4c0a": {
-  "name": "Demolition",
-  "matches": 18,
-  "wins": 4
+ "53de7e05-fe37-48ff-a34d-ce456c4d100f": {
+  "name": "Saltcrew",
+  "matches": 31,
+  "wins": 15
  },
  "c360d595-486b-4764-b9ca-b7174b3978fb": {
   "name": "DeathMark E-Sports",
   "matches": 24,
   "wins": 10
  },
- "53de7e05-fe37-48ff-a34d-ce456c4d100f": {
-  "name": "Saltcrew",
-  "matches": 31,
-  "wins": 15
- },
  "8849ddf2-4104-4113-9243-95864c311b3e": {
   "name": "Verbs",
   "matches": 17,
   "wins": 8
+ },
+ "46e6a1e1-6dd2-4fc7-a496-3fa2cd0f4c0a": {
+  "name": "Demolition",
+  "matches": 18,
+  "wins": 4
  },
  "8b882f51-241b-4230-9b42-f0c9fa6ff42b": {
   "name": "innerFire",
@@ -2069,25 +2069,25 @@
   "matches": 14,
   "wins": 5
  },
- "8d741a33-7735-4019-8f34-9fe36f7159f8": {
-  "name": "Courage",
-  "matches": 14,
-  "wins": 4
- },
- "24cd252a-e45b-48a1-abf3-696f2f83248b": {
-  "name": "Moniseum",
-  "matches": 15,
-  "wins": 6
- },
  "0cf951d2-0b66-42f2-bcfd-63859638f697": {
   "name": "Feels MAIN Man",
   "matches": 25,
   "wins": 8
  },
+ "8d741a33-7735-4019-8f34-9fe36f7159f8": {
+  "name": "Courage",
+  "matches": 14,
+  "wins": 4
+ },
  "3a2c7372-d3e0-4979-a04b-5a40499383e8": {
   "name": "fiveB",
   "matches": 16,
   "wins": 7
+ },
+ "24cd252a-e45b-48a1-abf3-696f2f83248b": {
+  "name": "Moniseum",
+  "matches": 15,
+  "wins": 6
  },
  "f242bfcf-a461-4672-95b3-565384ca8b48": {
   "name": "Resurgence",
@@ -2099,6 +2099,11 @@
   "matches": 14,
   "wins": 6
  },
+ "294d66d1-90a9-4ce8-ac2d-2ced01c64794": {
+  "name": "EFFECTED GAMING",
+  "matches": 5,
+  "wins": 2
+ },
  "2b514c51-24c5-453b-a6cd-3e5316aeb2e5": {
   "name": "Cadillac F1 eSports Team",
   "matches": 26,
@@ -2109,25 +2114,20 @@
   "matches": 28,
   "wins": 13
  },
- "294d66d1-90a9-4ce8-ac2d-2ced01c64794": {
-  "name": "EFFECTED GAMING",
-  "matches": 5,
-  "wins": 2
- },
- "f7d22f9d-31bc-479f-b32b-552dc173e16b": {
-  "name": "Gregs New Cut",
-  "matches": 12,
-  "wins": 5
- },
  "a1ffea77-4698-435c-aa42-53601f1d030d": {
   "name": "Specter Esports",
   "matches": 14,
   "wins": 6
  },
- "e5971bef-3593-415a-93d3-f9b9e51ea6db": {
-  "name": "Atlantis eSports",
-  "matches": 8,
-  "wins": 3
+ "8e031b4d-79a7-4840-aa7d-05906c363c1f": {
+  "name": "lofi hip hop radio",
+  "matches": 5,
+  "wins": 1
+ },
+ "f7d22f9d-31bc-479f-b32b-552dc173e16b": {
+  "name": "Gregs New Cut",
+  "matches": 12,
+  "wins": 5
  },
  "7fd81504-63a2-4faf-899b-e40716c2dfa5": {
   "name": "HammerHeads",
@@ -2139,10 +2139,10 @@
   "matches": 30,
   "wins": 12
  },
- "8e031b4d-79a7-4840-aa7d-05906c363c1f": {
-  "name": "lofi hip hop radio",
-  "matches": 5,
-  "wins": 1
+ "e5971bef-3593-415a-93d3-f9b9e51ea6db": {
+  "name": "Atlantis eSports",
+  "matches": 8,
+  "wins": 3
  },
  "e1921ea4-12fe-4569-9ae6-4037b48e9bd6": {
   "name": "Big Kahuna Gaming",
@@ -2164,11 +2164,6 @@
   "matches": 23,
   "wins": 8
  },
- "8d477a70-5d44-4f6a-b809-f7d5baa91659": {
-  "name": "Brick by Brick",
-  "matches": 13,
-  "wins": 7
- },
  "ac7556be-2fe2-41ec-a89b-c7bfe2cb5144": {
   "name": "BodyBuilderClub",
   "matches": 5,
@@ -2178,6 +2173,11 @@
   "name": "Noble",
   "matches": 5,
   "wins": 1
+ },
+ "8d477a70-5d44-4f6a-b809-f7d5baa91659": {
+  "name": "Brick by Brick",
+  "matches": 13,
+  "wins": 7
  },
  "096ef781-2cf4-4a91-a94c-cdbc2ad5c805": {
   "name": "99 Thieves",
@@ -2194,15 +2194,15 @@
   "matches": 11,
   "wins": 3
  },
- "fb715310-91a3-43e1-9465-1886a74431fc": {
-  "name": "MakeYouSayLate",
-  "matches": 26,
-  "wins": 11
- },
  "67170ef8-e26c-4b81-a8b6-51639403040b": {
   "name": "After Hours",
   "matches": 11,
   "wins": 2
+ },
+ "fb715310-91a3-43e1-9465-1886a74431fc": {
+  "name": "MakeYouSayLate",
+  "matches": 26,
+  "wins": 11
  },
  "610d2843-3897-4bdd-909d-6445c2d2c461": {
   "name": "DMA",
@@ -2224,25 +2224,20 @@
   "matches": 10,
   "wins": 4
  },
- "85eeef4d-e610-4547-89e6-fbe8270076e4": {
-  "name": "RunTheDamnBall",
-  "matches": 23,
-  "wins": 9
- },
  "80d856fb-88e2-40ba-a594-5499b4784315": {
   "name": "FourStrokeGang",
   "matches": 19,
   "wins": 6
  },
+ "85eeef4d-e610-4547-89e6-fbe8270076e4": {
+  "name": "RunTheDamnBall",
+  "matches": 23,
+  "wins": 9
+ },
  "3a9aac49-a8a5-429a-b7e3-898decbd3b30": {
   "name": "Suboptimal counterstrike",
   "matches": 5,
   "wins": 1
- },
- "4816ef09-50e8-4f02-9d91-77e56456cfad": {
-  "name": "Qinorhwat",
-  "matches": 14,
-  "wins": 5
  },
  "e315c316-7ebd-433c-8f95-ba2a78600bab": {
   "name": "Second Nature",
@@ -2254,15 +2249,20 @@
   "matches": 16,
   "wins": 6
  },
- "af42723a-ec44-4d8f-bacd-825c033176b6": {
-  "name": "Furio Reloaded",
-  "matches": 5,
-  "wins": 1
+ "4816ef09-50e8-4f02-9d91-77e56456cfad": {
+  "name": "Qinorhwat",
+  "matches": 14,
+  "wins": 5
  },
  "ab981603-47bd-4ac6-aed2-4d3d5d18934f": {
   "name": "In Our Prime",
   "matches": 13,
   "wins": 3
+ },
+ "af42723a-ec44-4d8f-bacd-825c033176b6": {
+  "name": "Furio Reloaded",
+  "matches": 5,
+  "wins": 1
  },
  "3beee503-60cf-4183-8f1c-2bbb095f9e07": {
   "name": "Team Hyper",
@@ -2309,15 +2309,15 @@
   "matches": 5,
   "wins": 1
  },
- "1fff2d79-7dee-4b7c-9620-cdd39e701a31": {
-  "name": "gooshedd",
-  "matches": 11,
-  "wins": 3
- },
  "f17e9ee3-80a4-4e17-9087-4a73e1a1e752": {
   "name": "Cause and Effect Gaming",
   "matches": 6,
   "wins": 2
+ },
+ "1fff2d79-7dee-4b7c-9620-cdd39e701a31": {
+  "name": "gooshedd",
+  "matches": 11,
+  "wins": 3
  },
  "20d11dfc-a0f7-4134-95e4-59476f241a9a": {
   "name": "REPORT MASSIVE",
@@ -2329,25 +2329,25 @@
   "matches": 14,
   "wins": 5
  },
- "1d9d51a4-c59d-4fe7-92d5-9f0c8a69ca94": {
-  "name": "Schadenfreude",
-  "matches": 14,
-  "wins": 5
+ "1d05d88d-11fc-41a9-9c31-bffce6afe8b9": {
+  "name": "Team Deathgrip",
+  "matches": 23,
+  "wins": 7
  },
  "24620cc6-bcc4-4769-a5db-0f4f200ea4e7": {
   "name": "MadaNASCAR",
   "matches": 31,
   "wins": 14
  },
- "1d05d88d-11fc-41a9-9c31-bffce6afe8b9": {
-  "name": "Team Deathgrip",
-  "matches": 23,
-  "wins": 7
- },
  "57f17ceb-0a33-4737-9f69-f5691f2a1fcf": {
   "name": "NADIYA",
   "matches": 11,
   "wins": 3
+ },
+ "1d9d51a4-c59d-4fe7-92d5-9f0c8a69ca94": {
+  "name": "Schadenfreude",
+  "matches": 14,
+  "wins": 5
  },
  "6e443e02-eef4-4046-b5bd-dedc4bd90116": {
   "name": "Dead Pixel",
@@ -2364,30 +2364,30 @@
   "matches": 23,
   "wins": 8
  },
- "3499773c-2115-45bd-93cf-4794bc37713b": {
-  "name": "Brothers United",
-  "matches": 5,
-  "wins": 1
- },
  "88348bee-c1af-47e0-b100-7d12220d918f": {
   "name": "Square1",
   "matches": 12,
   "wins": 3
+ },
+ "3499773c-2115-45bd-93cf-4794bc37713b": {
+  "name": "Brothers United",
+  "matches": 5,
+  "wins": 1
  },
  "ee8d4038-89ed-4996-af95-2e570d44b4a6": {
   "name": "dogwater",
   "matches": 23,
   "wins": 8
  },
- "2bffd816-8fb9-431e-8a1c-383495d0d3ac": {
-  "name": "on disability",
-  "matches": 11,
-  "wins": 3
- },
  "ae4200ce-13f1-4114-8e5f-905b5347bf1a": {
   "name": "Epochal Esports",
   "matches": 34,
   "wins": 12
+ },
+ "2bffd816-8fb9-431e-8a1c-383495d0d3ac": {
+  "name": "on disability",
+  "matches": 11,
+  "wins": 3
  },
  "5cdc9d3a-9404-480b-b83e-db91fb79a7c3": {
   "name": "Casipanther",
@@ -2399,15 +2399,15 @@
   "matches": 22,
   "wins": 6
  },
- "b44043cb-04d4-481b-a06a-ec396be287a4": {
-  "name": "69",
-  "matches": 11,
-  "wins": 2
- },
  "2ac62cad-079c-4951-bdca-3b898ee528bb": {
   "name": "Muncle",
   "matches": 25,
   "wins": 7
+ },
+ "b44043cb-04d4-481b-a06a-ec396be287a4": {
+  "name": "69",
+  "matches": 11,
+  "wins": 2
  },
  "f964eb9a-79b2-4c56-85f2-5a7ed04122a6": {
   "name": "SNOWPLOWERS",

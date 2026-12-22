@@ -1,28 +1,28 @@
 {
  "schema_version": 2,
- "snapshot": "2026-12-21T10:07:40.864100+00:00",
- "exported_at": "2026-12-21T10:08:41Z",
+ "snapshot": "2026-12-22T15:09:04.047877+00:00",
+ "exported_at": "2026-12-22T15:09:47Z",
  "engine": "nars-v2 (seeding + H2H w/ diminishing returns + forfeit protection)",
  "window_days": 180,
- "matches_qualifying": 5782,
- "matches_exported": 5782,
+ "matches_qualifying": 5783,
+ "matches_exported": 5783,
  "matches_by_source": {
   "hltv": 160,
   "faceit-league": 4862,
-  "liquipedia": 15,
+  "liquipedia": 16,
   "tosheet": 10,
   "faceit-tournament": 447,
   "vrs": 288
  },
  "teams_ranked": 496,
  "teams_provisional": 522,
- "bridge_offset": 1454.0,
+ "bridge_offset": 1442.0,
  "growth_data": {
   "file": "growth.json",
   "note": "standalone growth / room-for-improvement data for the planned stats-site tool; not embedded in ratings.json and not rendered on team pages",
   "teams": 496,
   "upside_opponents_version": 2,
-  "event_guide_events": 86
+  "event_guide_events": 87
  },
  "sources": {
   "faceit_league": {
@@ -32,10 +32,10 @@
    "note": "FACEIT tournaments via nightly sweep"
   },
   "liquipedia": {
-   "file_mtime": "2026-12-16T15:10:56Z"
+   "file_mtime": "2026-12-22T11:39:04Z"
   },
   "hltv": {
-   "file_mtime": "2026-12-21T10:07:40Z",
+   "file_mtime": "2026-12-22T10:07:29Z",
    "note": "parse.bot feed; degraded since 2026-10-09"
   },
   "vrs": {
